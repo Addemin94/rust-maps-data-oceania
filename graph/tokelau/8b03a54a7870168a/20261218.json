@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:50:57Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "tokelau.1m.hxb",
+      "sha256": "6062e511d7a8ec0466d2828cc4b4f6bb2dbec9124bf59d7dc3c2f12d1c83d92d",
+      "size": 61517
+     },
+     {
+      "name": "tokelau.route",
+      "sha256": "68f3def2db0901323707c17e7695274aec6c4e4f029b0e3413c749ec7c305c7b",
+      "size": 3464
+     },
+     {
+      "name": "tokelau.areas",
+      "sha256": "e111b9f4971ae31f3bf892cc0e8bc0c51a285da7902ee4c4d846d7297ae35e4f",
+      "size": 286
+     },
+     {
+      "name": "tokelau.search",
+      "sha256": "87c8d69dfe08892ae576b4c183827946c8b31ec73fb8f6b370415a572ef31be2",
+      "size": 18704
+     },
+     {
+      "name": "tokelau.coverage.geojson",
+      "sha256": "035f025efdce0e9ef581580717ed03e791492cae29f86a165c98307086576798",
+      "size": 567
+     }
+    ],
+    "name": "tokelau.tar.zst",
+    "sha256": "58f56dba29e2efaff6b864d1d583fd51a6b3d44d6cd3af44d8ae1887b5a5321b",
+    "size": 68936
+   },
+   "epoch": "8b03a54a7870168a",
+   "epoch_started": "2026-12-18T12:50:57Z",
+   "files": {
+    "areas": {
+     "name": "tokelau.areas",
+     "sha256": "e111b9f4971ae31f3bf892cc0e8bc0c51a285da7902ee4c4d846d7297ae35e4f",
+     "size": 286
+    },
+    "hxb": {
+     "name": "tokelau.1m.hxb",
+     "sha256": "6062e511d7a8ec0466d2828cc4b4f6bb2dbec9124bf59d7dc3c2f12d1c83d92d",
+     "size": 61517
+    },
+    "route": {
+     "name": "tokelau.route",
+     "sha256": "68f3def2db0901323707c17e7695274aec6c4e4f029b0e3413c749ec7c305c7b",
+     "size": 3464
+    },
+    "search": {
+     "name": "tokelau.search",
+     "sha256": "87c8d69dfe08892ae576b4c183827946c8b31ec73fb8f6b370415a572ef31be2",
+     "size": 18704
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "tokelau",
+   "release": "data-2026-12-18-r50292356070",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "8b03a54a7870168a",
+ "region": "tokelau",
+ "schema": 1
+}
