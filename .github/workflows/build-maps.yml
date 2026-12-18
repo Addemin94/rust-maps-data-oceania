@@ -62,5 +62,5 @@ jobs:
       binaries: ${{ inputs.binaries || '' }}
       source: ${{ inputs.source || 'auto' }}
       pipeline_only: ${{ inputs.pipeline_only || false }}
-      max_parallel: 2
+      max_parallel: 4
       pipeline_ref: 8341f45a84eebcbd4200f5349e62fdebcd405208
