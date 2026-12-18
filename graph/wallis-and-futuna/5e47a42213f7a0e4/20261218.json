@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:57:31Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "wallis-and-futuna.1m.hxb",
+      "sha256": "16cf6f253aedd694f156fed2f695522b96f9579c70b2baf443bea2cc6645e007",
+      "size": 214544
+     },
+     {
+      "name": "wallis-and-futuna.route",
+      "sha256": "849926f5511e5d6e47f2974ed1e37b34c05f98695791c67c6587dfc3cce38bf3",
+      "size": 14792
+     },
+     {
+      "name": "wallis-and-futuna.areas",
+      "sha256": "d73e16ce344fd194f09ff2b3c0a0167e498450bb421727e451a674976467e83c",
+      "size": 275
+     },
+     {
+      "name": "wallis-and-futuna.search",
+      "sha256": "c44bd8ec8936f79a530b6dcdface33b700663266130fdef9151ba1d970c01200",
+      "size": 29168
+     },
+     {
+      "name": "wallis-and-futuna.coverage.geojson",
+      "sha256": "d94e963f9005d210d81b3c49504177cfadad73a9a507b6ac6db4d62742e67862",
+      "size": 1409
+     }
+    ],
+    "name": "wallis-and-futuna.tar.zst",
+    "sha256": "3650b4e7f3db14de6c37f43b24ba6d876ab91c89fc8334c7145e0cd24a6b5af0",
+    "size": 235217
+   },
+   "epoch": "5e47a42213f7a0e4",
+   "epoch_started": "2026-12-18T12:57:31Z",
+   "files": {
+    "areas": {
+     "name": "wallis-and-futuna.areas",
+     "sha256": "d73e16ce344fd194f09ff2b3c0a0167e498450bb421727e451a674976467e83c",
+     "size": 275
+    },
+    "hxb": {
+     "name": "wallis-and-futuna.1m.hxb",
+     "sha256": "16cf6f253aedd694f156fed2f695522b96f9579c70b2baf443bea2cc6645e007",
+     "size": 214544
+    },
+    "route": {
+     "name": "wallis-and-futuna.route",
+     "sha256": "849926f5511e5d6e47f2974ed1e37b34c05f98695791c67c6587dfc3cce38bf3",
+     "size": 14792
+    },
+    "search": {
+     "name": "wallis-and-futuna.search",
+     "sha256": "c44bd8ec8936f79a530b6dcdface33b700663266130fdef9151ba1d970c01200",
+     "size": 29168
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "wallis-and-futuna",
+   "release": "data-2026-12-18-r50292356070",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "5e47a42213f7a0e4",
+ "region": "wallis-and-futuna",
+ "schema": 1
+}
