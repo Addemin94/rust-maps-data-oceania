@@ -172,6 +172,79 @@
    "sequenceNumber": 125046,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-18T13:00:00Z"
+  },
+  {
+   "build": "20261218T2100Z",
+   "built": "2026-12-18T21:29:36Z",
+   "epoch": "4de77144639fa4aa",
+   "epoch_started": "2026-12-18T12:47:33Z",
+   "files": {
+    "areas": {
+     "name": "samoa.areas",
+     "sha256": "050269e47d85ba23bb91919ca85bcf330ea055f427b10a6b534f278a4c1ab820",
+     "size": 1111
+    },
+    "hxb": {
+     "name": "samoa.1m.hxb",
+     "sha256": "b85ada867e541357b95fc7fa474db437b21336368caf697168bf40005148f925",
+     "size": 932756
+    },
+    "route": {
+     "name": "samoa.route",
+     "sha256": "3cc4e4a329e7e3aed225aeaaafe3a294f69c4afbfbabb83bee23e1c544e05611",
+     "size": 156624
+    },
+    "search": {
+     "name": "samoa.search",
+     "sha256": "112da379227d679637c7f4f9b64c4faa4d7b7f34358452ab6be1f07b624d58c6",
+     "size": 295467
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "050269e47d85ba23bb91919ca85bcf330ea055f427b10a6b534f278a4c1ab820",
+      "from": "20261218T1300Z",
+      "name": "samoa.20261218T2100Z.areas.from-050269e47d85.patch",
+      "sha256": "a500126eec732276f13a6d49c87912b3f91953f958d387ea5e226c3d382ce1ae",
+      "size": 107
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "b85ada867e541357b95fc7fa474db437b21336368caf697168bf40005148f925",
+      "from": "20261218T1300Z",
+      "name": "samoa.20261218T2100Z.1m.from-b85ada867e54.patch",
+      "sha256": "dab7eb3e8f3cb44c0307bde44b6c33521d62127d1465ee530ed93011ec2d0b6d",
+      "size": 1002
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "64bcc276255cbd7a09d4daecafa32e9bebd25cfc9f3761f3974ae562c48d58f9",
+      "from": "20261218T1300Z",
+      "name": "samoa.20261218T2100Z.route.from-64bcc276255c.patch",
+      "sha256": "b3943004d8e2826c42a13b623f0a308ce01bb8b6bff7994ba9e47b666d63c77c",
+      "size": 1650
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "112da379227d679637c7f4f9b64c4faa4d7b7f34358452ab6be1f07b624d58c6",
+      "from": "20261218T1300Z",
+      "name": "samoa.20261218T2100Z.search.from-112da379227d.patch",
+      "sha256": "d43688cb5c64b0ffb72a0b1f9946a85463e4e206b2a30dcf66a047d0ac57853e",
+      "size": 591
+     }
+    ]
+   },
+   "region": "samoa",
+   "release": "patches-2026-12-18",
+   "sequenceNumber": 125054,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T21:00:00Z"
   }
  ],
  "day": "20261218",
