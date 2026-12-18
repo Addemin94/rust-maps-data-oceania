@@ -172,6 +172,79 @@
    "sequenceNumber": 125046,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-18T13:00:00Z"
+  },
+  {
+   "build": "20261218T2100Z",
+   "built": "2026-12-18T21:28:06Z",
+   "epoch": "8b03a54a7870168a",
+   "epoch_started": "2026-12-18T12:50:57Z",
+   "files": {
+    "areas": {
+     "name": "tokelau.areas",
+     "sha256": "b02b4ff5bafe3904fe291c062d6aa1355e14117219d1dd544b505a1443665871",
+     "size": 286
+    },
+    "hxb": {
+     "name": "tokelau.1m.hxb",
+     "sha256": "7b9e1421d2d2b0a7e196d954192b9bba3667dbe64391ec0800ad331267c5ca46",
+     "size": 61516
+    },
+    "route": {
+     "name": "tokelau.route",
+     "sha256": "862b91f33aa59eea9134fc689846142f1703e936ef70a8291901238a5fa82350",
+     "size": 3464
+    },
+    "search": {
+     "name": "tokelau.search",
+     "sha256": "8489d7c2b56e7530c3755421fc6de72b2d710e9fbcace04e384d85302fdd7f03",
+     "size": 18704
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "b02b4ff5bafe3904fe291c062d6aa1355e14117219d1dd544b505a1443665871",
+      "from": "20261218T1300Z",
+      "name": "tokelau.20261218T2100Z.areas.from-b02b4ff5bafe.patch",
+      "sha256": "30737a561fcfbaaf84a998bac8534539b21499a199100e4622b199c3bd61a2a6",
+      "size": 107
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "7b9e1421d2d2b0a7e196d954192b9bba3667dbe64391ec0800ad331267c5ca46",
+      "from": "20261218T1300Z",
+      "name": "tokelau.20261218T2100Z.1m.from-7b9e1421d2d2.patch",
+      "sha256": "30baf6836cf5cd3ff79c4bb9c421d78d37bf78eb2a02cc4334efde1449e23ff2",
+      "size": 1002
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "316ea5c6e67aa9584a12ea7598e9ea453b6cd320a6ef3546900a339ca77c971e",
+      "from": "20261218T1300Z",
+      "name": "tokelau.20261218T2100Z.route.from-316ea5c6e67a.patch",
+      "sha256": "90514b98c0add56d1f6a03598a7e4876c051c27071a8a140a69d23bec407194f",
+      "size": 1291
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "8489d7c2b56e7530c3755421fc6de72b2d710e9fbcace04e384d85302fdd7f03",
+      "from": "20261218T1300Z",
+      "name": "tokelau.20261218T2100Z.search.from-8489d7c2b56e.patch",
+      "sha256": "2f2a5da7a76e037b3ed0e6ae080e74a0da24a29af62c4c5ef5a6d86c67a3daba",
+      "size": 580
+     }
+    ]
+   },
+   "region": "tokelau",
+   "release": "patches-2026-12-18",
+   "sequenceNumber": 125054,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T21:00:00Z"
   }
  ],
  "day": "20261218",
