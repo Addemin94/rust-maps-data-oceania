@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:33:30Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "kiribati-west.1m.hxb",
+      "sha256": "3c58f92161d9d182379ce50a93aa84b4ffba905a9da23563d3c1762f1adf2ad1",
+      "size": 457981
+     },
+     {
+      "name": "kiribati-west.route",
+      "sha256": "9963262ff1486be16d6ef393cdc7436445e2eaa0520161b5c30b8bab2d753af1",
+      "size": 30024
+     },
+     {
+      "name": "kiribati-west.areas",
+      "sha256": "f2e3ef345e1ae129fc61ec1a5524bb62d4416995c09e13dce2b5987172512777",
+      "size": 1564
+     },
+     {
+      "name": "kiribati-west.search",
+      "sha256": "ab9fc8d39c572426980ac0f71ba7bde5a66b4c87304a3bcc38737194b21bb128",
+      "size": 68790
+     },
+     {
+      "name": "kiribati-west.coverage.geojson",
+      "sha256": "bceed373a907164b1aa9bd0bee00209fe9f5eed353bfb91494f86d72a12ccb25",
+      "size": 634
+     }
+    ],
+    "name": "kiribati-west.tar.zst",
+    "sha256": "86e59aa85b45422ca0137d177fadc57a732471d4b3cc2057bf2098099a2ca3b4",
+    "size": 514392
+   },
+   "epoch": "d769ac4ff03e43f7",
+   "epoch_started": "2026-12-18T12:33:30Z",
+   "files": {
+    "areas": {
+     "name": "kiribati-west.areas",
+     "sha256": "f2e3ef345e1ae129fc61ec1a5524bb62d4416995c09e13dce2b5987172512777",
+     "size": 1564
+    },
+    "hxb": {
+     "name": "kiribati-west.1m.hxb",
+     "sha256": "3c58f92161d9d182379ce50a93aa84b4ffba905a9da23563d3c1762f1adf2ad1",
+     "size": 457981
+    },
+    "route": {
+     "name": "kiribati-west.route",
+     "sha256": "9963262ff1486be16d6ef393cdc7436445e2eaa0520161b5c30b8bab2d753af1",
+     "size": 30024
+    },
+    "search": {
+     "name": "kiribati-west.search",
+     "sha256": "ab9fc8d39c572426980ac0f71ba7bde5a66b4c87304a3bcc38737194b21bb128",
+     "size": 68790
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "kiribati-west",
+   "release": "data-2026-12-18-r50292356070",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "d769ac4ff03e43f7",
+ "region": "kiribati-west",
+ "schema": 1
+}
