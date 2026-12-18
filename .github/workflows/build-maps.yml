@@ -54,7 +54,7 @@ jobs:
     name: Maps
     permissions:
       contents: write
-    uses: Addemin94/rust-maps-data/.github/workflows/pipeline-build.yml@db2ac23680227640746e7578d1b65c4c1a44e9de
+    uses: Addemin94/rust-maps-data/.github/workflows/pipeline-build.yml@8341f45a84eebcbd4200f5349e62fdebcd405208
     with:
       force: ${{ inputs.force || false }}
       regions: ${{ inputs.regions || '' }}
@@ -63,4 +63,4 @@ jobs:
       source: ${{ inputs.source || 'auto' }}
       pipeline_only: ${{ inputs.pipeline_only || false }}
       max_parallel: 2
-      pipeline_ref: db2ac23680227640746e7578d1b65c4c1a44e9de
+      pipeline_ref: 8341f45a84eebcbd4200f5349e62fdebcd405208
