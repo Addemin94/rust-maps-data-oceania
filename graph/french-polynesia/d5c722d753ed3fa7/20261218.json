@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:26:54Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "french-polynesia.1m.hxb",
+      "sha256": "50e8ee2d6a7519529ef0f4b58e3e1e4602b8b9e0a49b9b8c9603b3693f79abd1",
+      "size": 3839065
+     },
+     {
+      "name": "french-polynesia.route",
+      "sha256": "3bce2e1e85133c03acb00b34972120258102ddc056d9d7593c004c527d7f79e8",
+      "size": 680168
+     },
+     {
+      "name": "french-polynesia.areas",
+      "sha256": "9fa97a78cd34795b6d621a26fb75153475377ea9ac25eca8a6597e6f048f249b",
+      "size": 32447
+     },
+     {
+      "name": "french-polynesia.search",
+      "sha256": "e6da19025dc3b629861ffc24a2f9718d56fa82b80efdf27d1ce3de8e691cbdfa",
+      "size": 832579
+     },
+     {
+      "name": "french-polynesia.coverage.geojson",
+      "sha256": "233f96f54c31ce948190e62735f1f3096a9b96388bffc67d1c9ed8206496c3d1",
+      "size": 712
+     }
+    ],
+    "name": "french-polynesia.tar.zst",
+    "sha256": "b04cd909b24ef2cb2012eb7aa2fc057ea9e4a75621e5743edb9cb989b6f77dab",
+    "size": 4702809
+   },
+   "epoch": "d5c722d753ed3fa7",
+   "epoch_started": "2026-12-18T12:26:54Z",
+   "files": {
+    "areas": {
+     "name": "french-polynesia.areas",
+     "sha256": "9fa97a78cd34795b6d621a26fb75153475377ea9ac25eca8a6597e6f048f249b",
+     "size": 32447
+    },
+    "hxb": {
+     "name": "french-polynesia.1m.hxb",
+     "sha256": "50e8ee2d6a7519529ef0f4b58e3e1e4602b8b9e0a49b9b8c9603b3693f79abd1",
+     "size": 3839065
+    },
+    "route": {
+     "name": "french-polynesia.route",
+     "sha256": "3bce2e1e85133c03acb00b34972120258102ddc056d9d7593c004c527d7f79e8",
+     "size": 680168
+    },
+    "search": {
+     "name": "french-polynesia.search",
+     "sha256": "e6da19025dc3b629861ffc24a2f9718d56fa82b80efdf27d1ce3de8e691cbdfa",
+     "size": 832579
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "french-polynesia",
+   "release": "data-2026-12-18-r50292356070",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "d5c722d753ed3fa7",
+ "region": "french-polynesia",
+ "schema": 1
+}
