@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:53:42Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "tuvalu.1m.hxb",
+      "sha256": "f7ba67fce27a48cc29d0c08655d758af788604a28a4f916ce22a6a72a9d69bd6",
+      "size": 130485
+     },
+     {
+      "name": "tuvalu.route",
+      "sha256": "447a0b23ffc3fb5970895c62cc96fb6f9ae8b740b81a77f88c6581ba7a05e7c7",
+      "size": 8328
+     },
+     {
+      "name": "tuvalu.areas",
+      "sha256": "807989f9e818400dd0b01ed53eb52e7ff8baea32d7fa647453e50bd36775932c",
+      "size": 538
+     },
+     {
+      "name": "tuvalu.search",
+      "sha256": "14e44eb424694f8cdba685feab68d6c8f15a6b3dd8f456a952d55c3a056c75c9",
+      "size": 18848
+     },
+     {
+      "name": "tuvalu.coverage.geojson",
+      "sha256": "799bf0d4816e7f39a4b551dbd47753cad50f1e8c657d320e2745e039b753e1a0",
+      "size": 682
+     }
+    ],
+    "name": "tuvalu.tar.zst",
+    "sha256": "78ecbb89f3598e96e297de028a5b484d28d3f311fe4179dbba62fff4fcc5f623",
+    "size": 142067
+   },
+   "epoch": "c19b21f610455930",
+   "epoch_started": "2026-12-18T12:53:42Z",
+   "files": {
+    "areas": {
+     "name": "tuvalu.areas",
+     "sha256": "807989f9e818400dd0b01ed53eb52e7ff8baea32d7fa647453e50bd36775932c",
+     "size": 538
+    },
+    "hxb": {
+     "name": "tuvalu.1m.hxb",
+     "sha256": "f7ba67fce27a48cc29d0c08655d758af788604a28a4f916ce22a6a72a9d69bd6",
+     "size": 130485
+    },
+    "route": {
+     "name": "tuvalu.route",
+     "sha256": "447a0b23ffc3fb5970895c62cc96fb6f9ae8b740b81a77f88c6581ba7a05e7c7",
+     "size": 8328
+    },
+    "search": {
+     "name": "tuvalu.search",
+     "sha256": "14e44eb424694f8cdba685feab68d6c8f15a6b3dd8f456a952d55c3a056c75c9",
+     "size": 18848
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "tuvalu",
+   "release": "data-2026-12-18-r50292356070",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "c19b21f610455930",
+ "region": "tuvalu",
+ "schema": 1
+}
