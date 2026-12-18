@@ -1,0 +1,31 @@
+# The map builds' schedule: every 30 minutes the hub's gate (pipeline-schedule.yml,
+# scripts/schedule.py, ~15 s) dispatches build-maps.yml once per 6-hour UTC slot (00, 06, 12,
+# 18), and once for new binaries of the hub. No concurrency group: the gate never waits for,
+# replaces or cancels a build.
+
+name: Schedule map builds
+
+on:
+  schedule:
+    - cron: "17,47 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only print the decision"
+        type: boolean
+        default: false
+
+permissions: {}
+
+jobs:
+  gate:
+    permissions:
+      actions: write
+      contents: read
+    uses: Addemin94/rust-maps-data/.github/workflows/pipeline-schedule.yml@47f66052e09a39e61275336ca2f155c7be3412d4
+    with:
+      dry_run: ${{ inputs.dry_run || false }}
+      slot_hours: 24
+      offset_hours: 18
+      binaries_repo: Addemin94/rust-maps-data
+      pipeline_ref: 47f66052e09a39e61275336ca2f155c7be3412d4
