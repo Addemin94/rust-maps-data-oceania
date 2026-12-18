@@ -1,0 +1,281 @@
+{
+  "binaries": "latest",
+  "pipeline_suffix": "r2",
+  "data_repo": "Addemin94/rust-maps-data-oceania",
+  "hub_repo": "Addemin94/rust-maps-data",
+  "sources": [
+    {
+      "name": "openstreetmap.fr",
+      "region_key": "osmfr",
+      "pbf": "https://download.openstreetmap.fr/extracts/{path}-latest.osm.pbf",
+      "md5": null,
+      "state": "https://download.openstreetmap.fr/extracts/{path}.state.txt",
+      "poly": "https://download.openstreetmap.fr/polygons/{path}.poly"
+    },
+    {
+      "name": "openstreetmap.fr-parent",
+      "region_key": "osmfr_parent",
+      "pbf": "https://download.openstreetmap.fr/extracts/{path}-latest.osm.pbf",
+      "md5": null,
+      "state": "https://download.openstreetmap.fr/extracts/{path}.state.txt",
+      "poly": null
+    }
+  ],
+  "keep_releases_per_region": 2,
+  "patches": {
+    "enabled": true,
+    "bases": 2,
+    "epoch_max_days": 28,
+    "state_release": "builder-state",
+    "hourly": true,
+    "levels": [
+      24
+    ],
+    "epoch_edge": false,
+    "keep_patch_days": 28,
+    "resync_days": 35,
+    "note": "rust-maps builder: every build of an epoch is encoded against the previous build's epoch and ships patches from the previous build and the last daily anchor (levels [24]: the first build of each UTC day is a daily anchor with full files); a fresh epoch after epoch_max_days or a pipeline_version change. hourly: every run (6 h cron) rolls each region forward with the planet's hourly diffs (`replication`, downloaded once per run), clipped to the region's extract polygon (builder --poly); the OSM state (the PBF, saved by each daily anchor; the builds in between re-apply the run's cached planet diffs since) lives in `state_release`; an extract (openstreetmap.fr) only for the first build or a resync every resync_days (35); nodes the OSM API budget left out at the edge stay pending and later anchors ask for them; regions without an osm.fr extract are cut from its europe extract by bases.yml (never re-downloaded automatically).",
+    "replication": "https://planet.openstreetmap.org/replication/hour",
+    "api_budget_per_run": 500,
+    "api_budget_per_region": 6
+  },
+  "keep_binary_releases": 5,
+  "cut_sets": {},
+  "regions": [
+    {
+      "id": "american-samoa",
+      "osmfr": "oceania/american_samoa",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "australia",
+      "osmfr": "oceania/australia",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "cook-islands",
+      "osmfr": "oceania/cook_islands",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "fiji-east",
+      "osmfr": "oceania/fiji_east",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "fiji-west",
+      "osmfr": "oceania/fiji_west",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "french-polynesia",
+      "osmfr": "oceania/polynesie",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "guam",
+      "osmfr": "oceania/guam",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "kiribati-east",
+      "osmfr": "oceania/kiribati_east",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "kiribati-west",
+      "osmfr": "oceania/kiribati_west",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "marshall-islands",
+      "osmfr": "oceania/marshall_islands",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "micronesia",
+      "osmfr": "oceania/micronesia",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "nauru",
+      "osmfr": "oceania/nauru",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "new-caledonia",
+      "osmfr": "oceania/new_caledonia",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "new-zealand",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/new-zealand.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "niue",
+      "osmfr": "oceania/niue",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "northern-mariana-islands",
+      "osmfr": "oceania/northern_mariana_islands",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "palau",
+      "osmfr": "oceania/palau",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "papua-new-guinea",
+      "osmfr": "oceania/papua_new_guinea",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "pitcairn",
+      "osmfr": "oceania/pitcairn",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "samoa",
+      "osmfr": "oceania/samoa",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "solomon-islands",
+      "osmfr": "oceania/solomon_islands",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "tokelau",
+      "osmfr": "oceania/tokelau",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "tonga",
+      "osmfr": "oceania/tonga",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "tuvalu",
+      "osmfr": "oceania/tuvalu",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "vanuatu",
+      "osmfr": "oceania/vanuatu",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "wallis-and-futuna",
+      "osmfr": "oceania/wallis_et_futuna",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    }
+  ]
+}
