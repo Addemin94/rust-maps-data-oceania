@@ -4544,13 +4544,13 @@
         "source": "openstreetmap.fr-parent"
       },
       "head": {
-        "build": "20261218T1300Z",
-        "release": "data-2026-12-18-r50302422120",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-18T13:00:00Z",
-        "sequenceNumber": 125046,
-        "built": "2026-12-18T13:23:12Z",
+        "build": "20261218T2100Z",
+        "release": "patches-2026-12-18",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-18T21:00:00Z",
+        "sequenceNumber": 125054,
+        "built": "2026-12-18T21:28:06Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "8b03a54a7870168a",
         "epoch_started": "2026-12-18T12:50:57Z",
@@ -4561,23 +4561,23 @@
             "sha256": "7b9e1421d2d2b0a7e196d954192b9bba3667dbe64391ec0800ad331267c5ca46",
             "patches": [
               {
-                "name": "tokelau.1m.from-6062e511d7a8.patch",
-                "size": 4422,
-                "sha256": "d9a11cd847f4c7a1304ab148b0e4746046f6a1ad84f25e3ccd84aa99e62ae362",
-                "base_sha256": "6062e511d7a8ec0466d2828cc4b4f6bb2dbec9124bf59d7dc3c2f12d1c83d92d"
+                "name": "tokelau.20261218T2100Z.1m.from-7b9e1421d2d2.patch",
+                "size": 1002,
+                "sha256": "30baf6836cf5cd3ff79c4bb9c421d78d37bf78eb2a02cc4334efde1449e23ff2",
+                "base_sha256": "7b9e1421d2d2b0a7e196d954192b9bba3667dbe64391ec0800ad331267c5ca46"
               }
             ]
           },
           "route": {
             "name": "tokelau.route",
             "size": 3464,
-            "sha256": "316ea5c6e67aa9584a12ea7598e9ea453b6cd320a6ef3546900a339ca77c971e",
+            "sha256": "862b91f33aa59eea9134fc689846142f1703e936ef70a8291901238a5fa82350",
             "patches": [
               {
-                "name": "tokelau.route.from-68f3def2db09.patch",
+                "name": "tokelau.20261218T2100Z.route.from-316ea5c6e67a.patch",
                 "size": 1291,
-                "sha256": "658d78f9f7143266f7f5f682ed6fb036d56b40c2244459b6a49fdd7e70df7bf1",
-                "base_sha256": "68f3def2db0901323707c17e7695274aec6c4e4f029b0e3413c749ec7c305c7b"
+                "sha256": "90514b98c0add56d1f6a03598a7e4876c051c27071a8a140a69d23bec407194f",
+                "base_sha256": "316ea5c6e67aa9584a12ea7598e9ea453b6cd320a6ef3546900a339ca77c971e"
               }
             ]
           },
@@ -4587,10 +4587,10 @@
             "sha256": "b02b4ff5bafe3904fe291c062d6aa1355e14117219d1dd544b505a1443665871",
             "patches": [
               {
-                "name": "tokelau.areas.from-e111b9f4971a.patch",
-                "size": 120,
-                "sha256": "38338682683f83a86008a91e987e8247aa9193d5ea95c248a86a063e54e03054",
-                "base_sha256": "e111b9f4971ae31f3bf892cc0e8bc0c51a285da7902ee4c4d846d7297ae35e4f"
+                "name": "tokelau.20261218T2100Z.areas.from-b02b4ff5bafe.patch",
+                "size": 107,
+                "sha256": "30737a561fcfbaaf84a998bac8534539b21499a199100e4622b199c3bd61a2a6",
+                "base_sha256": "b02b4ff5bafe3904fe291c062d6aa1355e14117219d1dd544b505a1443665871"
               }
             ]
           },
@@ -4600,10 +4600,10 @@
             "sha256": "8489d7c2b56e7530c3755421fc6de72b2d710e9fbcace04e384d85302fdd7f03",
             "patches": [
               {
-                "name": "tokelau.search.from-87c8d69dfe08.patch",
+                "name": "tokelau.20261218T2100Z.search.from-8489d7c2b56e.patch",
                 "size": 580,
-                "sha256": "96ca76fcd6587859c6253f05051728bea4c1e916667bd053b2e94a200904032f",
-                "base_sha256": "87c8d69dfe08892ae576b4c183827946c8b31ec73fb8f6b370415a572ef31be2"
+                "sha256": "2f2a5da7a76e037b3ed0e6ae080e74a0da24a29af62c4c5ef5a6d86c67a3daba",
+                "base_sha256": "8489d7c2b56e7530c3755421fc6de72b2d710e9fbcace04e384d85302fdd7f03"
               }
             ]
           }
@@ -4612,38 +4612,6 @@
           "path": "graph/tokelau/8b03a54a7870168a",
           "days": [
             "20261218"
-          ]
-        },
-        "bundle": {
-          "name": "tokelau.tar.zst",
-          "size": 68892,
-          "sha256": "4da68c8888eec65ee6a58e30f665588919ce4295c66c1036dbe7b4ebafd1a139",
-          "members": [
-            {
-              "name": "tokelau.1m.hxb",
-              "size": 61516,
-              "sha256": "7b9e1421d2d2b0a7e196d954192b9bba3667dbe64391ec0800ad331267c5ca46"
-            },
-            {
-              "name": "tokelau.route",
-              "size": 3464,
-              "sha256": "316ea5c6e67aa9584a12ea7598e9ea453b6cd320a6ef3546900a339ca77c971e"
-            },
-            {
-              "name": "tokelau.areas",
-              "size": 286,
-              "sha256": "b02b4ff5bafe3904fe291c062d6aa1355e14117219d1dd544b505a1443665871"
-            },
-            {
-              "name": "tokelau.search",
-              "size": 18704,
-              "sha256": "8489d7c2b56e7530c3755421fc6de72b2d710e9fbcace04e384d85302fdd7f03"
-            },
-            {
-              "name": "tokelau.coverage.geojson",
-              "size": 574,
-              "sha256": "e217640edcd71bdab05b17a56dbcbc41812e1562fd2fcc7a606c08eb904a1cce"
-            }
           ]
         }
       }
@@ -5477,5 +5445,5 @@
       }
     }
   },
-  "updated": "2026-12-18T21:27:45Z"
+  "updated": "2026-12-18T21:28:16Z"
 }
