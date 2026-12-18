@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:36:16Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "nauru.1m.hxb",
+      "sha256": "28911a1d58531d2e5afe98d5582e9761dfe3c7e47d9d7796a6d0ce46c8e1c439",
+      "size": 106007
+     },
+     {
+      "name": "nauru.route",
+      "sha256": "fd4c35d622bb0c928b7d03d82b2f0f32df162b2f613d3df6712e4d61d5454576",
+      "size": 12728
+     },
+     {
+      "name": "nauru.areas",
+      "sha256": "4003175ab80342b99217bd55bd387a1bbd6a52115cb23fc371c865341b6356d1",
+      "size": 1299
+     },
+     {
+      "name": "nauru.search",
+      "sha256": "602b4543450223043160f156c27db681d15fbd32002461057c06a88f46180504",
+      "size": 24369
+     },
+     {
+      "name": "nauru.coverage.geojson",
+      "sha256": "435dfdd259ef7a37e34a99482a744503b18b1cfbcb8cedeac1263393685c745c",
+      "size": 552
+     }
+    ],
+    "name": "nauru.tar.zst",
+    "sha256": "f394900753e3cf54ac62585f989cd2a6b6a49cc6983f8c52e1bdcc85a8e920fe",
+    "size": 123820
+   },
+   "epoch": "fffd8431eb0caea0",
+   "epoch_started": "2026-12-18T12:36:16Z",
+   "files": {
+    "areas": {
+     "name": "nauru.areas",
+     "sha256": "4003175ab80342b99217bd55bd387a1bbd6a52115cb23fc371c865341b6356d1",
+     "size": 1299
+    },
+    "hxb": {
+     "name": "nauru.1m.hxb",
+     "sha256": "28911a1d58531d2e5afe98d5582e9761dfe3c7e47d9d7796a6d0ce46c8e1c439",
+     "size": 106007
+    },
+    "route": {
+     "name": "nauru.route",
+     "sha256": "fd4c35d622bb0c928b7d03d82b2f0f32df162b2f613d3df6712e4d61d5454576",
+     "size": 12728
+    },
+    "search": {
+     "name": "nauru.search",
+     "sha256": "602b4543450223043160f156c27db681d15fbd32002461057c06a88f46180504",
+     "size": 24369
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "nauru",
+   "release": "data-2026-12-18-r50292356070",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "fffd8431eb0caea0",
+ "region": "nauru",
+ "schema": 1
+}
