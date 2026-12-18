@@ -4990,13 +4990,13 @@
         "source": "openstreetmap.fr-parent"
       },
       "head": {
-        "build": "20261218T1300Z",
-        "release": "data-2026-12-18-r50302422120",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-18T13:00:00Z",
-        "sequenceNumber": 125046,
-        "built": "2026-12-18T13:22:16Z",
+        "build": "20261218T2100Z",
+        "release": "patches-2026-12-18",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-18T21:00:00Z",
+        "sequenceNumber": 125054,
+        "built": "2026-12-18T21:27:37Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "c19b21f610455930",
         "epoch_started": "2026-12-18T12:53:42Z",
@@ -5004,52 +5004,52 @@
           "hxb": {
             "name": "tuvalu.1m.hxb",
             "size": 130286,
-            "sha256": "f9daa440d9b18cd19411c09f9621aa19bf64f031536c63f59753fa8d39478e08",
+            "sha256": "a4b5d26d2474e696a6d4f0f78ec5421203f834845c460352508ea8c18f01f8b7",
             "patches": [
               {
-                "name": "tuvalu.1m.from-f7ba67fce27a.patch",
-                "size": 38462,
-                "sha256": "ff71f6480f620659cee371984f583f4dabc01899ded86ad4bd656f73f2b4b68b",
-                "base_sha256": "f7ba67fce27a48cc29d0c08655d758af788604a28a4f916ce22a6a72a9d69bd6"
+                "name": "tuvalu.20261218T2100Z.1m.from-f9daa440d9b1.patch",
+                "size": 4612,
+                "sha256": "fee2bc753b45e697a34006f14a35dda3b0e64196d36c8291ce5938985b0f412b",
+                "base_sha256": "f9daa440d9b18cd19411c09f9621aa19bf64f031536c63f59753fa8d39478e08"
               }
             ]
           },
           "route": {
             "name": "tuvalu.route",
             "size": 8328,
-            "sha256": "65ffa5f9a70b12951757cc2efeb44cf8da7250ec0e60e577d2cf690e741cb3d0",
+            "sha256": "87678382f090819ca6b62917ec1b95a0cd241cce8b04e7727aa701ee99ff7c16",
             "patches": [
               {
-                "name": "tuvalu.route.from-447a0b23ffc3.patch",
-                "size": 1384,
-                "sha256": "7135908953bb5373f1103709a3227098730238447a1cfa917f087bc04d366969",
-                "base_sha256": "447a0b23ffc3fb5970895c62cc96fb6f9ae8b740b81a77f88c6581ba7a05e7c7"
+                "name": "tuvalu.20261218T2100Z.route.from-65ffa5f9a70b.patch",
+                "size": 1277,
+                "sha256": "b2c70cda7b1591fc827b54c426ad3169d89f7f4bc5e1488f576a98539114b875",
+                "base_sha256": "65ffa5f9a70b12951757cc2efeb44cf8da7250ec0e60e577d2cf690e741cb3d0"
               }
             ]
           },
           "areas": {
             "name": "tuvalu.areas",
             "size": 457,
-            "sha256": "40b87a9e1011feedcfa1d67c9e0e5cb733b8efaedf73013ab51f4f806b510c56",
+            "sha256": "5db465b83efe98da49c0ece10ee71db2b31be455fbfee186e4cbaa17bc1b6c04",
             "patches": [
               {
-                "name": "tuvalu.areas.from-807989f9e818.patch",
-                "size": 228,
-                "sha256": "4cdc42f4707900c8d167027fd1ee9a3fd18be41aca73dc887c8304e26ccde52f",
-                "base_sha256": "807989f9e818400dd0b01ed53eb52e7ff8baea32d7fa647453e50bd36775932c"
+                "name": "tuvalu.20261218T2100Z.areas.from-40b87a9e1011.patch",
+                "size": 117,
+                "sha256": "0992ea8ab2688989770c8250f6ae3a39bd94327d6bc1cff3ea0ddedd566b1c38",
+                "base_sha256": "40b87a9e1011feedcfa1d67c9e0e5cb733b8efaedf73013ab51f4f806b510c56"
               }
             ]
           },
           "search": {
             "name": "tuvalu.search",
             "size": 18536,
-            "sha256": "4993ceef0617f589bf0a2a8013e99784327e911419d094f5aaa8f2e715480ac4",
+            "sha256": "ffb81aa36ce3753e457684d4ce1f6a0c0102e1f2d5873192193bc035dcce6ce5",
             "patches": [
               {
-                "name": "tuvalu.search.from-14e44eb42469.patch",
-                "size": 704,
-                "sha256": "8467e096fa74188810d153096f5a3962a7ef067b0aefc46d4699ceb7a1ef1852",
-                "base_sha256": "14e44eb424694f8cdba685feab68d6c8f15a6b3dd8f456a952d55c3a056c75c9"
+                "name": "tuvalu.20261218T2100Z.search.from-4993ceef0617.patch",
+                "size": 582,
+                "sha256": "4496b4cd90a67ae0ba1e5a6634c9735193b56bedab9287be4c57e4dd938d1e75",
+                "base_sha256": "4993ceef0617f589bf0a2a8013e99784327e911419d094f5aaa8f2e715480ac4"
               }
             ]
           }
@@ -5058,38 +5058,6 @@
           "path": "graph/tuvalu/c19b21f610455930",
           "days": [
             "20261218"
-          ]
-        },
-        "bundle": {
-          "name": "tuvalu.tar.zst",
-          "size": 141538,
-          "sha256": "69ea11bbebeb318a8052b1fad24308f6535fcdde32278698622f05f6f6813b0c",
-          "members": [
-            {
-              "name": "tuvalu.1m.hxb",
-              "size": 130286,
-              "sha256": "f9daa440d9b18cd19411c09f9621aa19bf64f031536c63f59753fa8d39478e08"
-            },
-            {
-              "name": "tuvalu.route",
-              "size": 8328,
-              "sha256": "65ffa5f9a70b12951757cc2efeb44cf8da7250ec0e60e577d2cf690e741cb3d0"
-            },
-            {
-              "name": "tuvalu.areas",
-              "size": 457,
-              "sha256": "40b87a9e1011feedcfa1d67c9e0e5cb733b8efaedf73013ab51f4f806b510c56"
-            },
-            {
-              "name": "tuvalu.search",
-              "size": 18536,
-              "sha256": "4993ceef0617f589bf0a2a8013e99784327e911419d094f5aaa8f2e715480ac4"
-            },
-            {
-              "name": "tuvalu.coverage.geojson",
-              "size": 420,
-              "sha256": "698362ffdf39c263fcc6435ebdf4f8f562665ba84bdfb8a26b197b5c5819c7d0"
-            }
           ]
         }
       }
@@ -5509,5 +5477,5 @@
       }
     }
   },
-  "updated": "2026-12-18T21:27:36Z"
+  "updated": "2026-12-18T21:27:45Z"
 }
