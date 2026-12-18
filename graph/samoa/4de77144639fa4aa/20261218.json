@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:47:33Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "samoa.1m.hxb",
+      "sha256": "688d8f4683f868e2e4c0e79600df319891e10a0348a1c3ce40f67eeef6b06fd1",
+      "size": 932759
+     },
+     {
+      "name": "samoa.route",
+      "sha256": "6584dc663f6daa4f8771296f4d1066a2a00e64352c510046a3910df02b199626",
+      "size": 156624
+     },
+     {
+      "name": "samoa.areas",
+      "sha256": "63415abb40e72ec3900be882d1db139128d3eacc8c76d575761e13a046f90960",
+      "size": 1111
+     },
+     {
+      "name": "samoa.search",
+      "sha256": "517eb5f7ffd70a6d2b5fa039ab0ce57ac36eabdb44267ece305f2e79497d01ad",
+      "size": 295467
+     },
+     {
+      "name": "samoa.coverage.geojson",
+      "sha256": "eebc97c640c3421e6aa6bd609ba20d7b5a6c6ff0d5123b1831480252b7e44b20",
+      "size": 567
+     }
+    ],
+    "name": "samoa.tar.zst",
+    "sha256": "5b4e4410bd3913a95e2de1ac4c33a413173f223fbf448709d91032b6459297f5",
+    "size": 1201529
+   },
+   "epoch": "4de77144639fa4aa",
+   "epoch_started": "2026-12-18T12:47:33Z",
+   "files": {
+    "areas": {
+     "name": "samoa.areas",
+     "sha256": "63415abb40e72ec3900be882d1db139128d3eacc8c76d575761e13a046f90960",
+     "size": 1111
+    },
+    "hxb": {
+     "name": "samoa.1m.hxb",
+     "sha256": "688d8f4683f868e2e4c0e79600df319891e10a0348a1c3ce40f67eeef6b06fd1",
+     "size": 932759
+    },
+    "route": {
+     "name": "samoa.route",
+     "sha256": "6584dc663f6daa4f8771296f4d1066a2a00e64352c510046a3910df02b199626",
+     "size": 156624
+    },
+    "search": {
+     "name": "samoa.search",
+     "sha256": "517eb5f7ffd70a6d2b5fa039ab0ce57ac36eabdb44267ece305f2e79497d01ad",
+     "size": 295467
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "samoa",
+   "release": "data-2026-12-18-r50292356070",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "4de77144639fa4aa",
+ "region": "samoa",
+ "schema": 1
+}
