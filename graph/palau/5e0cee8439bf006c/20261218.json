@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:43:44Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "palau.1m.hxb",
+      "sha256": "9d18a26fbb1d1650242a3459c797f9821cf295a7b83c45191e34921552db3397",
+      "size": 308353
+     },
+     {
+      "name": "palau.route",
+      "sha256": "24aa97d17c2453a9a58bfbfe2e9300ebce7413364241a9ec3341b5c1528fa861",
+      "size": 22856
+     },
+     {
+      "name": "palau.areas",
+      "sha256": "77966586a086dccf210150f57c8bde0d6e1d72e9b839fe0388faf8e40c6a9fbf",
+      "size": 1081
+     },
+     {
+      "name": "palau.search",
+      "sha256": "cafc99baeed7b84c626d2ac3f612d7876543c9ffb5984d0f9a80cb1faed5c79b",
+      "size": 75219
+     },
+     {
+      "name": "palau.coverage.geojson",
+      "sha256": "e98c6bb09b48b8c1b628de55bbf8ca8e99d078beb1dde847372d2b0af861395b",
+      "size": 582
+     }
+    ],
+    "name": "palau.tar.zst",
+    "sha256": "22d68e2c02f0cf5b431bd18256812940676e94afcaa71b356d684fc22af7ffd7",
+    "size": 364955
+   },
+   "epoch": "5e0cee8439bf006c",
+   "epoch_started": "2026-12-18T12:43:44Z",
+   "files": {
+    "areas": {
+     "name": "palau.areas",
+     "sha256": "77966586a086dccf210150f57c8bde0d6e1d72e9b839fe0388faf8e40c6a9fbf",
+     "size": 1081
+    },
+    "hxb": {
+     "name": "palau.1m.hxb",
+     "sha256": "9d18a26fbb1d1650242a3459c797f9821cf295a7b83c45191e34921552db3397",
+     "size": 308353
+    },
+    "route": {
+     "name": "palau.route",
+     "sha256": "24aa97d17c2453a9a58bfbfe2e9300ebce7413364241a9ec3341b5c1528fa861",
+     "size": 22856
+    },
+    "search": {
+     "name": "palau.search",
+     "sha256": "cafc99baeed7b84c626d2ac3f612d7876543c9ffb5984d0f9a80cb1faed5c79b",
+     "size": 75219
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "palau",
+   "release": "data-2026-12-18-r50292356070",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "5e0cee8439bf006c",
+ "region": "palau",
+ "schema": 1
+}
