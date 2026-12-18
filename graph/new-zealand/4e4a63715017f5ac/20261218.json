@@ -172,6 +172,79 @@
    "sequenceNumber": 125046,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-18T13:00:00Z"
+  },
+  {
+   "build": "20261218T2100Z",
+   "built": "2026-12-18T21:24:37Z",
+   "epoch": "4e4a63715017f5ac",
+   "epoch_started": "2026-12-18T12:13:29Z",
+   "files": {
+    "areas": {
+     "name": "new-zealand.areas",
+     "sha256": "b80b6b310c06ec7e092ee7df43ab6baf53ab826da518e4daa98e6de5cea43cbe",
+     "size": 27829
+    },
+    "hxb": {
+     "name": "new-zealand.1m.hxb",
+     "sha256": "6e669ef1f14e917e595ce2cb15e0d9fa868003b1a2fc724668a1dc129ea0ad91",
+     "size": 113665507
+    },
+    "route": {
+     "name": "new-zealand.route",
+     "sha256": "0d19a283a7705fc51b89a4de1bc34ca3c6ca8a7819281eb169551db87e5b73b0",
+     "size": 27118504
+    },
+    "search": {
+     "name": "new-zealand.search",
+     "sha256": "1e66e9acf765614acdd76f6d3d78e1890a7bfd52b352edc23bce00b86b5cec68",
+     "size": 42050719
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "3043ea46023db1f99480fe4c43b83a6fc1c1509776a380c15c5c4321f90b152c",
+      "from": "20261218T1300Z",
+      "name": "new-zealand.20261218T2100Z.areas.from-3043ea46023d.patch",
+      "sha256": "cc513af81e50b6461b0b90111d53149d9736f20d5e70c804bbcaaa919de87489",
+      "size": 201
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "a85f2a5ceb1f54c17519ef7a989e6d79f091fbb32e015a4d587277b11374e0b4",
+      "from": "20261218T1300Z",
+      "name": "new-zealand.20261218T2100Z.1m.from-a85f2a5ceb1f.patch",
+      "sha256": "ba553c341675113382e85cf8bfd8b1e04250883aeb97364d6e49301802bc7397",
+      "size": 851973
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "d451da524f898f2205dcb0ce488f3717cfe5fb02274220f20c1e2b8dd905e7c9",
+      "from": "20261218T1300Z",
+      "name": "new-zealand.20261218T2100Z.route.from-d451da524f89.patch",
+      "sha256": "66023fe819851fc7714bef7b3b272da00c372ecfd2375a47e09c2cb5140ff6c0",
+      "size": 273520
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "7ca662c4b71d25b7b08ba85a48e3af7406f506495aa3d79c4503e7a69d0fab24",
+      "from": "20261218T1300Z",
+      "name": "new-zealand.20261218T2100Z.search.from-7ca662c4b71d.patch",
+      "sha256": "7860c18e6b6cbbc6bc319773baaf7b08d7a530ca7590caa12d289044dc292764",
+      "size": 1589
+     }
+    ]
+   },
+   "region": "new-zealand",
+   "release": "patches-2026-12-18",
+   "sequenceNumber": 125054,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T21:00:00Z"
   }
  ],
  "day": "20261218",
