@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1300Z",
+   "built": "2026-12-18T13:21:06Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "fiji-east.1m.hxb",
+      "sha256": "d1b428eaff4d1ec1887dbadc276dfa846c2ed16be13cec40bd08a336149da049",
+      "size": 261321
+     },
+     {
+      "name": "fiji-east.route",
+      "sha256": "3d7f896aeb3d79f78b5e083cb2cd59dbec1b8b91f3fcc2da245bad415051e198",
+      "size": 14664
+     },
+     {
+      "name": "fiji-east.areas",
+      "sha256": "05ed6d28d7c9b7095f4307238a7e256a88a6fc0b876ad2d731931c840d95febf",
+      "size": 120
+     },
+     {
+      "name": "fiji-east.search",
+      "sha256": "c00f1d31df4381dedcabc6e41d8be4e49a4a322175dcd1f15dad6c56f984a413",
+      "size": 23224
+     },
+     {
+      "name": "fiji-east.coverage.geojson",
+      "sha256": "6c0e24b5def1cbbab512391c19ac1068354331cc08fd97adfc03f3b5603a2d68",
+      "size": 635
+     }
+    ],
+    "name": "fiji-east.tar.zst",
+    "sha256": "09d92ce1dfc0a00020c63efe87c33a2e47f712ccf4fc21aea08760fed24d50db",
+    "size": 282150
+   },
+   "epoch": "659cfa64ae09726f",
+   "epoch_started": "2026-12-18T13:21:06Z",
+   "files": {
+    "areas": {
+     "name": "fiji-east.areas",
+     "sha256": "05ed6d28d7c9b7095f4307238a7e256a88a6fc0b876ad2d731931c840d95febf",
+     "size": 120
+    },
+    "hxb": {
+     "name": "fiji-east.1m.hxb",
+     "sha256": "d1b428eaff4d1ec1887dbadc276dfa846c2ed16be13cec40bd08a336149da049",
+     "size": 261321
+    },
+    "route": {
+     "name": "fiji-east.route",
+     "sha256": "3d7f896aeb3d79f78b5e083cb2cd59dbec1b8b91f3fcc2da245bad415051e198",
+     "size": 14664
+    },
+    "search": {
+     "name": "fiji-east.search",
+     "sha256": "c00f1d31df4381dedcabc6e41d8be4e49a4a322175dcd1f15dad6c56f984a413",
+     "size": 23224
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "fiji-east",
+   "release": "data-2026-12-18-r50302422120",
+   "sequenceNumber": 125046,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T13:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "659cfa64ae09726f",
+ "region": "fiji-east",
+ "schema": 1
+}
