@@ -3020,66 +3020,66 @@
         "source": "openstreetmap.fr-parent"
       },
       "head": {
-        "build": "20261218T1300Z",
-        "release": "data-2026-12-18-r50302422120",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-18T13:00:00Z",
-        "sequenceNumber": 125046,
-        "built": "2026-12-18T13:16:16Z",
+        "build": "20261218T2100Z",
+        "release": "patches-2026-12-18",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-18T21:00:00Z",
+        "sequenceNumber": 125054,
+        "built": "2026-12-18T21:24:37Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "4e4a63715017f5ac",
         "epoch_started": "2026-12-18T12:13:29Z",
         "files": {
           "hxb": {
             "name": "new-zealand.1m.hxb",
-            "size": 113649977,
-            "sha256": "a85f2a5ceb1f54c17519ef7a989e6d79f091fbb32e015a4d587277b11374e0b4",
+            "size": 113665507,
+            "sha256": "6e669ef1f14e917e595ce2cb15e0d9fa868003b1a2fc724668a1dc129ea0ad91",
             "patches": [
               {
-                "name": "new-zealand.1m.from-e8f5924af7ec.patch",
-                "size": 611994,
-                "sha256": "a5aa7a2130a6d84438ad9e0a96ebd3ab87b59b376e8ec4c0d797a80be9b17ed6",
-                "base_sha256": "e8f5924af7ec7a05628ba787ed24903f07e84ace1381260a285011082c81aaa1"
+                "name": "new-zealand.20261218T2100Z.1m.from-a85f2a5ceb1f.patch",
+                "size": 851973,
+                "sha256": "ba553c341675113382e85cf8bfd8b1e04250883aeb97364d6e49301802bc7397",
+                "base_sha256": "a85f2a5ceb1f54c17519ef7a989e6d79f091fbb32e015a4d587277b11374e0b4"
               }
             ]
           },
           "route": {
             "name": "new-zealand.route",
-            "size": 27225768,
-            "sha256": "d451da524f898f2205dcb0ce488f3717cfe5fb02274220f20c1e2b8dd905e7c9",
+            "size": 27118504,
+            "sha256": "0d19a283a7705fc51b89a4de1bc34ca3c6ca8a7819281eb169551db87e5b73b0",
             "patches": [
               {
-                "name": "new-zealand.route.from-4a95d2e60c73.patch",
-                "size": 23792,
-                "sha256": "49754b7a20564264dbb8609f03ff699df3dd595e6e9939cae5eb05013a66686b",
-                "base_sha256": "4a95d2e60c73d53520e464926ba4f1427a0ee1795b03e0b0a55ccd2174c71484"
+                "name": "new-zealand.20261218T2100Z.route.from-d451da524f89.patch",
+                "size": 273520,
+                "sha256": "66023fe819851fc7714bef7b3b272da00c372ecfd2375a47e09c2cb5140ff6c0",
+                "base_sha256": "d451da524f898f2205dcb0ce488f3717cfe5fb02274220f20c1e2b8dd905e7c9"
               }
             ]
           },
           "areas": {
             "name": "new-zealand.areas",
             "size": 27829,
-            "sha256": "3043ea46023db1f99480fe4c43b83a6fc1c1509776a380c15c5c4321f90b152c",
+            "sha256": "b80b6b310c06ec7e092ee7df43ab6baf53ab826da518e4daa98e6de5cea43cbe",
             "patches": [
               {
-                "name": "new-zealand.areas.from-7d8a8bfccc58.patch",
-                "size": 125,
-                "sha256": "6ae0b6922b87a553e166ae511216bac4d89e869346961bf07c2a9c5442e35b15",
-                "base_sha256": "7d8a8bfccc58947f878aa430c4634046ac3357598477fec0cae683bc96f765f1"
+                "name": "new-zealand.20261218T2100Z.areas.from-3043ea46023d.patch",
+                "size": 201,
+                "sha256": "cc513af81e50b6461b0b90111d53149d9736f20d5e70c804bbcaaa919de87489",
+                "base_sha256": "3043ea46023db1f99480fe4c43b83a6fc1c1509776a380c15c5c4321f90b152c"
               }
             ]
           },
           "search": {
             "name": "new-zealand.search",
-            "size": 42050479,
-            "sha256": "7ca662c4b71d25b7b08ba85a48e3af7406f506495aa3d79c4503e7a69d0fab24",
+            "size": 42050719,
+            "sha256": "1e66e9acf765614acdd76f6d3d78e1890a7bfd52b352edc23bce00b86b5cec68",
             "patches": [
               {
-                "name": "new-zealand.search.from-494cf5b76703.patch",
-                "size": 8745,
-                "sha256": "84be93036c2fe2eb8ca82151b4f6bc9189649cd4c5a768ad20399e40c54a626b",
-                "base_sha256": "494cf5b767038b3db56dccd7ed5a2428f58705ed74b143ff108ccef40f3009ca"
+                "name": "new-zealand.20261218T2100Z.search.from-7ca662c4b71d.patch",
+                "size": 1589,
+                "sha256": "7860c18e6b6cbbc6bc319773baaf7b08d7a530ca7590caa12d289044dc292764",
+                "base_sha256": "7ca662c4b71d25b7b08ba85a48e3af7406f506495aa3d79c4503e7a69d0fab24"
               }
             ]
           }
@@ -3088,38 +3088,6 @@
           "path": "graph/new-zealand/4e4a63715017f5ac",
           "days": [
             "20261218"
-          ]
-        },
-        "bundle": {
-          "name": "new-zealand.tar.zst",
-          "size": 156932614,
-          "sha256": "86ee8d258ae5550158e8618373196529573fad1ebad7db4d99496dbfdaf0032d",
-          "members": [
-            {
-              "name": "new-zealand.1m.hxb",
-              "size": 113649977,
-              "sha256": "a85f2a5ceb1f54c17519ef7a989e6d79f091fbb32e015a4d587277b11374e0b4"
-            },
-            {
-              "name": "new-zealand.route",
-              "size": 27225768,
-              "sha256": "d451da524f898f2205dcb0ce488f3717cfe5fb02274220f20c1e2b8dd905e7c9"
-            },
-            {
-              "name": "new-zealand.areas",
-              "size": 27829,
-              "sha256": "3043ea46023db1f99480fe4c43b83a6fc1c1509776a380c15c5c4321f90b152c"
-            },
-            {
-              "name": "new-zealand.search",
-              "size": 42050479,
-              "sha256": "7ca662c4b71d25b7b08ba85a48e3af7406f506495aa3d79c4503e7a69d0fab24"
-            },
-            {
-              "name": "new-zealand.coverage.geojson",
-              "size": 425,
-              "sha256": "f1afbb7a58e933965a803e29e39e074c100fdc14dd464d305e52e63fb6518960"
-            }
           ]
         }
       }
@@ -5865,5 +5833,5 @@
       }
     }
   },
-  "updated": "2026-12-18T21:24:25Z"
+  "updated": "2026-12-18T21:24:49Z"
 }
