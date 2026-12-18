@@ -3031,13 +3031,13 @@
         "source": "openstreetmap.fr-parent"
       },
       "head": {
-        "build": "20261218T1300Z",
-        "release": "data-2026-12-18-r50302422120",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-18T13:00:00Z",
-        "sequenceNumber": 125046,
-        "built": "2026-12-18T13:22:18Z",
+        "build": "20261218T2100Z",
+        "release": "patches-2026-12-18",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-18T21:00:00Z",
+        "sequenceNumber": 125054,
+        "built": "2026-12-18T21:27:26Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "0dcdd176b86354a8",
         "epoch_started": "2026-12-18T12:40:25Z",
@@ -3048,23 +3048,23 @@
             "sha256": "10dd52e13e3121a70b27e221e3f7f6d47ed2b5e31d846db6fbb7f04d61c35cfe",
             "patches": [
               {
-                "name": "niue.1m.from-db6cf9280709.patch",
-                "size": 4434,
-                "sha256": "6822a7674f7b7d31337e52cd81aca6324e1f10a73535feb926090b8457390b0a",
-                "base_sha256": "db6cf9280709bddca3d0ee26a45b43612dd0e25e17f61df0df806ace0b2f719a"
+                "name": "niue.20261218T2100Z.1m.from-10dd52e13e31.patch",
+                "size": 1002,
+                "sha256": "536dad81380baa3d789ab3b1839ad2ff1ed11776ce8ae4f81b0c43dca59006d8",
+                "base_sha256": "10dd52e13e3121a70b27e221e3f7f6d47ed2b5e31d846db6fbb7f04d61c35cfe"
               }
             ]
           },
           "route": {
             "name": "niue.route",
             "size": 11848,
-            "sha256": "89e464ddbc0818a3cbb12b15a502b85db0c3bcc714d0081d9cfd0d2db92f8597",
+            "sha256": "485eba59640607c1a5bd178bb234a1196dcf8885675382ab5c124cc8c6672eeb",
             "patches": [
               {
-                "name": "niue.route.from-2849ec8341bf.patch",
-                "size": 1427,
-                "sha256": "33fe80df53767f2ec494d0bb1320e2473b51e315b4f02faec1e79fde45016c91",
-                "base_sha256": "2849ec8341bf081e78a04934cdd47738dde4aec61b928bc4b651b473437d0737"
+                "name": "niue.20261218T2100Z.route.from-89e464ddbc08.patch",
+                "size": 1428,
+                "sha256": "427eca6634042954bb7562fff0693f0b0f5c920c4e0a219f35c6fb210836f93d",
+                "base_sha256": "89e464ddbc0818a3cbb12b15a502b85db0c3bcc714d0081d9cfd0d2db92f8597"
               }
             ]
           },
@@ -3074,10 +3074,10 @@
             "sha256": "8956f7acce92d4fddcd927e251d300a90322a2288bae08b1f0c77aac69d06964",
             "patches": [
               {
-                "name": "niue.areas.from-4dba78449603.patch",
-                "size": 120,
-                "sha256": "da2bf4ec1fd1f93522d6d953bfb5bb61ebad344dea3dfa14e82c29f66f54b637",
-                "base_sha256": "4dba78449603d04cf8f3691ebb7a230ba6b79bf6e0ec4699bc71094389338de5"
+                "name": "niue.20261218T2100Z.areas.from-8956f7acce92.patch",
+                "size": 107,
+                "sha256": "485489bbb974883f199bde38aae05ad0a0c02567952dc1009d63d9374088bfaf",
+                "base_sha256": "8956f7acce92d4fddcd927e251d300a90322a2288bae08b1f0c77aac69d06964"
               }
             ]
           },
@@ -3087,10 +3087,10 @@
             "sha256": "bf76113b7cf284abb20bd22de380ea42b4bb30c4bbfab1e23aa4c4285f9aefdf",
             "patches": [
               {
-                "name": "niue.search.from-1e956ccf0023.patch",
+                "name": "niue.20261218T2100Z.search.from-bf76113b7cf2.patch",
                 "size": 584,
-                "sha256": "c119c9d303a465aff5f15f329ff81311532a1127a6f886341792e029cc5c3139",
-                "base_sha256": "1e956ccf00233cd1a377b05e162c089fb707d46a2323c0603daca349cf49f21d"
+                "sha256": "f4b6d629cb0b1c6891009afeb2cde7e8f8fb47fa5af00ff5433978660cff0351",
+                "base_sha256": "bf76113b7cf284abb20bd22de380ea42b4bb30c4bbfab1e23aa4c4285f9aefdf"
               }
             ]
           }
@@ -3099,38 +3099,6 @@
           "path": "graph/niue/0dcdd176b86354a8",
           "days": [
             "20261218"
-          ]
-        },
-        "bundle": {
-          "name": "niue.tar.zst",
-          "size": 140621,
-          "sha256": "077d704e16f6ec77bfd49e269eb46ffad525688ade97ed066b07edabb9e6b098",
-          "members": [
-            {
-              "name": "niue.1m.hxb",
-              "size": 120048,
-              "sha256": "10dd52e13e3121a70b27e221e3f7f6d47ed2b5e31d846db6fbb7f04d61c35cfe"
-            },
-            {
-              "name": "niue.route",
-              "size": 11848,
-              "sha256": "89e464ddbc0818a3cbb12b15a502b85db0c3bcc714d0081d9cfd0d2db92f8597"
-            },
-            {
-              "name": "niue.areas",
-              "size": 764,
-              "sha256": "8956f7acce92d4fddcd927e251d300a90322a2288bae08b1f0c77aac69d06964"
-            },
-            {
-              "name": "niue.search",
-              "size": 29056,
-              "sha256": "bf76113b7cf284abb20bd22de380ea42b4bb30c4bbfab1e23aa4c4285f9aefdf"
-            },
-            {
-              "name": "niue.coverage.geojson",
-              "size": 571,
-              "sha256": "1c3285b664893df693077d5ba38d138b7042f8028f427e7195034e1b133a21c0"
-            }
           ]
         }
       }
@@ -5541,5 +5509,5 @@
       }
     }
   },
-  "updated": "2026-12-18T21:27:32Z"
+  "updated": "2026-12-18T21:27:36Z"
 }
