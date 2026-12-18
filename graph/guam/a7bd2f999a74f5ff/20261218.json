@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:30:02Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "guam.1m.hxb",
+      "sha256": "3d92c4d076f8c55d364e1260baea6cc2f2b0e30ef731474e7a7c6f121cc5ae41",
+      "size": 751566
+     },
+     {
+      "name": "guam.route",
+      "sha256": "65e38eb99c5dd514c988443497c0efe6d8ecf41e7b5098b4ca39f4b10e81d2d9",
+      "size": 302344
+     },
+     {
+      "name": "guam.areas",
+      "sha256": "4b18ac199c1e9dbeff5107e97de9d3c777f5f6495af464cb431cbf36a8d08906",
+      "size": 1387
+     },
+     {
+      "name": "guam.search",
+      "sha256": "7a19a28f302d3fd5cf76a8d0df828a8256dcc55a600a7ab2ca55ab0b983dd61d",
+      "size": 370638
+     },
+     {
+      "name": "guam.coverage.geojson",
+      "sha256": "a647c1c12842c9cd74c21dd23ff46098da648c42709acb6384f2d31f55b050fa",
+      "size": 549
+     }
+    ],
+    "name": "guam.tar.zst",
+    "sha256": "f689b30908614c554fcb7441a766b35976881fdee0e3d26b507094ae59ac6bd7",
+    "size": 1165526
+   },
+   "epoch": "a7bd2f999a74f5ff",
+   "epoch_started": "2026-12-18T12:30:02Z",
+   "files": {
+    "areas": {
+     "name": "guam.areas",
+     "sha256": "4b18ac199c1e9dbeff5107e97de9d3c777f5f6495af464cb431cbf36a8d08906",
+     "size": 1387
+    },
+    "hxb": {
+     "name": "guam.1m.hxb",
+     "sha256": "3d92c4d076f8c55d364e1260baea6cc2f2b0e30ef731474e7a7c6f121cc5ae41",
+     "size": 751566
+    },
+    "route": {
+     "name": "guam.route",
+     "sha256": "65e38eb99c5dd514c988443497c0efe6d8ecf41e7b5098b4ca39f4b10e81d2d9",
+     "size": 302344
+    },
+    "search": {
+     "name": "guam.search",
+     "sha256": "7a19a28f302d3fd5cf76a8d0df828a8256dcc55a600a7ab2ca55ab0b983dd61d",
+     "size": 370638
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "guam",
+   "release": "data-2026-12-18-r50292356070",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "a7bd2f999a74f5ff",
+ "region": "guam",
+ "schema": 1
+}
