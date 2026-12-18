@@ -67,6 +67,111 @@
    "sequenceNumber": 125045,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-18T12:00:00Z"
+  },
+  {
+   "build": "20261218T1300Z",
+   "built": "2026-12-18T13:22:18Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "niue.1m.hxb",
+      "sha256": "10dd52e13e3121a70b27e221e3f7f6d47ed2b5e31d846db6fbb7f04d61c35cfe",
+      "size": 120048
+     },
+     {
+      "name": "niue.route",
+      "sha256": "89e464ddbc0818a3cbb12b15a502b85db0c3bcc714d0081d9cfd0d2db92f8597",
+      "size": 11848
+     },
+     {
+      "name": "niue.areas",
+      "sha256": "8956f7acce92d4fddcd927e251d300a90322a2288bae08b1f0c77aac69d06964",
+      "size": 764
+     },
+     {
+      "name": "niue.search",
+      "sha256": "bf76113b7cf284abb20bd22de380ea42b4bb30c4bbfab1e23aa4c4285f9aefdf",
+      "size": 29056
+     },
+     {
+      "name": "niue.coverage.geojson",
+      "sha256": "1c3285b664893df693077d5ba38d138b7042f8028f427e7195034e1b133a21c0",
+      "size": 571
+     }
+    ],
+    "name": "niue.tar.zst",
+    "sha256": "077d704e16f6ec77bfd49e269eb46ffad525688ade97ed066b07edabb9e6b098",
+    "size": 140621
+   },
+   "epoch": "0dcdd176b86354a8",
+   "epoch_started": "2026-12-18T12:40:25Z",
+   "files": {
+    "areas": {
+     "name": "niue.areas",
+     "sha256": "8956f7acce92d4fddcd927e251d300a90322a2288bae08b1f0c77aac69d06964",
+     "size": 764
+    },
+    "hxb": {
+     "name": "niue.1m.hxb",
+     "sha256": "10dd52e13e3121a70b27e221e3f7f6d47ed2b5e31d846db6fbb7f04d61c35cfe",
+     "size": 120048
+    },
+    "route": {
+     "name": "niue.route",
+     "sha256": "89e464ddbc0818a3cbb12b15a502b85db0c3bcc714d0081d9cfd0d2db92f8597",
+     "size": 11848
+    },
+    "search": {
+     "name": "niue.search",
+     "sha256": "bf76113b7cf284abb20bd22de380ea42b4bb30c4bbfab1e23aa4c4285f9aefdf",
+     "size": 29056
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "4dba78449603d04cf8f3691ebb7a230ba6b79bf6e0ec4699bc71094389338de5",
+      "from": "20261218T1200Z",
+      "name": "niue.areas.from-4dba78449603.patch",
+      "sha256": "da2bf4ec1fd1f93522d6d953bfb5bb61ebad344dea3dfa14e82c29f66f54b637",
+      "size": 120
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "db6cf9280709bddca3d0ee26a45b43612dd0e25e17f61df0df806ace0b2f719a",
+      "from": "20261218T1200Z",
+      "name": "niue.1m.from-db6cf9280709.patch",
+      "sha256": "6822a7674f7b7d31337e52cd81aca6324e1f10a73535feb926090b8457390b0a",
+      "size": 4434
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "2849ec8341bf081e78a04934cdd47738dde4aec61b928bc4b651b473437d0737",
+      "from": "20261218T1200Z",
+      "name": "niue.route.from-2849ec8341bf.patch",
+      "sha256": "33fe80df53767f2ec494d0bb1320e2473b51e315b4f02faec1e79fde45016c91",
+      "size": 1427
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "1e956ccf00233cd1a377b05e162c089fb707d46a2323c0603daca349cf49f21d",
+      "from": "20261218T1200Z",
+      "name": "niue.search.from-1e956ccf0023.patch",
+      "sha256": "c119c9d303a465aff5f15f329ff81311532a1127a6f886341792e029cc5c3139",
+      "size": 584
+     }
+    ]
+   },
+   "region": "niue",
+   "release": "data-2026-12-18-r50302422120",
+   "sequenceNumber": 125046,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T13:00:00Z"
   }
  ],
  "day": "20261218",
