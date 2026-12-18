@@ -44,18 +44,20 @@
   "regions": [
     {
       "id": "american-samoa",
-      "osmfr": "oceania/american_samoa",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/american-samoa.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "australia",
-      "osmfr": "oceania/australia",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/australia.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1,
@@ -73,99 +75,110 @@
     },
     {
       "id": "cook-islands",
-      "osmfr": "oceania/cook_islands",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/cook-islands.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "fiji-east",
-      "osmfr": "oceania/fiji_east",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/fiji-east.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "fiji-west",
-      "osmfr": "oceania/fiji_west",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/fiji-west.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "french-polynesia",
-      "osmfr": "oceania/polynesie",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/french-polynesia.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "guam",
-      "osmfr": "oceania/guam",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/guam.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "kiribati-east",
-      "osmfr": "oceania/kiribati_east",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/kiribati-east.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "kiribati-west",
-      "osmfr": "oceania/kiribati_west",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/kiribati-west.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "marshall-islands",
-      "osmfr": "oceania/marshall_islands",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/marshall-islands.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "micronesia",
-      "osmfr": "oceania/micronesia",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/micronesia.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "nauru",
-      "osmfr": "oceania/nauru",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/nauru.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "new-caledonia",
-      "osmfr": "oceania/new_caledonia",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/new-caledonia.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
@@ -193,108 +206,120 @@
     },
     {
       "id": "niue",
-      "osmfr": "oceania/niue",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/niue.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "northern-mariana-islands",
-      "osmfr": "oceania/northern_mariana_islands",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/northern-mariana-islands.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "palau",
-      "osmfr": "oceania/palau",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/palau.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "papua-new-guinea",
-      "osmfr": "oceania/papua_new_guinea",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/papua-new-guinea.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "pitcairn",
-      "osmfr": "oceania/pitcairn",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/pitcairn.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "samoa",
-      "osmfr": "oceania/samoa",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/samoa.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "solomon-islands",
-      "osmfr": "oceania/solomon_islands",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/solomon-islands.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "tokelau",
-      "osmfr": "oceania/tokelau",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/tokelau.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "tonga",
-      "osmfr": "oceania/tonga",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/tonga.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "tuvalu",
-      "osmfr": "oceania/tuvalu",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/tuvalu.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "vanuatu",
-      "osmfr": "oceania/vanuatu",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/vanuatu.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "wallis-and-futuna",
-      "osmfr": "oceania/wallis_et_futuna",
+      "osmfr_parent": "oceania",
+      "poly": "pipeline/polys/wallis-and-futuna.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1

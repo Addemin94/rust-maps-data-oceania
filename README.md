@@ -14,9 +14,11 @@ reusable workflows, documented in its `pipeline/README.md`) and the planet diffs
 | **`latest.json`**, `graph/` | on `main`: the newest build of every region and the patch graph; read by `rust-maps fetch` / `update` through the hub's index |
 | **This repo's pipeline** | `pipeline/regions.json` (the regions, `data_repo`, `hub_repo`), `pipeline/polys/`, and `.github/workflows/build-maps.yml`, `schedule.yml` (daily, 18:00 UTC) and `bases.yml`, calling the hub's at a pinned commit |
 
-**Regions** (26), all from openstreetmap.fr:
-- **25 from their own osm.fr extract:** `american-samoa`, `australia`, `cook-islands`, `fiji-east`, `fiji-west`, `french-polynesia`, `guam`, `kiribati-east`, `kiribati-west`, `marshall-islands`, `micronesia`, `nauru`, `new-caledonia`, `niue`, `northern-mariana-islands`, `palau`, `papua-new-guinea`, `pitcairn`, `samoa`, `solomon-islands`, `tokelau`, `tonga`, `tuvalu`, `vanuatu`, `wallis-and-futuna`.
-- **1 cut from osm.fr's oceania extract** (no extract of their own; `bases.yml`, polygon in `pipeline/polys/`): `new-zealand`. `new-zealand` is the main islands and Stewart Island (a rectangle; the Chatham Islands, east of the 180th meridian, are not included yet).
+**Regions** (26): `american-samoa`, `australia`, `cook-islands`, `fiji-east`, `fiji-west`, `french-polynesia`, `guam`, `kiribati-east`, `kiribati-west`, `marshall-islands`, `micronesia`, `nauru`, `new-caledonia`, `new-zealand`, `niue`, `northern-mariana-islands`, `palau`, `papua-new-guinea`, `pitcairn`, `samoa`, `solomon-islands`, `tokelau`, `tonga`, `tuvalu`, `vanuatu`, `wallis-and-futuna`. All are **cut from osm.fr's
+oceania extract**, downloaded once per re-cut by `bases.yml` (`rust-maps extract`, polygon in
+`pipeline/polys/`: osm.fr's extract polygon, or the country boundary where osm.fr has no
+extract); the schedule gate re-cuts every 35 days when the extract is newer, and every build
+rolls the regions forward with the planet's hourly diffs. `new-zealand` (the main islands and Stewart Island) and `tuvalu` have rectangles: their outlines cross the 180th meridian (the Chatham Islands are not included yet).
 
 ## Licence
 

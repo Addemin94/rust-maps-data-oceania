@@ -22,10 +22,11 @@ jobs:
     permissions:
       actions: write
       contents: read
-    uses: Addemin94/rust-maps-data/.github/workflows/pipeline-schedule.yml@47f66052e09a39e61275336ca2f155c7be3412d4
+    uses: Addemin94/rust-maps-data/.github/workflows/pipeline-schedule.yml@db2ac23680227640746e7578d1b65c4c1a44e9de
     with:
       dry_run: ${{ inputs.dry_run || false }}
       slot_hours: 24
       offset_hours: 18
       binaries_repo: Addemin94/rust-maps-data
-      pipeline_ref: 47f66052e09a39e61275336ca2f155c7be3412d4
+      bases_days: 35
+      pipeline_ref: db2ac23680227640746e7578d1b65c4c1a44e9de
