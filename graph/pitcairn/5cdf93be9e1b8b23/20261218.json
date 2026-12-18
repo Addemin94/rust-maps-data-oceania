@@ -67,6 +67,111 @@
    "sequenceNumber": 125045,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-18T12:00:00Z"
+  },
+  {
+   "build": "20261218T1300Z",
+   "built": "2026-12-18T13:23:15Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "pitcairn.1m.hxb",
+      "sha256": "70f67959f6cde92e260aefe46c01b079778ec0a5f16292c160405f83b1f56795",
+      "size": 49841
+     },
+     {
+      "name": "pitcairn.route",
+      "sha256": "c86973958776a77253fac202bf9951eb599dca8b558f02ecdebba9a3bf762198",
+      "size": 3592
+     },
+     {
+      "name": "pitcairn.areas",
+      "sha256": "cf25c6c2b781eaf61cf48b620f9a38f9197a06c80f254e2c137bf19f8f3be314",
+      "size": 189
+     },
+     {
+      "name": "pitcairn.search",
+      "sha256": "5b70b901cd09119b9df9d27fbe7bdbfeb72bf546cbb569629f325c77e260a70a",
+      "size": 8440
+     },
+     {
+      "name": "pitcairn.coverage.geojson",
+      "sha256": "e6788a37061c4527a2dbff712e1a9e015bec7732f2968d024e2df320a29c0441",
+      "size": 2131
+     }
+    ],
+    "name": "pitcairn.tar.zst",
+    "sha256": "390b90a809ef098c114c51b5da64bb73a27b8a9f427d3d64cefa0473fdc1dfda",
+    "size": 54471
+   },
+   "epoch": "5cdf93be9e1b8b23",
+   "epoch_started": "2026-12-18T12:47:07Z",
+   "files": {
+    "areas": {
+     "name": "pitcairn.areas",
+     "sha256": "cf25c6c2b781eaf61cf48b620f9a38f9197a06c80f254e2c137bf19f8f3be314",
+     "size": 189
+    },
+    "hxb": {
+     "name": "pitcairn.1m.hxb",
+     "sha256": "70f67959f6cde92e260aefe46c01b079778ec0a5f16292c160405f83b1f56795",
+     "size": 49841
+    },
+    "route": {
+     "name": "pitcairn.route",
+     "sha256": "c86973958776a77253fac202bf9951eb599dca8b558f02ecdebba9a3bf762198",
+     "size": 3592
+    },
+    "search": {
+     "name": "pitcairn.search",
+     "sha256": "5b70b901cd09119b9df9d27fbe7bdbfeb72bf546cbb569629f325c77e260a70a",
+     "size": 8440
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "99e86a827a7797ca2a6ed9154f54301e457e554a5163e44eb83df927d082301b",
+      "from": "20261218T1200Z",
+      "name": "pitcairn.areas.from-99e86a827a77.patch",
+      "sha256": "d9cc6e590cfcf9e64991cf780a8c880eb0557fb311c67ccd4621cf99829428fc",
+      "size": 123
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "b016f806ab1d0607b6e6f4638a0aaf2ea9207db6a103fba533ad9582cf79dd70",
+      "from": "20261218T1200Z",
+      "name": "pitcairn.1m.from-b016f806ab1d.patch",
+      "sha256": "3f8ec5cbd9900907de07eb5eaa67dda27341c88c87d3dca8d18ea78622724524",
+      "size": 11209
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "3db88ed69ed75e4dd6cc06ea9d4f6ac832390f067f75fb25d0fdb265a5781ac7",
+      "from": "20261218T1200Z",
+      "name": "pitcairn.route.from-3db88ed69ed7.patch",
+      "sha256": "b39571bcfc97f7345f87602b680566206f1e15ded793634ae68b55d8a99de6e1",
+      "size": 1288
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "3e0b6ae3b743f3b8e75ba36ce6a3a4d44a506d6a1a7ef584e791220004c4c4ae",
+      "from": "20261218T1200Z",
+      "name": "pitcairn.search.from-3e0b6ae3b743.patch",
+      "sha256": "0b1cd8dd918fc7cd756987b1540b33dd22ef4cb1ca3d4d909c0c02d89b5fb63a",
+      "size": 579
+     }
+    ]
+   },
+   "region": "pitcairn",
+   "release": "data-2026-12-18-r50302422120",
+   "sequenceNumber": 125046,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T13:00:00Z"
   }
  ],
  "day": "20261218",
