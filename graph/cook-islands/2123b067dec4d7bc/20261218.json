@@ -172,6 +172,79 @@
    "sequenceNumber": 125046,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-18T13:00:00Z"
+  },
+  {
+   "build": "20261218T2100Z",
+   "built": "2026-12-18T21:26:11Z",
+   "epoch": "2123b067dec4d7bc",
+   "epoch_started": "2026-12-18T12:18:23Z",
+   "files": {
+    "areas": {
+     "name": "cook-islands.areas",
+     "sha256": "384dc8b218c50572a79eb5e72174075207ac9c87a8e7cf78862f782d29b176ab",
+     "size": 985
+    },
+    "hxb": {
+     "name": "cook-islands.1m.hxb",
+     "sha256": "5ee93c5190cf6a89b93921e72f5c6499d830607916ba9164030a5960ec9ec28d",
+     "size": 299050
+    },
+    "route": {
+     "name": "cook-islands.route",
+     "sha256": "788584e78b0673f30c022e8ac18eccd2256461fc77d30d8f4cc0fcbef041f580",
+     "size": 29832
+    },
+    "search": {
+     "name": "cook-islands.search",
+     "sha256": "526d3760b6e029949e8714b12a8b59a109f4151bb00f9dd98b16a3c7378e37ec",
+     "size": 88918
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "12516a85f73fd991b655aaa3ffcb93d3d31cf8fa455f51776f71afa93d9975da",
+      "from": "20261218T1300Z",
+      "name": "cook-islands.20261218T2100Z.areas.from-12516a85f73f.patch",
+      "sha256": "e29829b2c35d3a546130ed3e56847886f8df6c1e64ba99ee7947c72a045cd4dc",
+      "size": 117
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "0fcc18bfaa5f994b5cdb67369047c9ca977db0fa5cb6c6c35dd410b729d1677d",
+      "from": "20261218T1300Z",
+      "name": "cook-islands.20261218T2100Z.1m.from-0fcc18bfaa5f.patch",
+      "sha256": "7bdc4bf759b9b7e6f850843f6d377f26856260cbc2a64f84ab97c7951045ce41",
+      "size": 4644
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "ad2a5209d5c8b410b3c968170400d7dd4a6aa752dad8d5d13bd525c5dd627ad8",
+      "from": "20261218T1300Z",
+      "name": "cook-islands.20261218T2100Z.route.from-ad2a5209d5c8.patch",
+      "sha256": "7f54c2479f9223e8d67f43701d5907463c9470535a7b613c2f52f9e58fcb9e07",
+      "size": 1452
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "592dc592d4b281e8b180daeb7d0395138c20ef4020de0021b83d82c9e1812bba",
+      "from": "20261218T1300Z",
+      "name": "cook-islands.20261218T2100Z.search.from-592dc592d4b2.patch",
+      "sha256": "88d6a15058cbf7541415861d3b3f70fb7756e7dde94bd72af1e8cea3fd03378f",
+      "size": 585
+     }
+    ]
+   },
+   "region": "cook-islands",
+   "release": "patches-2026-12-18",
+   "sequenceNumber": 125054,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T21:00:00Z"
   }
  ],
  "day": "20261218",
