@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:49:40Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "solomon-islands.1m.hxb",
+      "sha256": "2a2efb34453a7440c0cff9f70ec44348447e8d57d464f7bb4637be56fea1f9fb",
+      "size": 3576575
+     },
+     {
+      "name": "solomon-islands.route",
+      "sha256": "bbfcd62babbce1360614dff8980d26436708490521f767dd72f45f7191c39e5c",
+      "size": 239008
+     },
+     {
+      "name": "solomon-islands.areas",
+      "sha256": "91e1cc889c1f8df0268a72fadb6aefa3d34d6486b3218add409081ebf86b8e8a",
+      "size": 10278
+     },
+     {
+      "name": "solomon-islands.search",
+      "sha256": "bdb9781ec7b40e095c09b6586af2f79782ef62077029d3354c2580c8df3e788a",
+      "size": 194192
+     },
+     {
+      "name": "solomon-islands.coverage.geojson",
+      "sha256": "2f6a91459f593a80156726dcf03b66acd258dbf55bd4fe81100c6c4a20101043",
+      "size": 845
+     }
+    ],
+    "name": "solomon-islands.tar.zst",
+    "sha256": "84a99c3360847e638371ca82f147c3b00e2a8e65999a4b1578b151d726def220",
+    "size": 3863227
+   },
+   "epoch": "2b8040b6ff8c4391",
+   "epoch_started": "2026-12-18T12:49:40Z",
+   "files": {
+    "areas": {
+     "name": "solomon-islands.areas",
+     "sha256": "91e1cc889c1f8df0268a72fadb6aefa3d34d6486b3218add409081ebf86b8e8a",
+     "size": 10278
+    },
+    "hxb": {
+     "name": "solomon-islands.1m.hxb",
+     "sha256": "2a2efb34453a7440c0cff9f70ec44348447e8d57d464f7bb4637be56fea1f9fb",
+     "size": 3576575
+    },
+    "route": {
+     "name": "solomon-islands.route",
+     "sha256": "bbfcd62babbce1360614dff8980d26436708490521f767dd72f45f7191c39e5c",
+     "size": 239008
+    },
+    "search": {
+     "name": "solomon-islands.search",
+     "sha256": "bdb9781ec7b40e095c09b6586af2f79782ef62077029d3354c2580c8df3e788a",
+     "size": 194192
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "solomon-islands",
+   "release": "data-2026-12-18-r50292356070",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "2b8040b6ff8c4391",
+ "region": "solomon-islands",
+ "schema": 1
+}
