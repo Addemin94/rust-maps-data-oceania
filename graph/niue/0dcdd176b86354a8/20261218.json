@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:40:25Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "niue.1m.hxb",
+      "sha256": "db6cf9280709bddca3d0ee26a45b43612dd0e25e17f61df0df806ace0b2f719a",
+      "size": 120050
+     },
+     {
+      "name": "niue.route",
+      "sha256": "2849ec8341bf081e78a04934cdd47738dde4aec61b928bc4b651b473437d0737",
+      "size": 11848
+     },
+     {
+      "name": "niue.areas",
+      "sha256": "4dba78449603d04cf8f3691ebb7a230ba6b79bf6e0ec4699bc71094389338de5",
+      "size": 764
+     },
+     {
+      "name": "niue.search",
+      "sha256": "1e956ccf00233cd1a377b05e162c089fb707d46a2323c0603daca349cf49f21d",
+      "size": 29056
+     },
+     {
+      "name": "niue.coverage.geojson",
+      "sha256": "ba5b9647c260928b370efc5bc6e2695b44ba2f06123e2671ed6f0030c2ba062a",
+      "size": 564
+     }
+    ],
+    "name": "niue.tar.zst",
+    "sha256": "c92908cbc9567d739a7bea92aa4f645ca14a0d7855eaf1e02793554f880f5f3d",
+    "size": 140512
+   },
+   "epoch": "0dcdd176b86354a8",
+   "epoch_started": "2026-12-18T12:40:25Z",
+   "files": {
+    "areas": {
+     "name": "niue.areas",
+     "sha256": "4dba78449603d04cf8f3691ebb7a230ba6b79bf6e0ec4699bc71094389338de5",
+     "size": 764
+    },
+    "hxb": {
+     "name": "niue.1m.hxb",
+     "sha256": "db6cf9280709bddca3d0ee26a45b43612dd0e25e17f61df0df806ace0b2f719a",
+     "size": 120050
+    },
+    "route": {
+     "name": "niue.route",
+     "sha256": "2849ec8341bf081e78a04934cdd47738dde4aec61b928bc4b651b473437d0737",
+     "size": 11848
+    },
+    "search": {
+     "name": "niue.search",
+     "sha256": "1e956ccf00233cd1a377b05e162c089fb707d46a2323c0603daca349cf49f21d",
+     "size": 29056
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "niue",
+   "release": "data-2026-12-18-r50292356070",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "0dcdd176b86354a8",
+ "region": "niue",
+ "schema": 1
+}
