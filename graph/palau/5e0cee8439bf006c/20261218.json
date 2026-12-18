@@ -172,6 +172,79 @@
    "sequenceNumber": 125046,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-18T13:00:00Z"
+  },
+  {
+   "build": "20261218T2100Z",
+   "built": "2026-12-18T21:26:42Z",
+   "epoch": "5e0cee8439bf006c",
+   "epoch_started": "2026-12-18T12:43:44Z",
+   "files": {
+    "areas": {
+     "name": "palau.areas",
+     "sha256": "d8e56c73f543e96db879155c8f6c4ecaf2e45f00e39b643139d5b7f1e140beae",
+     "size": 1081
+    },
+    "hxb": {
+     "name": "palau.1m.hxb",
+     "sha256": "ccffaaeb6195561fb4b28a276979616a5ac5f3ac337b3938647abd12d172c7c7",
+     "size": 308351
+    },
+    "route": {
+     "name": "palau.route",
+     "sha256": "34275cd986ec334400d28d37f0a02bf8bdd84e631c37fc7964b9b7b7fd610678",
+     "size": 22856
+    },
+    "search": {
+     "name": "palau.search",
+     "sha256": "f7678026f855135c38264fb8e1c2a239331bd3c9933007a9c629a797e6b26cdc",
+     "size": 75219
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "d8e56c73f543e96db879155c8f6c4ecaf2e45f00e39b643139d5b7f1e140beae",
+      "from": "20261218T1300Z",
+      "name": "palau.20261218T2100Z.areas.from-d8e56c73f543.patch",
+      "sha256": "ae71d1433ecd12be02b8446c206efcf530bbfa22f8677554e3a272bfee1abb7f",
+      "size": 107
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "ccffaaeb6195561fb4b28a276979616a5ac5f3ac337b3938647abd12d172c7c7",
+      "from": "20261218T1300Z",
+      "name": "palau.20261218T2100Z.1m.from-ccffaaeb6195.patch",
+      "sha256": "29f6f79732e6993d6e415b520edff2e5a26b54f8d7ed6eb83be41ff3eb81c137",
+      "size": 1002
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "6a9b1f1f75b4e47ffab76cf9cc0abba3c584b4b167426d308dc6c8f585a2440f",
+      "from": "20261218T1300Z",
+      "name": "palau.20261218T2100Z.route.from-6a9b1f1f75b4.patch",
+      "sha256": "34a17db5f894260c45b25cc66284dee51cabb66d2e6f6247cfd44adce28dd62a",
+      "size": 1462
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "f7678026f855135c38264fb8e1c2a239331bd3c9933007a9c629a797e6b26cdc",
+      "from": "20261218T1300Z",
+      "name": "palau.20261218T2100Z.search.from-f7678026f855.patch",
+      "sha256": "b41fffae49617b088ca82c38daa5ff915d88373c53082c31e338faed5a4604b5",
+      "size": 589
+     }
+    ]
+   },
+   "region": "palau",
+   "release": "patches-2026-12-18",
+   "sequenceNumber": 125054,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T21:00:00Z"
   }
  ],
  "day": "20261218",
