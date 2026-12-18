@@ -1,7 +1,7 @@
 # The map builds' schedule: every 30 minutes the hub's gate (pipeline-schedule.yml,
-# scripts/schedule.py, ~15 s) dispatches build-maps.yml once per 6-hour UTC slot (00, 06, 12,
-# 18), and once for new binaries of the hub. No concurrency group: the gate never waits for,
-# replaces or cancels a build.
+# scripts/schedule.py, ~15 s) dispatches build-maps.yml once a day (the slot from 18:00 UTC:
+# the hub's data repos build at different hours), and once for new binaries of the hub. No
+# concurrency group: the gate never waits for, replaces or cancels a build.
 
 name: Schedule map builds
 
