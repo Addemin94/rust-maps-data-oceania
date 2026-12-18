@@ -67,6 +67,111 @@
    "sequenceNumber": 125045,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-18T12:00:00Z"
+  },
+  {
+   "build": "20261218T1300Z",
+   "built": "2026-12-18T13:15:19Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "french-polynesia.1m.hxb",
+      "sha256": "cfdc5a5619f25d2dc713982fa5982da87afb18fd7f5a609cf347079f82c04bfd",
+      "size": 3841407
+     },
+     {
+      "name": "french-polynesia.route",
+      "sha256": "175080360f8d6b9b0c5af2a66ec68219db5040740a2faa0a5087a43e446c4989",
+      "size": 680168
+     },
+     {
+      "name": "french-polynesia.areas",
+      "sha256": "53dd2dca34fa26995a802e7036946bc571b606484c8f0f7c5ba651deaae462ef",
+      "size": 32447
+     },
+     {
+      "name": "french-polynesia.search",
+      "sha256": "c1d954237296a1f0b02c8c27db59f190a606c4a188b13e96eec0346646259225",
+      "size": 832579
+     },
+     {
+      "name": "french-polynesia.coverage.geojson",
+      "sha256": "75f9e5cb15413a82d2c94a4e4ebdaee347f3bc5b0394a0002d365bf6f648b5c4",
+      "size": 719
+     }
+    ],
+    "name": "french-polynesia.tar.zst",
+    "sha256": "21abf4456754ba3db3c74723cdfcedb076ee0e50ec5c1388295b78b98ff08f1b",
+    "size": 4705767
+   },
+   "epoch": "d5c722d753ed3fa7",
+   "epoch_started": "2026-12-18T12:26:54Z",
+   "files": {
+    "areas": {
+     "name": "french-polynesia.areas",
+     "sha256": "53dd2dca34fa26995a802e7036946bc571b606484c8f0f7c5ba651deaae462ef",
+     "size": 32447
+    },
+    "hxb": {
+     "name": "french-polynesia.1m.hxb",
+     "sha256": "cfdc5a5619f25d2dc713982fa5982da87afb18fd7f5a609cf347079f82c04bfd",
+     "size": 3841407
+    },
+    "route": {
+     "name": "french-polynesia.route",
+     "sha256": "175080360f8d6b9b0c5af2a66ec68219db5040740a2faa0a5087a43e446c4989",
+     "size": 680168
+    },
+    "search": {
+     "name": "french-polynesia.search",
+     "sha256": "c1d954237296a1f0b02c8c27db59f190a606c4a188b13e96eec0346646259225",
+     "size": 832579
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "9fa97a78cd34795b6d621a26fb75153475377ea9ac25eca8a6597e6f048f249b",
+      "from": "20261218T1200Z",
+      "name": "french-polynesia.areas.from-9fa97a78cd34.patch",
+      "sha256": "2731e2e2a4ca4550277a5006135feea666f2a947553cf9db24988c259356734c",
+      "size": 509
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "50e8ee2d6a7519529ef0f4b58e3e1e4602b8b9e0a49b9b8c9603b3693f79abd1",
+      "from": "20261218T1200Z",
+      "name": "french-polynesia.1m.from-50e8ee2d6a75.patch",
+      "sha256": "36558223500846a966313a9c74e9baf7b89cfa31d8870cd20d10ae32d436a72d",
+      "size": 153906
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "3bce2e1e85133c03acb00b34972120258102ddc056d9d7593c004c527d7f79e8",
+      "from": "20261218T1200Z",
+      "name": "french-polynesia.route.from-3bce2e1e8513.patch",
+      "sha256": "ebeb269c80dfce1503aab3e90ab34acfc8b2ea277011c20ac2e347bb359644ba",
+      "size": 1736
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "e6da19025dc3b629861ffc24a2f9718d56fa82b80efdf27d1ce3de8e691cbdfa",
+      "from": "20261218T1200Z",
+      "name": "french-polynesia.search.from-e6da19025dc3.patch",
+      "sha256": "7f8ea367f036721c4fe38acda8020cbc58f507a1fcc35e4b27717245dc6d0448",
+      "size": 622
+     }
+    ]
+   },
+   "region": "french-polynesia",
+   "release": "data-2026-12-18-r50302422120",
+   "sequenceNumber": 125046,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T13:00:00Z"
   }
  ],
  "day": "20261218",
