@@ -67,6 +67,111 @@
    "sequenceNumber": 125045,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-18T12:00:00Z"
+  },
+  {
+   "build": "20261218T1300Z",
+   "built": "2026-12-18T13:15:22Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "new-caledonia.1m.hxb",
+      "sha256": "6f62ffaf657502058c8da7b849cc3e8554e6cf2907b5dcd7e1fae030a84468db",
+      "size": 3615039
+     },
+     {
+      "name": "new-caledonia.route",
+      "sha256": "ae3ee9aeee030211759fae8430a2ccf985f971c8ae6ac20a06d04aa14fb9fd67",
+      "size": 1185032
+     },
+     {
+      "name": "new-caledonia.areas",
+      "sha256": "aa71c2fe6449f69452b05fa0b3ce4a690263752b9129965d55ac630dee80d090",
+      "size": 6773
+     },
+     {
+      "name": "new-caledonia.search",
+      "sha256": "7d3134cd028c09be22026fc94c5fa4d04a11f9f424e412f32a939af40e35e4e5",
+      "size": 1098073
+     },
+     {
+      "name": "new-caledonia.coverage.geojson",
+      "sha256": "df7f5cb08d37b426e0468fd292e98fef5bc2cde17eea5e404f02412497ad885e",
+      "size": 522
+     }
+    ],
+    "name": "new-caledonia.tar.zst",
+    "sha256": "94d3328dae4c264ab678ddc44361963353e2f3cb133182e0936d898d448e4214",
+    "size": 5013124
+   },
+   "epoch": "78535543e3490ca4",
+   "epoch_started": "2026-12-18T12:39:01Z",
+   "files": {
+    "areas": {
+     "name": "new-caledonia.areas",
+     "sha256": "aa71c2fe6449f69452b05fa0b3ce4a690263752b9129965d55ac630dee80d090",
+     "size": 6773
+    },
+    "hxb": {
+     "name": "new-caledonia.1m.hxb",
+     "sha256": "6f62ffaf657502058c8da7b849cc3e8554e6cf2907b5dcd7e1fae030a84468db",
+     "size": 3615039
+    },
+    "route": {
+     "name": "new-caledonia.route",
+     "sha256": "ae3ee9aeee030211759fae8430a2ccf985f971c8ae6ac20a06d04aa14fb9fd67",
+     "size": 1185032
+    },
+    "search": {
+     "name": "new-caledonia.search",
+     "sha256": "7d3134cd028c09be22026fc94c5fa4d04a11f9f424e412f32a939af40e35e4e5",
+     "size": 1098073
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "b9847904c86f658057ea750c00982387bec533d69d606d1b6e9251932cd184ed",
+      "from": "20261218T1200Z",
+      "name": "new-caledonia.areas.from-b9847904c86f.patch",
+      "sha256": "d0125213071597401e718d22ce3f7683b10862895873f8ded44f93188d2dc45f",
+      "size": 236
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "9581a4c3304dbc101ac5f9be8959efd7f30e4e93f6b2787175b15592c89ee440",
+      "from": "20261218T1200Z",
+      "name": "new-caledonia.1m.from-9581a4c3304d.patch",
+      "sha256": "30413f38933a5da8282c09ad5fe7f902e96cb7d7c5f30cd97c961240784d0f2d",
+      "size": 121745
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "c6d7ed9765b42aef1d920799bf2fbe7fc53fe4ea211b7cfd2997e8d9eee2d7f2",
+      "from": "20261218T1200Z",
+      "name": "new-caledonia.route.from-c6d7ed9765b4.patch",
+      "sha256": "54d6e99ec6abba099a89d38a3543c5d3c860429a1c207c328d0d6de3640750d2",
+      "size": 1733
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "abc3c975b848add7a7429c3d3d11948381918dbdf0708e4f4d4c7320f14b8bfe",
+      "from": "20261218T1200Z",
+      "name": "new-caledonia.search.from-abc3c975b848.patch",
+      "sha256": "ce97f3b15e2ccaa7dea6a41068e923c20532cf53a62d835ced6498f3ed28f5ac",
+      "size": 606
+     }
+    ]
+   },
+   "region": "new-caledonia",
+   "release": "data-2026-12-18-r50302422120",
+   "sequenceNumber": 125046,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T13:00:00Z"
   }
  ],
  "day": "20261218",
