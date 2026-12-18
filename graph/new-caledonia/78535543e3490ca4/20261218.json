@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:39:01Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "new-caledonia.1m.hxb",
+      "sha256": "9581a4c3304dbc101ac5f9be8959efd7f30e4e93f6b2787175b15592c89ee440",
+      "size": 3611802
+     },
+     {
+      "name": "new-caledonia.route",
+      "sha256": "c6d7ed9765b42aef1d920799bf2fbe7fc53fe4ea211b7cfd2997e8d9eee2d7f2",
+      "size": 1185032
+     },
+     {
+      "name": "new-caledonia.areas",
+      "sha256": "b9847904c86f658057ea750c00982387bec533d69d606d1b6e9251932cd184ed",
+      "size": 6773
+     },
+     {
+      "name": "new-caledonia.search",
+      "sha256": "abc3c975b848add7a7429c3d3d11948381918dbdf0708e4f4d4c7320f14b8bfe",
+      "size": 1098073
+     },
+     {
+      "name": "new-caledonia.coverage.geojson",
+      "sha256": "5d8298456a83b85d1e71d167086854604978baf3b9d350aa32348a01a86c4113",
+      "size": 515
+     }
+    ],
+    "name": "new-caledonia.tar.zst",
+    "sha256": "26385cf2c8f999da8c2d06a7b15a563cccba6355e6d0946dae6a22d2f5098bbe",
+    "size": 5007200
+   },
+   "epoch": "78535543e3490ca4",
+   "epoch_started": "2026-12-18T12:39:01Z",
+   "files": {
+    "areas": {
+     "name": "new-caledonia.areas",
+     "sha256": "b9847904c86f658057ea750c00982387bec533d69d606d1b6e9251932cd184ed",
+     "size": 6773
+    },
+    "hxb": {
+     "name": "new-caledonia.1m.hxb",
+     "sha256": "9581a4c3304dbc101ac5f9be8959efd7f30e4e93f6b2787175b15592c89ee440",
+     "size": 3611802
+    },
+    "route": {
+     "name": "new-caledonia.route",
+     "sha256": "c6d7ed9765b42aef1d920799bf2fbe7fc53fe4ea211b7cfd2997e8d9eee2d7f2",
+     "size": 1185032
+    },
+    "search": {
+     "name": "new-caledonia.search",
+     "sha256": "abc3c975b848add7a7429c3d3d11948381918dbdf0708e4f4d4c7320f14b8bfe",
+     "size": 1098073
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "new-caledonia",
+   "release": "data-2026-12-18-r50292356070",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "78535543e3490ca4",
+ "region": "new-caledonia",
+ "schema": 1
+}
