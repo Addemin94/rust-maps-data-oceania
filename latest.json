@@ -5468,13 +5468,13 @@
         "source": "openstreetmap.fr-parent"
       },
       "head": {
-        "build": "20261218T1300Z",
-        "release": "data-2026-12-18-r50302422120",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-18T13:00:00Z",
-        "sequenceNumber": 125046,
-        "built": "2026-12-18T13:21:51Z",
+        "build": "20261218T2100Z",
+        "release": "patches-2026-12-18",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-18T21:00:00Z",
+        "sequenceNumber": 125054,
+        "built": "2026-12-18T21:27:22Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "5e47a42213f7a0e4",
         "epoch_started": "2026-12-18T12:57:31Z",
@@ -5482,52 +5482,52 @@
           "hxb": {
             "name": "wallis-and-futuna.1m.hxb",
             "size": 208832,
-            "sha256": "2f9dd500ea0c025e6b534a9d8a0c931ded8ac22ed595a8404dffd25624713b5b",
+            "sha256": "24a676140106d10c71a236a3284f50f390146c093495fee6c1d432ef4a30c9a1",
             "patches": [
               {
-                "name": "wallis-and-futuna.1m.from-16cf6f253aed.patch",
-                "size": 8971,
-                "sha256": "4a95c6767bf36ed9ae1c1fc5ac449b1a397139501d3a1906962c54eefac4a05d",
-                "base_sha256": "16cf6f253aedd694f156fed2f695522b96f9579c70b2baf443bea2cc6645e007"
+                "name": "wallis-and-futuna.20261218T2100Z.1m.from-2f9dd500ea0c.patch",
+                "size": 4554,
+                "sha256": "dcb833a62f3c27a809a486ea09ae92a9a42d07ae849532d04bd4c0a5c3f3a9fd",
+                "base_sha256": "2f9dd500ea0c025e6b534a9d8a0c931ded8ac22ed595a8404dffd25624713b5b"
               }
             ]
           },
           "route": {
             "name": "wallis-and-futuna.route",
             "size": 14792,
-            "sha256": "02b663464c86ceb828849a43850ae3673883861e42388ed1365ee4cc84954446",
+            "sha256": "2df1849f690cf169c57f74a91a7a5fe5e2cfb880c0a4a070e2d4a2f4a96a5798",
             "patches": [
               {
-                "name": "wallis-and-futuna.route.from-849926f5511e.patch",
-                "size": 1429,
-                "sha256": "c14df3ec19b1a89f8bacd7f2030e243df5b7847c0798c30a6932f8d5b61f7431",
-                "base_sha256": "849926f5511e5d6e47f2974ed1e37b34c05f98695791c67c6587dfc3cce38bf3"
+                "name": "wallis-and-futuna.20261218T2100Z.route.from-02b663464c86.patch",
+                "size": 1427,
+                "sha256": "7c087ec6ad658d8f2e789dfa3d87f4e5e9b640387536324226414fa32660e56c",
+                "base_sha256": "02b663464c86ceb828849a43850ae3673883861e42388ed1365ee4cc84954446"
               }
             ]
           },
           "areas": {
             "name": "wallis-and-futuna.areas",
             "size": 275,
-            "sha256": "3c97b83cc4f8d8381a5c762743dc3a7f349bab7f0291f540ada4128f9bb6dc90",
+            "sha256": "4647e360f654dd2b5fe3a1f37c4c6620e71d3d83361ae38f1e6f2d331c0f0b00",
             "patches": [
               {
-                "name": "wallis-and-futuna.areas.from-d73e16ce344f.patch",
-                "size": 133,
-                "sha256": "53a70da439bdace26ccb7122ceae586300793854b618205f3970598433fc40d1",
-                "base_sha256": "d73e16ce344fd194f09ff2b3c0a0167e498450bb421727e451a674976467e83c"
+                "name": "wallis-and-futuna.20261218T2100Z.areas.from-3c97b83cc4f8.patch",
+                "size": 117,
+                "sha256": "4309cfd98127b3d89a8c1ae0636174a18d1b9ab3d0822cb5a067fcc41f9a2505",
+                "base_sha256": "3c97b83cc4f8d8381a5c762743dc3a7f349bab7f0291f540ada4128f9bb6dc90"
               }
             ]
           },
           "search": {
             "name": "wallis-and-futuna.search",
             "size": 29168,
-            "sha256": "26f17ccf292e1a51d3ed5d2653c919f37d6ba5552cd8abb08e7839ef10e0b743",
+            "sha256": "a18d7d4c1c1445e493324dbb7c4534659e4f02327b3e6fba7d33d7bf48df153a",
             "patches": [
               {
-                "name": "wallis-and-futuna.search.from-c44bd8ec8936.patch",
+                "name": "wallis-and-futuna.20261218T2100Z.search.from-26f17ccf292e.patch",
                 "size": 582,
-                "sha256": "e49f313137ee8efe5d6051b7a91d2fd975f3ccce10a1c812e4867fd978dadb51",
-                "base_sha256": "c44bd8ec8936f79a530b6dcdface33b700663266130fdef9151ba1d970c01200"
+                "sha256": "5ede280953447350eefed897e7dd8d65c345c240b4c5096ce4445fdf9bbe3395",
+                "base_sha256": "26f17ccf292e1a51d3ed5d2653c919f37d6ba5552cd8abb08e7839ef10e0b743"
               }
             ]
           }
@@ -5537,41 +5537,9 @@
           "days": [
             "20261218"
           ]
-        },
-        "bundle": {
-          "name": "wallis-and-futuna.tar.zst",
-          "size": 229872,
-          "sha256": "1dbdedf7c6a8e736de92deb4cc2b469224bde577b3b97fb301d99486996a39ee",
-          "members": [
-            {
-              "name": "wallis-and-futuna.1m.hxb",
-              "size": 208832,
-              "sha256": "2f9dd500ea0c025e6b534a9d8a0c931ded8ac22ed595a8404dffd25624713b5b"
-            },
-            {
-              "name": "wallis-and-futuna.route",
-              "size": 14792,
-              "sha256": "02b663464c86ceb828849a43850ae3673883861e42388ed1365ee4cc84954446"
-            },
-            {
-              "name": "wallis-and-futuna.areas",
-              "size": 275,
-              "sha256": "3c97b83cc4f8d8381a5c762743dc3a7f349bab7f0291f540ada4128f9bb6dc90"
-            },
-            {
-              "name": "wallis-and-futuna.search",
-              "size": 29168,
-              "sha256": "26f17ccf292e1a51d3ed5d2653c919f37d6ba5552cd8abb08e7839ef10e0b743"
-            },
-            {
-              "name": "wallis-and-futuna.coverage.geojson",
-              "size": 1416,
-              "sha256": "338bf99300df10a3784f84bb45b7d8e5593790dc503adfd846028a99e2464503"
-            }
-          ]
         }
       }
     }
   },
-  "updated": "2026-12-18T21:27:03Z"
+  "updated": "2026-12-18T21:27:32Z"
 }
