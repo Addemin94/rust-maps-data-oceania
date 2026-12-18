@@ -3859,13 +3859,13 @@
         "source": "openstreetmap.fr-parent"
       },
       "head": {
-        "build": "20261218T1300Z",
-        "release": "data-2026-12-18-r50302422120",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-18T13:00:00Z",
-        "sequenceNumber": 125046,
-        "built": "2026-12-18T13:23:15Z",
+        "build": "20261218T2100Z",
+        "release": "patches-2026-12-18",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-18T21:00:00Z",
+        "sequenceNumber": 125054,
+        "built": "2026-12-18T21:28:23Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "5cdf93be9e1b8b23",
         "epoch_started": "2026-12-18T12:47:07Z",
@@ -3873,52 +3873,52 @@
           "hxb": {
             "name": "pitcairn.1m.hxb",
             "size": 49841,
-            "sha256": "70f67959f6cde92e260aefe46c01b079778ec0a5f16292c160405f83b1f56795",
+            "sha256": "6f958c2e7b507a4d5cbc25243264ccad4eb6c2b83684a7a611db127bead7a3e8",
             "patches": [
               {
-                "name": "pitcairn.1m.from-b016f806ab1d.patch",
-                "size": 11209,
-                "sha256": "3f8ec5cbd9900907de07eb5eaa67dda27341c88c87d3dca8d18ea78622724524",
-                "base_sha256": "b016f806ab1d0607b6e6f4638a0aaf2ea9207db6a103fba533ad9582cf79dd70"
+                "name": "pitcairn.20261218T2100Z.1m.from-70f67959f6cd.patch",
+                "size": 4331,
+                "sha256": "bda1f39cd662ad2a0c40f4036988675bfe6c2365fd09736cfe85d37f3728c5ac",
+                "base_sha256": "70f67959f6cde92e260aefe46c01b079778ec0a5f16292c160405f83b1f56795"
               }
             ]
           },
           "route": {
             "name": "pitcairn.route",
             "size": 3592,
-            "sha256": "c86973958776a77253fac202bf9951eb599dca8b558f02ecdebba9a3bf762198",
+            "sha256": "4ad4543b92be8fe7f5ba9ddb5844d8f50ab5d80273cac97e1689e4d6d6c981b3",
             "patches": [
               {
-                "name": "pitcairn.route.from-3db88ed69ed7.patch",
+                "name": "pitcairn.20261218T2100Z.route.from-c86973958776.patch",
                 "size": 1288,
-                "sha256": "b39571bcfc97f7345f87602b680566206f1e15ded793634ae68b55d8a99de6e1",
-                "base_sha256": "3db88ed69ed75e4dd6cc06ea9d4f6ac832390f067f75fb25d0fdb265a5781ac7"
+                "sha256": "9fa94b2c0cbf2cdd3b5e2f627e9c610026b66babd47c235908b7d72acdf7adb5",
+                "base_sha256": "c86973958776a77253fac202bf9951eb599dca8b558f02ecdebba9a3bf762198"
               }
             ]
           },
           "areas": {
             "name": "pitcairn.areas",
             "size": 189,
-            "sha256": "cf25c6c2b781eaf61cf48b620f9a38f9197a06c80f254e2c137bf19f8f3be314",
+            "sha256": "ff9f6aec95b2e1efe9d576cb08e66d7159f38a7f49de70ccd2b85e2b228fbde9",
             "patches": [
               {
-                "name": "pitcairn.areas.from-99e86a827a77.patch",
-                "size": 123,
-                "sha256": "d9cc6e590cfcf9e64991cf780a8c880eb0557fb311c67ccd4621cf99829428fc",
-                "base_sha256": "99e86a827a7797ca2a6ed9154f54301e457e554a5163e44eb83df927d082301b"
+                "name": "pitcairn.20261218T2100Z.areas.from-cf25c6c2b781.patch",
+                "size": 116,
+                "sha256": "2d7c206b859966da0baf501c8c3e56a8900e0e405a416c8c0f29525701d6b8bc",
+                "base_sha256": "cf25c6c2b781eaf61cf48b620f9a38f9197a06c80f254e2c137bf19f8f3be314"
               }
             ]
           },
           "search": {
             "name": "pitcairn.search",
             "size": 8440,
-            "sha256": "5b70b901cd09119b9df9d27fbe7bdbfeb72bf546cbb569629f325c77e260a70a",
+            "sha256": "6ce121f917ef844c5658120b34d73a2a5eb90062f12ff6a5ec8914f21059e13e",
             "patches": [
               {
-                "name": "pitcairn.search.from-3e0b6ae3b743.patch",
+                "name": "pitcairn.20261218T2100Z.search.from-5b70b901cd09.patch",
                 "size": 579,
-                "sha256": "0b1cd8dd918fc7cd756987b1540b33dd22ef4cb1ca3d4d909c0c02d89b5fb63a",
-                "base_sha256": "3e0b6ae3b743f3b8e75ba36ce6a3a4d44a506d6a1a7ef584e791220004c4c4ae"
+                "sha256": "4b7a7f20b9a24bfa009ad2405bd9a54aaba142c329fe07b66bdfa3dcec82bd96",
+                "base_sha256": "5b70b901cd09119b9df9d27fbe7bdbfeb72bf546cbb569629f325c77e260a70a"
               }
             ]
           }
@@ -3927,38 +3927,6 @@
           "path": "graph/pitcairn/5cdf93be9e1b8b23",
           "days": [
             "20261218"
-          ]
-        },
-        "bundle": {
-          "name": "pitcairn.tar.zst",
-          "size": 54471,
-          "sha256": "390b90a809ef098c114c51b5da64bb73a27b8a9f427d3d64cefa0473fdc1dfda",
-          "members": [
-            {
-              "name": "pitcairn.1m.hxb",
-              "size": 49841,
-              "sha256": "70f67959f6cde92e260aefe46c01b079778ec0a5f16292c160405f83b1f56795"
-            },
-            {
-              "name": "pitcairn.route",
-              "size": 3592,
-              "sha256": "c86973958776a77253fac202bf9951eb599dca8b558f02ecdebba9a3bf762198"
-            },
-            {
-              "name": "pitcairn.areas",
-              "size": 189,
-              "sha256": "cf25c6c2b781eaf61cf48b620f9a38f9197a06c80f254e2c137bf19f8f3be314"
-            },
-            {
-              "name": "pitcairn.search",
-              "size": 8440,
-              "sha256": "5b70b901cd09119b9df9d27fbe7bdbfeb72bf546cbb569629f325c77e260a70a"
-            },
-            {
-              "name": "pitcairn.coverage.geojson",
-              "size": 2131,
-              "sha256": "e6788a37061c4527a2dbff712e1a9e015bec7732f2968d024e2df320a29c0441"
-            }
           ]
         }
       }
@@ -5445,5 +5413,5 @@
       }
     }
   },
-  "updated": "2026-12-18T21:28:16Z"
+  "updated": "2026-12-18T21:28:32Z"
 }
