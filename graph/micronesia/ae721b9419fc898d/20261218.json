@@ -172,6 +172,79 @@
    "sequenceNumber": 125046,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-18T13:00:00Z"
+  },
+  {
+   "build": "20261218T2100Z",
+   "built": "2026-12-18T21:24:52Z",
+   "epoch": "ae721b9419fc898d",
+   "epoch_started": "2026-12-18T12:36:36Z",
+   "files": {
+    "areas": {
+     "name": "micronesia.areas",
+     "sha256": "842f0b50f0abe96b77d63aac8d39d26896b8fc56ce567e2ccf0985095f304fb1",
+     "size": 4376
+    },
+    "hxb": {
+     "name": "micronesia.1m.hxb",
+     "sha256": "6a245fde1975cfe9ff7b195d1674b7334a205c0f5c4a2cdf3f4b5cad90fdc2a2",
+     "size": 632021
+    },
+    "route": {
+     "name": "micronesia.route",
+     "sha256": "07008083d0289d9854bee264934b2ed165f31005f298e002ba5af5f2e5be548b",
+     "size": 34440
+    },
+    "search": {
+     "name": "micronesia.search",
+     "sha256": "03c92e7c1800dadeafe967e0e204e4193807df38b98075e2627849abf3b25cd9",
+     "size": 144886
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "842f0b50f0abe96b77d63aac8d39d26896b8fc56ce567e2ccf0985095f304fb1",
+      "from": "20261218T1300Z",
+      "name": "micronesia.20261218T2100Z.areas.from-842f0b50f0ab.patch",
+      "sha256": "bf69cb08fce4b182dda0dc714634dd31711fb2c8c1293822dfc74039b939b652",
+      "size": 108
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "6a245fde1975cfe9ff7b195d1674b7334a205c0f5c4a2cdf3f4b5cad90fdc2a2",
+      "from": "20261218T1300Z",
+      "name": "micronesia.20261218T2100Z.1m.from-6a245fde1975.patch",
+      "sha256": "ce932bc248565491468b78ce5d5c7ff07acaef138d362b37173ccb72580be3e8",
+      "size": 1002
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "6b7322dc539fb5169a6000cf421943fe40b29f8e0654b3c26a6a69e37c1979c0",
+      "from": "20261218T1300Z",
+      "name": "micronesia.20261218T2100Z.route.from-6b7322dc539f.patch",
+      "sha256": "e8d92adaf69f14b42e839f0937e81cd1122433eddb262ad0d2164635cddc7f3d",
+      "size": 1453
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "03c92e7c1800dadeafe967e0e204e4193807df38b98075e2627849abf3b25cd9",
+      "from": "20261218T1300Z",
+      "name": "micronesia.20261218T2100Z.search.from-03c92e7c1800.patch",
+      "sha256": "6f60a7d23ff68d0ef2fb052c86d831a4de750a77934948218bfb47c6dbfc31e5",
+      "size": 590
+     }
+    ]
+   },
+   "region": "micronesia",
+   "release": "patches-2026-12-18",
+   "sequenceNumber": 125054,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T21:00:00Z"
   }
  ],
  "day": "20261218",
