@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:31:15Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "kiribati-east.1m.hxb",
+      "sha256": "4026c3ce8353d31b8c83856e6b5350ff164bc1b69e4c22e0585a80752309e37e",
+      "size": 207477
+     },
+     {
+      "name": "kiribati-east.route",
+      "sha256": "1622be4b3231d5864b25ebfaad35688532f69e482c9411652cff4da373099903",
+      "size": 21896
+     },
+     {
+      "name": "kiribati-east.areas",
+      "sha256": "7f3019a9ae48b925b2a1af3a33e72cc1ed54558297e1106001a8f6d5ed1f73fe",
+      "size": 483
+     },
+     {
+      "name": "kiribati-east.search",
+      "sha256": "eabf52b4554ae94383dd6bfb9e4a0f5a248364856180624966138523f3c5aff1",
+      "size": 14488
+     },
+     {
+      "name": "kiribati-east.coverage.geojson",
+      "sha256": "f7c8427aca0784fb839d308eba574624000ab7d4d7aea24d41cb4c7b5131c715",
+      "size": 724
+     }
+    ],
+    "name": "kiribati-east.tar.zst",
+    "sha256": "ed8a1c7200db1eb7fcaca1df0775803064cbc481880ed417992bb97359962fd6",
+    "size": 229637
+   },
+   "epoch": "f0069ebd6a143307",
+   "epoch_started": "2026-12-18T12:31:15Z",
+   "files": {
+    "areas": {
+     "name": "kiribati-east.areas",
+     "sha256": "7f3019a9ae48b925b2a1af3a33e72cc1ed54558297e1106001a8f6d5ed1f73fe",
+     "size": 483
+    },
+    "hxb": {
+     "name": "kiribati-east.1m.hxb",
+     "sha256": "4026c3ce8353d31b8c83856e6b5350ff164bc1b69e4c22e0585a80752309e37e",
+     "size": 207477
+    },
+    "route": {
+     "name": "kiribati-east.route",
+     "sha256": "1622be4b3231d5864b25ebfaad35688532f69e482c9411652cff4da373099903",
+     "size": 21896
+    },
+    "search": {
+     "name": "kiribati-east.search",
+     "sha256": "eabf52b4554ae94383dd6bfb9e4a0f5a248364856180624966138523f3c5aff1",
+     "size": 14488
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "kiribati-east",
+   "release": "data-2026-12-18-r50292356070",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "f0069ebd6a143307",
+ "region": "kiribati-east",
+ "schema": 1
+}
