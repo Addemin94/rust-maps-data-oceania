@@ -2160,66 +2160,66 @@
         "source": "openstreetmap.fr-parent"
       },
       "head": {
-        "build": "20261218T1300Z",
-        "release": "data-2026-12-18-r50302422120",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-18T13:00:00Z",
-        "sequenceNumber": 125046,
-        "built": "2026-12-18T13:17:33Z",
+        "build": "20261218T2100Z",
+        "release": "patches-2026-12-18",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-18T21:00:00Z",
+        "sequenceNumber": 125054,
+        "built": "2026-12-18T21:23:35Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "a836e20253577c5f",
         "epoch_started": "2026-12-18T12:33:42Z",
         "files": {
           "hxb": {
             "name": "marshall-islands.1m.hxb",
-            "size": 809487,
-            "sha256": "67357779876c67cbd04f10543c59e37db1ec127d33c696f2e6c2d44800ad1b11",
+            "size": 811615,
+            "sha256": "c98ed10bfebd706712aa2a8803993b1a13f9981ef08c2ac648fa634daa63c246",
             "patches": [
               {
-                "name": "marshall-islands.1m.from-3cb718cdba9c.patch",
-                "size": 14977,
-                "sha256": "0620b4d069cd2111259e9a975a1bf016994cc2b91d170df7b883d72886d584c7",
-                "base_sha256": "3cb718cdba9c85b5e3f53adf9fb82a76152c3eaef290e782eb11bd502efb05f0"
+                "name": "marshall-islands.20261218T2100Z.1m.from-67357779876c.patch",
+                "size": 61017,
+                "sha256": "ec808649e35af246368b3ce2a6fadf5d7e2fa51dca90210e0b09e200fa213699",
+                "base_sha256": "67357779876c67cbd04f10543c59e37db1ec127d33c696f2e6c2d44800ad1b11"
               }
             ]
           },
           "route": {
             "name": "marshall-islands.route",
             "size": 42760,
-            "sha256": "8231b187ee14475ce0db6f18062fe5636dc63c046417ab0d87e8a43ef9eae6a1",
+            "sha256": "fab203ba89c8da327cd1fe51c59cb8785876fbaa9e52d01836d9b4b9329b0eef",
             "patches": [
               {
-                "name": "marshall-islands.route.from-04e7fdb9e892.patch",
-                "size": 1466,
-                "sha256": "2859f0dfa72d776763b52ddb4d605ba122a836652d76d8f69227341ed9819e4c",
-                "base_sha256": "04e7fdb9e8926025a9b7dc9567ea3434f0482a297e03d945a588d9aa495f0bac"
+                "name": "marshall-islands.20261218T2100Z.route.from-8231b187ee14.patch",
+                "size": 1476,
+                "sha256": "f024a8cb7235a6eb6cb5b6fa087306bef54af0ca39346d7cb38a46e7fe604ec8",
+                "base_sha256": "8231b187ee14475ce0db6f18062fe5636dc63c046417ab0d87e8a43ef9eae6a1"
               }
             ]
           },
           "areas": {
             "name": "marshall-islands.areas",
             "size": 1881,
-            "sha256": "3cbc54bcf0249d7f2d62c505ba3bfd40cc9de8e56810cfc47a4ef057d0f0c0f0",
+            "sha256": "bd194af4f9075e8217fffdde133d32a593d9c291c702441eca500926ce8a28df",
             "patches": [
               {
-                "name": "marshall-islands.areas.from-7276156a12ac.patch",
-                "size": 124,
-                "sha256": "6f5daab85cb8ad8791824284f4935c6696bf13bff0dd04c16f79fc4cc612c46d",
-                "base_sha256": "7276156a12ac478f8eeba8fdbc14248dc05cf7817402d87151a2622afccd10bf"
+                "name": "marshall-islands.20261218T2100Z.areas.from-3cbc54bcf024.patch",
+                "size": 127,
+                "sha256": "fcfc38e5c4b30d30c3e0e9444bb687b714c108c02d08ebb15ccc4a345a74f7ac",
+                "base_sha256": "3cbc54bcf0249d7f2d62c505ba3bfd40cc9de8e56810cfc47a4ef057d0f0c0f0"
               }
             ]
           },
           "search": {
             "name": "marshall-islands.search",
             "size": 117879,
-            "sha256": "7d557d1345ae2fd89a92e0dd6045bc03a7d5146a8e265fd731773dd545188f7c",
+            "sha256": "72c206891fc41f8aa710ac10b7efaa0b88c733de4d06805bbff40b4e0db202d1",
             "patches": [
               {
-                "name": "marshall-islands.search.from-4feaf3ba7ca5.patch",
-                "size": 591,
-                "sha256": "f1df82433cec8b65c0949464656a3dfd949c6e50bd48e7330888d9a866268189",
-                "base_sha256": "4feaf3ba7ca56af4ec72eaf2743427e7ab523b82074ae1cde77ac0ca1a07778a"
+                "name": "marshall-islands.20261218T2100Z.search.from-7d557d1345ae.patch",
+                "size": 826,
+                "sha256": "9b72ec9da4d79aa36c0ba7d0996dab6a069e6b0d8d5472a6d7d9113cb649801d",
+                "base_sha256": "7d557d1345ae2fd89a92e0dd6045bc03a7d5146a8e265fd731773dd545188f7c"
               }
             ]
           }
@@ -2228,38 +2228,6 @@
           "path": "graph/marshall-islands/a836e20253577c5f",
           "days": [
             "20261218"
-          ]
-        },
-        "bundle": {
-          "name": "marshall-islands.tar.zst",
-          "size": 899333,
-          "sha256": "4c82e7ba4a3bc092aa3159ef518e3a1432d8214e3c2360988b40ec22aafaac64",
-          "members": [
-            {
-              "name": "marshall-islands.1m.hxb",
-              "size": 809487,
-              "sha256": "67357779876c67cbd04f10543c59e37db1ec127d33c696f2e6c2d44800ad1b11"
-            },
-            {
-              "name": "marshall-islands.route",
-              "size": 42760,
-              "sha256": "8231b187ee14475ce0db6f18062fe5636dc63c046417ab0d87e8a43ef9eae6a1"
-            },
-            {
-              "name": "marshall-islands.areas",
-              "size": 1881,
-              "sha256": "3cbc54bcf0249d7f2d62c505ba3bfd40cc9de8e56810cfc47a4ef057d0f0c0f0"
-            },
-            {
-              "name": "marshall-islands.search",
-              "size": 117879,
-              "sha256": "7d557d1345ae2fd89a92e0dd6045bc03a7d5146a8e265fd731773dd545188f7c"
-            },
-            {
-              "name": "marshall-islands.coverage.geojson",
-              "size": 640,
-              "sha256": "5bcad60614d47282e237a37926df376027cb52d823a6c0f3dd4feaaf715e6a73"
-            }
           ]
         }
       }
@@ -5961,5 +5929,5 @@
       }
     }
   },
-  "updated": "2026-12-18T21:23:14Z"
+  "updated": "2026-12-18T21:23:44Z"
 }
