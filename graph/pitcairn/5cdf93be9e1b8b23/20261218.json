@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:47:07Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "pitcairn.1m.hxb",
+      "sha256": "b016f806ab1d0607b6e6f4638a0aaf2ea9207db6a103fba533ad9582cf79dd70",
+      "size": 49639
+     },
+     {
+      "name": "pitcairn.route",
+      "sha256": "3db88ed69ed75e4dd6cc06ea9d4f6ac832390f067f75fb25d0fdb265a5781ac7",
+      "size": 3592
+     },
+     {
+      "name": "pitcairn.areas",
+      "sha256": "99e86a827a7797ca2a6ed9154f54301e457e554a5163e44eb83df927d082301b",
+      "size": 189
+     },
+     {
+      "name": "pitcairn.search",
+      "sha256": "3e0b6ae3b743f3b8e75ba36ce6a3a4d44a506d6a1a7ef584e791220004c4c4ae",
+      "size": 8440
+     },
+     {
+      "name": "pitcairn.coverage.geojson",
+      "sha256": "ada7ce5260ebceb141775f95d8139a0a6d1d50f4d82c00f8cd5fbf96247fbb06",
+      "size": 2124
+     }
+    ],
+    "name": "pitcairn.tar.zst",
+    "sha256": "b827f7348c96b31e2bafaed782ebba8ed1c0ac05d13f2fb64dc07a18816b9c3d",
+    "size": 53443
+   },
+   "epoch": "5cdf93be9e1b8b23",
+   "epoch_started": "2026-12-18T12:47:07Z",
+   "files": {
+    "areas": {
+     "name": "pitcairn.areas",
+     "sha256": "99e86a827a7797ca2a6ed9154f54301e457e554a5163e44eb83df927d082301b",
+     "size": 189
+    },
+    "hxb": {
+     "name": "pitcairn.1m.hxb",
+     "sha256": "b016f806ab1d0607b6e6f4638a0aaf2ea9207db6a103fba533ad9582cf79dd70",
+     "size": 49639
+    },
+    "route": {
+     "name": "pitcairn.route",
+     "sha256": "3db88ed69ed75e4dd6cc06ea9d4f6ac832390f067f75fb25d0fdb265a5781ac7",
+     "size": 3592
+    },
+    "search": {
+     "name": "pitcairn.search",
+     "sha256": "3e0b6ae3b743f3b8e75ba36ce6a3a4d44a506d6a1a7ef584e791220004c4c4ae",
+     "size": 8440
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "pitcairn",
+   "release": "data-2026-12-18-r50292356070",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "5cdf93be9e1b8b23",
+ "region": "pitcairn",
+ "schema": 1
+}
