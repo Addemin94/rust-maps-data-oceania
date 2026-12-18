@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:41:25Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "northern-mariana-islands.1m.hxb",
+      "sha256": "ab99b6396a426e0b94164afec2da8ad716a21e9ecc2ec0ba754c6eeaf0d22810",
+      "size": 409261
+     },
+     {
+      "name": "northern-mariana-islands.route",
+      "sha256": "6e4dbe3b53eb44a09d8c9aa4381b9b56897bd8b0a56515b5f25277a068248b48",
+      "size": 84816
+     },
+     {
+      "name": "northern-mariana-islands.areas",
+      "sha256": "66b67abf1bb773e00229f6fd940ec1f643f7a317b5be31fdd2ee6a95f107466b",
+      "size": 783
+     },
+     {
+      "name": "northern-mariana-islands.search",
+      "sha256": "d16ca361054a7cfdffc2d8ab71415eb2656db49048bad945e75aba24da24d88b",
+      "size": 111967
+     },
+     {
+      "name": "northern-mariana-islands.coverage.geojson",
+      "sha256": "c306299a329c5d4c2838e196bbf7d34c61ea3333d4460116194c3fab86ef0bf2",
+      "size": 610
+     }
+    ],
+    "name": "northern-mariana-islands.tar.zst",
+    "sha256": "868f532923f81b56dc4521f297415548ee84fcb43ec61fe0fa05df6cea603b49",
+    "size": 532055
+   },
+   "epoch": "d6ecab07e655ec88",
+   "epoch_started": "2026-12-18T12:41:25Z",
+   "files": {
+    "areas": {
+     "name": "northern-mariana-islands.areas",
+     "sha256": "66b67abf1bb773e00229f6fd940ec1f643f7a317b5be31fdd2ee6a95f107466b",
+     "size": 783
+    },
+    "hxb": {
+     "name": "northern-mariana-islands.1m.hxb",
+     "sha256": "ab99b6396a426e0b94164afec2da8ad716a21e9ecc2ec0ba754c6eeaf0d22810",
+     "size": 409261
+    },
+    "route": {
+     "name": "northern-mariana-islands.route",
+     "sha256": "6e4dbe3b53eb44a09d8c9aa4381b9b56897bd8b0a56515b5f25277a068248b48",
+     "size": 84816
+    },
+    "search": {
+     "name": "northern-mariana-islands.search",
+     "sha256": "d16ca361054a7cfdffc2d8ab71415eb2656db49048bad945e75aba24da24d88b",
+     "size": 111967
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "northern-mariana-islands",
+   "release": "data-2026-12-18-r50292356070",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "d6ecab07e655ec88",
+ "region": "northern-mariana-islands",
+ "schema": 1
+}
