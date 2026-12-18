@@ -67,6 +67,111 @@
    "sequenceNumber": 125045,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-18T12:00:00Z"
+  },
+  {
+   "build": "20261218T1300Z",
+   "built": "2026-12-18T13:17:33Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "marshall-islands.1m.hxb",
+      "sha256": "67357779876c67cbd04f10543c59e37db1ec127d33c696f2e6c2d44800ad1b11",
+      "size": 809487
+     },
+     {
+      "name": "marshall-islands.route",
+      "sha256": "8231b187ee14475ce0db6f18062fe5636dc63c046417ab0d87e8a43ef9eae6a1",
+      "size": 42760
+     },
+     {
+      "name": "marshall-islands.areas",
+      "sha256": "3cbc54bcf0249d7f2d62c505ba3bfd40cc9de8e56810cfc47a4ef057d0f0c0f0",
+      "size": 1881
+     },
+     {
+      "name": "marshall-islands.search",
+      "sha256": "7d557d1345ae2fd89a92e0dd6045bc03a7d5146a8e265fd731773dd545188f7c",
+      "size": 117879
+     },
+     {
+      "name": "marshall-islands.coverage.geojson",
+      "sha256": "5bcad60614d47282e237a37926df376027cb52d823a6c0f3dd4feaaf715e6a73",
+      "size": 640
+     }
+    ],
+    "name": "marshall-islands.tar.zst",
+    "sha256": "4c82e7ba4a3bc092aa3159ef518e3a1432d8214e3c2360988b40ec22aafaac64",
+    "size": 899333
+   },
+   "epoch": "a836e20253577c5f",
+   "epoch_started": "2026-12-18T12:33:42Z",
+   "files": {
+    "areas": {
+     "name": "marshall-islands.areas",
+     "sha256": "3cbc54bcf0249d7f2d62c505ba3bfd40cc9de8e56810cfc47a4ef057d0f0c0f0",
+     "size": 1881
+    },
+    "hxb": {
+     "name": "marshall-islands.1m.hxb",
+     "sha256": "67357779876c67cbd04f10543c59e37db1ec127d33c696f2e6c2d44800ad1b11",
+     "size": 809487
+    },
+    "route": {
+     "name": "marshall-islands.route",
+     "sha256": "8231b187ee14475ce0db6f18062fe5636dc63c046417ab0d87e8a43ef9eae6a1",
+     "size": 42760
+    },
+    "search": {
+     "name": "marshall-islands.search",
+     "sha256": "7d557d1345ae2fd89a92e0dd6045bc03a7d5146a8e265fd731773dd545188f7c",
+     "size": 117879
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "7276156a12ac478f8eeba8fdbc14248dc05cf7817402d87151a2622afccd10bf",
+      "from": "20261218T1200Z",
+      "name": "marshall-islands.areas.from-7276156a12ac.patch",
+      "sha256": "6f5daab85cb8ad8791824284f4935c6696bf13bff0dd04c16f79fc4cc612c46d",
+      "size": 124
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "3cb718cdba9c85b5e3f53adf9fb82a76152c3eaef290e782eb11bd502efb05f0",
+      "from": "20261218T1200Z",
+      "name": "marshall-islands.1m.from-3cb718cdba9c.patch",
+      "sha256": "0620b4d069cd2111259e9a975a1bf016994cc2b91d170df7b883d72886d584c7",
+      "size": 14977
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "04e7fdb9e8926025a9b7dc9567ea3434f0482a297e03d945a588d9aa495f0bac",
+      "from": "20261218T1200Z",
+      "name": "marshall-islands.route.from-04e7fdb9e892.patch",
+      "sha256": "2859f0dfa72d776763b52ddb4d605ba122a836652d76d8f69227341ed9819e4c",
+      "size": 1466
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "4feaf3ba7ca56af4ec72eaf2743427e7ab523b82074ae1cde77ac0ca1a07778a",
+      "from": "20261218T1200Z",
+      "name": "marshall-islands.search.from-4feaf3ba7ca5.patch",
+      "sha256": "f1df82433cec8b65c0949464656a3dfd949c6e50bd48e7330888d9a866268189",
+      "size": 591
+     }
+    ]
+   },
+   "region": "marshall-islands",
+   "release": "data-2026-12-18-r50302422120",
+   "sequenceNumber": 125046,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T13:00:00Z"
   }
  ],
  "day": "20261218",
