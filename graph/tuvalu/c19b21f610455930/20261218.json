@@ -172,6 +172,79 @@
    "sequenceNumber": 125046,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-18T13:00:00Z"
+  },
+  {
+   "build": "20261218T2100Z",
+   "built": "2026-12-18T21:27:37Z",
+   "epoch": "c19b21f610455930",
+   "epoch_started": "2026-12-18T12:53:42Z",
+   "files": {
+    "areas": {
+     "name": "tuvalu.areas",
+     "sha256": "5db465b83efe98da49c0ece10ee71db2b31be455fbfee186e4cbaa17bc1b6c04",
+     "size": 457
+    },
+    "hxb": {
+     "name": "tuvalu.1m.hxb",
+     "sha256": "a4b5d26d2474e696a6d4f0f78ec5421203f834845c460352508ea8c18f01f8b7",
+     "size": 130286
+    },
+    "route": {
+     "name": "tuvalu.route",
+     "sha256": "87678382f090819ca6b62917ec1b95a0cd241cce8b04e7727aa701ee99ff7c16",
+     "size": 8328
+    },
+    "search": {
+     "name": "tuvalu.search",
+     "sha256": "ffb81aa36ce3753e457684d4ce1f6a0c0102e1f2d5873192193bc035dcce6ce5",
+     "size": 18536
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "40b87a9e1011feedcfa1d67c9e0e5cb733b8efaedf73013ab51f4f806b510c56",
+      "from": "20261218T1300Z",
+      "name": "tuvalu.20261218T2100Z.areas.from-40b87a9e1011.patch",
+      "sha256": "0992ea8ab2688989770c8250f6ae3a39bd94327d6bc1cff3ea0ddedd566b1c38",
+      "size": 117
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "f9daa440d9b18cd19411c09f9621aa19bf64f031536c63f59753fa8d39478e08",
+      "from": "20261218T1300Z",
+      "name": "tuvalu.20261218T2100Z.1m.from-f9daa440d9b1.patch",
+      "sha256": "fee2bc753b45e697a34006f14a35dda3b0e64196d36c8291ce5938985b0f412b",
+      "size": 4612
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "65ffa5f9a70b12951757cc2efeb44cf8da7250ec0e60e577d2cf690e741cb3d0",
+      "from": "20261218T1300Z",
+      "name": "tuvalu.20261218T2100Z.route.from-65ffa5f9a70b.patch",
+      "sha256": "b2c70cda7b1591fc827b54c426ad3169d89f7f4bc5e1488f576a98539114b875",
+      "size": 1277
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "4993ceef0617f589bf0a2a8013e99784327e911419d094f5aaa8f2e715480ac4",
+      "from": "20261218T1300Z",
+      "name": "tuvalu.20261218T2100Z.search.from-4993ceef0617.patch",
+      "sha256": "4496b4cd90a67ae0ba1e5a6634c9735193b56bedab9287be4c57e4dd938d1e75",
+      "size": 582
+     }
+    ]
+   },
+   "region": "tuvalu",
+   "release": "patches-2026-12-18",
+   "sequenceNumber": 125054,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T21:00:00Z"
   }
  ],
  "day": "20261218",
