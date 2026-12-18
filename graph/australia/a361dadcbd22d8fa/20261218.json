@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:25:11Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "australia.1m.hxb",
+      "sha256": "16fa78483bc97863d27b7b70fb4de55c71f53ae3f0e42f71a7bcaa5e445143fd",
+      "size": 275398359
+     },
+     {
+      "name": "australia.route",
+      "sha256": "2036df304a291a94cadf54e76385ef67f799d4de6d4c4517bf0c41fec2a95396",
+      "size": 133420160
+     },
+     {
+      "name": "australia.areas",
+      "sha256": "a1fadaee69eaa0d4a0259cd3d61b48f240dff560f6dcda5520e622eb0c667fc2",
+      "size": 1238382
+     },
+     {
+      "name": "australia.search",
+      "sha256": "a7b9a50890761f0a239917459a6bb725c2594122f10e01e8380653bc42d85399",
+      "size": 116262342
+     },
+     {
+      "name": "australia.coverage.geojson",
+      "sha256": "e691d3722a010627c23c9c70a864bf20f9ef2f0f1565e9f0f6f3600a3e20ac76",
+      "size": 875
+     }
+    ],
+    "name": "australia.tar.zst",
+    "sha256": "c7ad6955a8ef98a6a56cc858cef33fe227288ed56fb9a69c65d94adcf6ba044e",
+    "size": 427760727
+   },
+   "epoch": "a361dadcbd22d8fa",
+   "epoch_started": "2026-12-18T12:25:11Z",
+   "files": {
+    "areas": {
+     "name": "australia.areas",
+     "sha256": "a1fadaee69eaa0d4a0259cd3d61b48f240dff560f6dcda5520e622eb0c667fc2",
+     "size": 1238382
+    },
+    "hxb": {
+     "name": "australia.1m.hxb",
+     "sha256": "16fa78483bc97863d27b7b70fb4de55c71f53ae3f0e42f71a7bcaa5e445143fd",
+     "size": 275398359
+    },
+    "route": {
+     "name": "australia.route",
+     "sha256": "2036df304a291a94cadf54e76385ef67f799d4de6d4c4517bf0c41fec2a95396",
+     "size": 133420160
+    },
+    "search": {
+     "name": "australia.search",
+     "sha256": "a7b9a50890761f0a239917459a6bb725c2594122f10e01e8380653bc42d85399",
+     "size": 116262342
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "australia",
+   "release": "data-2026-12-18-r50292356070",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "a361dadcbd22d8fa",
+ "region": "australia",
+ "schema": 1
+}
