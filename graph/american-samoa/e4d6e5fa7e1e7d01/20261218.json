@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:14:57Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "american-samoa.1m.hxb",
+      "sha256": "47801cf0bbd3c845d9592bd8ccad6babcc28b54d2eec283f40037e0182130955",
+      "size": 377067
+     },
+     {
+      "name": "american-samoa.route",
+      "sha256": "954076360d5fd845bccb02a8a868c39c4c20aaaa493d97478bb7c4e9a4229133",
+      "size": 69064
+     },
+     {
+      "name": "american-samoa.areas",
+      "sha256": "faed4c14a4ac8f95fe0626b11acf534bd15b285cfb386730fdbff4bb16cc3826",
+      "size": 5616
+     },
+     {
+      "name": "american-samoa.search",
+      "sha256": "d53cc7d7bc80b830a3d2de9909837e94483ef8505b50a81de56063109e9aaaf2",
+      "size": 62486
+     },
+     {
+      "name": "american-samoa.coverage.geojson",
+      "sha256": "7a35fa22981a2adb697aeb9cbaeea2b9e50f87d9704cfdcb4b521217eacb61e0",
+      "size": 612
+     }
+    ],
+    "name": "american-samoa.tar.zst",
+    "sha256": "e34d97ec820d5a14c991bd91e57a5307cc811b1ec84f802b99f071c9bd80869a",
+    "size": 460580
+   },
+   "epoch": "e4d6e5fa7e1e7d01",
+   "epoch_started": "2026-12-18T12:14:57Z",
+   "files": {
+    "areas": {
+     "name": "american-samoa.areas",
+     "sha256": "faed4c14a4ac8f95fe0626b11acf534bd15b285cfb386730fdbff4bb16cc3826",
+     "size": 5616
+    },
+    "hxb": {
+     "name": "american-samoa.1m.hxb",
+     "sha256": "47801cf0bbd3c845d9592bd8ccad6babcc28b54d2eec283f40037e0182130955",
+     "size": 377067
+    },
+    "route": {
+     "name": "american-samoa.route",
+     "sha256": "954076360d5fd845bccb02a8a868c39c4c20aaaa493d97478bb7c4e9a4229133",
+     "size": 69064
+    },
+    "search": {
+     "name": "american-samoa.search",
+     "sha256": "d53cc7d7bc80b830a3d2de9909837e94483ef8505b50a81de56063109e9aaaf2",
+     "size": 62486
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "american-samoa",
+   "release": "data-2026-12-18-r50292356070",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "e4d6e5fa7e1e7d01",
+ "region": "american-samoa",
+ "schema": 1
+}
