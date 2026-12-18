@@ -1,5 +1,4382 @@
 {
   "schema": 1,
-  "attribution": "\u00a9 OpenStreetMap contributors, ODbL 1.0",
-  "regions": {}
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+  "regions": {
+    "american-samoa": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:14:57Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "american-samoa.1m.hxb",
+          "size": 377067,
+          "sha256": "47801cf0bbd3c845d9592bd8ccad6babcc28b54d2eec283f40037e0182130955",
+          "patches": []
+        },
+        "route": {
+          "name": "american-samoa.route",
+          "size": 69064,
+          "sha256": "954076360d5fd845bccb02a8a868c39c4c20aaaa493d97478bb7c4e9a4229133"
+        },
+        "areas": {
+          "name": "american-samoa.areas",
+          "size": 5616,
+          "sha256": "faed4c14a4ac8f95fe0626b11acf534bd15b285cfb386730fdbff4bb16cc3826"
+        },
+        "search": {
+          "name": "american-samoa.search",
+          "size": 62486,
+          "sha256": "d53cc7d7bc80b830a3d2de9909837e94483ef8505b50a81de56063109e9aaaf2"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/american-samoa.manifest.json",
+      "bundle": {
+        "name": "american-samoa.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/american-samoa.tar.zst",
+        "size": 460580,
+        "sha256": "e34d97ec820d5a14c991bd91e57a5307cc811b1ec84f802b99f071c9bd80869a",
+        "members": [
+          {
+            "name": "american-samoa.1m.hxb",
+            "size": 377067,
+            "sha256": "47801cf0bbd3c845d9592bd8ccad6babcc28b54d2eec283f40037e0182130955"
+          },
+          {
+            "name": "american-samoa.route",
+            "size": 69064,
+            "sha256": "954076360d5fd845bccb02a8a868c39c4c20aaaa493d97478bb7c4e9a4229133"
+          },
+          {
+            "name": "american-samoa.areas",
+            "size": 5616,
+            "sha256": "faed4c14a4ac8f95fe0626b11acf534bd15b285cfb386730fdbff4bb16cc3826"
+          },
+          {
+            "name": "american-samoa.search",
+            "size": 62486,
+            "sha256": "d53cc7d7bc80b830a3d2de9909837e94483ef8505b50a81de56063109e9aaaf2"
+          },
+          {
+            "name": "american-samoa.coverage.geojson",
+            "size": 612,
+            "sha256": "7a35fa22981a2adb697aeb9cbaeea2b9e50f87d9704cfdcb4b521217eacb61e0"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/american_samoa-latest.osm.pbf",
+        "sha256": "5136be511601b49607c3b23989e312bcd0dfba9061e652738f92c39cf7dbbc68",
+        "size": 1596609,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "american-samoa.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/american-samoa.coverage.geojson",
+        "size": 612,
+        "sha256": "7a35fa22981a2adb697aeb9cbaeea2b9e50f87d9704cfdcb4b521217eacb61e0",
+        "bbox": [
+          -172.301404,
+          -15.232313,
+          -166.390759,
+          -10.202553
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:14:57Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "e4d6e5fa7e1e7d01",
+        "epoch_started": "2026-12-18T12:14:57Z",
+        "files": {
+          "hxb": {
+            "name": "american-samoa.1m.hxb",
+            "size": 377067,
+            "sha256": "47801cf0bbd3c845d9592bd8ccad6babcc28b54d2eec283f40037e0182130955",
+            "patches": []
+          },
+          "route": {
+            "name": "american-samoa.route",
+            "size": 69064,
+            "sha256": "954076360d5fd845bccb02a8a868c39c4c20aaaa493d97478bb7c4e9a4229133",
+            "patches": []
+          },
+          "areas": {
+            "name": "american-samoa.areas",
+            "size": 5616,
+            "sha256": "faed4c14a4ac8f95fe0626b11acf534bd15b285cfb386730fdbff4bb16cc3826",
+            "patches": []
+          },
+          "search": {
+            "name": "american-samoa.search",
+            "size": 62486,
+            "sha256": "d53cc7d7bc80b830a3d2de9909837e94483ef8505b50a81de56063109e9aaaf2",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/american-samoa/e4d6e5fa7e1e7d01",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "american-samoa.tar.zst",
+          "size": 460580,
+          "sha256": "e34d97ec820d5a14c991bd91e57a5307cc811b1ec84f802b99f071c9bd80869a",
+          "members": [
+            {
+              "name": "american-samoa.1m.hxb",
+              "size": 377067,
+              "sha256": "47801cf0bbd3c845d9592bd8ccad6babcc28b54d2eec283f40037e0182130955"
+            },
+            {
+              "name": "american-samoa.route",
+              "size": 69064,
+              "sha256": "954076360d5fd845bccb02a8a868c39c4c20aaaa493d97478bb7c4e9a4229133"
+            },
+            {
+              "name": "american-samoa.areas",
+              "size": 5616,
+              "sha256": "faed4c14a4ac8f95fe0626b11acf534bd15b285cfb386730fdbff4bb16cc3826"
+            },
+            {
+              "name": "american-samoa.search",
+              "size": 62486,
+              "sha256": "d53cc7d7bc80b830a3d2de9909837e94483ef8505b50a81de56063109e9aaaf2"
+            },
+            {
+              "name": "american-samoa.coverage.geojson",
+              "size": 612,
+              "sha256": "7a35fa22981a2adb697aeb9cbaeea2b9e50f87d9704cfdcb4b521217eacb61e0"
+            }
+          ]
+        }
+      }
+    },
+    "australia": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:25:11Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "australia.1m.hxb",
+          "size": 275398359,
+          "sha256": "16fa78483bc97863d27b7b70fb4de55c71f53ae3f0e42f71a7bcaa5e445143fd",
+          "patches": []
+        },
+        "route": {
+          "name": "australia.route",
+          "size": 133420160,
+          "sha256": "2036df304a291a94cadf54e76385ef67f799d4de6d4c4517bf0c41fec2a95396"
+        },
+        "areas": {
+          "name": "australia.areas",
+          "size": 1238382,
+          "sha256": "a1fadaee69eaa0d4a0259cd3d61b48f240dff560f6dcda5520e622eb0c667fc2"
+        },
+        "search": {
+          "name": "australia.search",
+          "size": 116262342,
+          "sha256": "a7b9a50890761f0a239917459a6bb725c2594122f10e01e8380653bc42d85399"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/australia.manifest.json",
+      "bundle": {
+        "name": "australia.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/australia.tar.zst",
+        "size": 427760727,
+        "sha256": "c7ad6955a8ef98a6a56cc858cef33fe227288ed56fb9a69c65d94adcf6ba044e",
+        "members": [
+          {
+            "name": "australia.1m.hxb",
+            "size": 275398359,
+            "sha256": "16fa78483bc97863d27b7b70fb4de55c71f53ae3f0e42f71a7bcaa5e445143fd"
+          },
+          {
+            "name": "australia.route",
+            "size": 133420160,
+            "sha256": "2036df304a291a94cadf54e76385ef67f799d4de6d4c4517bf0c41fec2a95396"
+          },
+          {
+            "name": "australia.areas",
+            "size": 1238382,
+            "sha256": "a1fadaee69eaa0d4a0259cd3d61b48f240dff560f6dcda5520e622eb0c667fc2"
+          },
+          {
+            "name": "australia.search",
+            "size": 116262342,
+            "sha256": "a7b9a50890761f0a239917459a6bb725c2594122f10e01e8380653bc42d85399"
+          },
+          {
+            "name": "australia.coverage.geojson",
+            "size": 875,
+            "sha256": "e691d3722a010627c23c9c70a864bf20f9ef2f0f1565e9f0f6f3600a3e20ac76"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/australia-latest.osm.pbf",
+        "sha256": "73b9200d2ee416954fb0207bae7b0922047f1e20ec9d11a25cc047e3cf2ae33a",
+        "size": 1085127969,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "australia.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/australia.coverage.geojson",
+        "size": 875,
+        "sha256": "e691d3722a010627c23c9c70a864bf20f9ef2f0f1565e9f0f6f3600a3e20ac76",
+        "bbox": [
+          68.13342,
+          -57.09281,
+          169.0016,
+          -8.809565
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:25:11Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "a361dadcbd22d8fa",
+        "epoch_started": "2026-12-18T12:25:11Z",
+        "files": {
+          "hxb": {
+            "name": "australia.1m.hxb",
+            "size": 275398359,
+            "sha256": "16fa78483bc97863d27b7b70fb4de55c71f53ae3f0e42f71a7bcaa5e445143fd",
+            "patches": []
+          },
+          "route": {
+            "name": "australia.route",
+            "size": 133420160,
+            "sha256": "2036df304a291a94cadf54e76385ef67f799d4de6d4c4517bf0c41fec2a95396",
+            "patches": []
+          },
+          "areas": {
+            "name": "australia.areas",
+            "size": 1238382,
+            "sha256": "a1fadaee69eaa0d4a0259cd3d61b48f240dff560f6dcda5520e622eb0c667fc2",
+            "patches": []
+          },
+          "search": {
+            "name": "australia.search",
+            "size": 116262342,
+            "sha256": "a7b9a50890761f0a239917459a6bb725c2594122f10e01e8380653bc42d85399",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/australia/a361dadcbd22d8fa",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "australia.tar.zst",
+          "size": 427760727,
+          "sha256": "c7ad6955a8ef98a6a56cc858cef33fe227288ed56fb9a69c65d94adcf6ba044e",
+          "members": [
+            {
+              "name": "australia.1m.hxb",
+              "size": 275398359,
+              "sha256": "16fa78483bc97863d27b7b70fb4de55c71f53ae3f0e42f71a7bcaa5e445143fd"
+            },
+            {
+              "name": "australia.route",
+              "size": 133420160,
+              "sha256": "2036df304a291a94cadf54e76385ef67f799d4de6d4c4517bf0c41fec2a95396"
+            },
+            {
+              "name": "australia.areas",
+              "size": 1238382,
+              "sha256": "a1fadaee69eaa0d4a0259cd3d61b48f240dff560f6dcda5520e622eb0c667fc2"
+            },
+            {
+              "name": "australia.search",
+              "size": 116262342,
+              "sha256": "a7b9a50890761f0a239917459a6bb725c2594122f10e01e8380653bc42d85399"
+            },
+            {
+              "name": "australia.coverage.geojson",
+              "size": 875,
+              "sha256": "e691d3722a010627c23c9c70a864bf20f9ef2f0f1565e9f0f6f3600a3e20ac76"
+            }
+          ]
+        }
+      }
+    },
+    "cook-islands": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:18:23Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "cook-islands.1m.hxb",
+          "size": 297851,
+          "sha256": "d09ec4189772fa5f8b6103e67d2d7c2e014ad4d8ee7401873b407567a51923a2",
+          "patches": []
+        },
+        "route": {
+          "name": "cook-islands.route",
+          "size": 29832,
+          "sha256": "da33aad11e2c6f789f089b445e2526b1a010ea7749171103dc471f53ae932f1d"
+        },
+        "areas": {
+          "name": "cook-islands.areas",
+          "size": 985,
+          "sha256": "02dd6a9e3fa65db702accacb832a0c7485e0d0ed0087f3d05ab0840082f607a0"
+        },
+        "search": {
+          "name": "cook-islands.search",
+          "size": 88918,
+          "sha256": "b03f4344faaf37f2a542f9c8a518df8f28fee5289002b2f37383c01056478fc3"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/cook-islands.manifest.json",
+      "bundle": {
+        "name": "cook-islands.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/cook-islands.tar.zst",
+        "size": 364300,
+        "sha256": "2cd357d2a376bde08b62c875dcba0b89dd1e841cb90a055974731e1334d7af50",
+        "members": [
+          {
+            "name": "cook-islands.1m.hxb",
+            "size": 297851,
+            "sha256": "d09ec4189772fa5f8b6103e67d2d7c2e014ad4d8ee7401873b407567a51923a2"
+          },
+          {
+            "name": "cook-islands.route",
+            "size": 29832,
+            "sha256": "da33aad11e2c6f789f089b445e2526b1a010ea7749171103dc471f53ae932f1d"
+          },
+          {
+            "name": "cook-islands.areas",
+            "size": 985,
+            "sha256": "02dd6a9e3fa65db702accacb832a0c7485e0d0ed0087f3d05ab0840082f607a0"
+          },
+          {
+            "name": "cook-islands.search",
+            "size": 88918,
+            "sha256": "b03f4344faaf37f2a542f9c8a518df8f28fee5289002b2f37383c01056478fc3"
+          },
+          {
+            "name": "cook-islands.coverage.geojson",
+            "size": 673,
+            "sha256": "374d56128f5a516608837b34a5f7a0bc9e8dfd37124d0c165ecae5654c5ee0be"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/cook_islands-latest.osm.pbf",
+        "sha256": "2b164f4d339378561bc4d7cfd4c33f444641a4b704a1b1f37cd7ee1c9a325384",
+        "size": 1051455,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "cook-islands.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/cook-islands.coverage.geojson",
+        "size": 673,
+        "sha256": "374d56128f5a516608837b34a5f7a0bc9e8dfd37124d0c165ecae5654c5ee0be",
+        "bbox": [
+          -168.207002,
+          -24.12846,
+          -154.276338,
+          -6.579216
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:18:23Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "2123b067dec4d7bc",
+        "epoch_started": "2026-12-18T12:18:23Z",
+        "files": {
+          "hxb": {
+            "name": "cook-islands.1m.hxb",
+            "size": 297851,
+            "sha256": "d09ec4189772fa5f8b6103e67d2d7c2e014ad4d8ee7401873b407567a51923a2",
+            "patches": []
+          },
+          "route": {
+            "name": "cook-islands.route",
+            "size": 29832,
+            "sha256": "da33aad11e2c6f789f089b445e2526b1a010ea7749171103dc471f53ae932f1d",
+            "patches": []
+          },
+          "areas": {
+            "name": "cook-islands.areas",
+            "size": 985,
+            "sha256": "02dd6a9e3fa65db702accacb832a0c7485e0d0ed0087f3d05ab0840082f607a0",
+            "patches": []
+          },
+          "search": {
+            "name": "cook-islands.search",
+            "size": 88918,
+            "sha256": "b03f4344faaf37f2a542f9c8a518df8f28fee5289002b2f37383c01056478fc3",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/cook-islands/2123b067dec4d7bc",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "cook-islands.tar.zst",
+          "size": 364300,
+          "sha256": "2cd357d2a376bde08b62c875dcba0b89dd1e841cb90a055974731e1334d7af50",
+          "members": [
+            {
+              "name": "cook-islands.1m.hxb",
+              "size": 297851,
+              "sha256": "d09ec4189772fa5f8b6103e67d2d7c2e014ad4d8ee7401873b407567a51923a2"
+            },
+            {
+              "name": "cook-islands.route",
+              "size": 29832,
+              "sha256": "da33aad11e2c6f789f089b445e2526b1a010ea7749171103dc471f53ae932f1d"
+            },
+            {
+              "name": "cook-islands.areas",
+              "size": 985,
+              "sha256": "02dd6a9e3fa65db702accacb832a0c7485e0d0ed0087f3d05ab0840082f607a0"
+            },
+            {
+              "name": "cook-islands.search",
+              "size": 88918,
+              "sha256": "b03f4344faaf37f2a542f9c8a518df8f28fee5289002b2f37383c01056478fc3"
+            },
+            {
+              "name": "cook-islands.coverage.geojson",
+              "size": 673,
+              "sha256": "374d56128f5a516608837b34a5f7a0bc9e8dfd37124d0c165ecae5654c5ee0be"
+            }
+          ]
+        }
+      }
+    },
+    "fiji-west": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:23:57Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "fiji-west.1m.hxb",
+          "size": 3936899,
+          "sha256": "663b6cc58e29307ae2b7595d39a33f15eb07c4eddeb25b7a7dc83e5b54aace74",
+          "patches": []
+        },
+        "route": {
+          "name": "fiji-west.route",
+          "size": 638296,
+          "sha256": "8fcb573c845c7b21eaf9f575f96686df0e6b6044564e0c4b8ab5ad0cfe5b0400"
+        },
+        "areas": {
+          "name": "fiji-west.areas",
+          "size": 1760,
+          "sha256": "faf13e2a0caf3d618f7689d5cac6560b61137bb5cb7eb8dcdc5dd3a58dc72e08"
+        },
+        "search": {
+          "name": "fiji-west.search",
+          "size": 476926,
+          "sha256": "9ea9533831176d33ef72652f5f73a042fd29f354a4d8689b9979778d0c91854e"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/fiji-west.manifest.json",
+      "bundle": {
+        "name": "fiji-west.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/fiji-west.tar.zst",
+        "size": 4633470,
+        "sha256": "74d2c8b1743607f015e8a507a561e08e2d88e2a49663b8dc11b7c7fda915f9c7",
+        "members": [
+          {
+            "name": "fiji-west.1m.hxb",
+            "size": 3936899,
+            "sha256": "663b6cc58e29307ae2b7595d39a33f15eb07c4eddeb25b7a7dc83e5b54aace74"
+          },
+          {
+            "name": "fiji-west.route",
+            "size": 638296,
+            "sha256": "8fcb573c845c7b21eaf9f575f96686df0e6b6044564e0c4b8ab5ad0cfe5b0400"
+          },
+          {
+            "name": "fiji-west.areas",
+            "size": 1760,
+            "sha256": "faf13e2a0caf3d618f7689d5cac6560b61137bb5cb7eb8dcdc5dd3a58dc72e08"
+          },
+          {
+            "name": "fiji-west.search",
+            "size": 476926,
+            "sha256": "9ea9533831176d33ef72652f5f73a042fd29f354a4d8689b9979778d0c91854e"
+          },
+          {
+            "name": "fiji-west.coverage.geojson",
+            "size": 621,
+            "sha256": "8d84287dcda0ea8b9f82d06949b83ab3d334fe2759c6f5855dd3ce0696e7e579"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/fiji_west-latest.osm.pbf",
+        "sha256": "0f4589c2d729f7c574adbbbaf8d8aaa77358a9027987ea84f5043f51984229ab",
+        "size": 18437940,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "fiji-west.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/fiji-west.coverage.geojson",
+        "size": 621,
+        "sha256": "8d84287dcda0ea8b9f82d06949b83ab3d334fe2759c6f5855dd3ce0696e7e579",
+        "bbox": [
+          172.842887,
+          -23.118645,
+          180.0,
+          -11.244096
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:23:57Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "ad7c7d53883f15a3",
+        "epoch_started": "2026-12-18T12:23:57Z",
+        "files": {
+          "hxb": {
+            "name": "fiji-west.1m.hxb",
+            "size": 3936899,
+            "sha256": "663b6cc58e29307ae2b7595d39a33f15eb07c4eddeb25b7a7dc83e5b54aace74",
+            "patches": []
+          },
+          "route": {
+            "name": "fiji-west.route",
+            "size": 638296,
+            "sha256": "8fcb573c845c7b21eaf9f575f96686df0e6b6044564e0c4b8ab5ad0cfe5b0400",
+            "patches": []
+          },
+          "areas": {
+            "name": "fiji-west.areas",
+            "size": 1760,
+            "sha256": "faf13e2a0caf3d618f7689d5cac6560b61137bb5cb7eb8dcdc5dd3a58dc72e08",
+            "patches": []
+          },
+          "search": {
+            "name": "fiji-west.search",
+            "size": 476926,
+            "sha256": "9ea9533831176d33ef72652f5f73a042fd29f354a4d8689b9979778d0c91854e",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/fiji-west/ad7c7d53883f15a3",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "fiji-west.tar.zst",
+          "size": 4633470,
+          "sha256": "74d2c8b1743607f015e8a507a561e08e2d88e2a49663b8dc11b7c7fda915f9c7",
+          "members": [
+            {
+              "name": "fiji-west.1m.hxb",
+              "size": 3936899,
+              "sha256": "663b6cc58e29307ae2b7595d39a33f15eb07c4eddeb25b7a7dc83e5b54aace74"
+            },
+            {
+              "name": "fiji-west.route",
+              "size": 638296,
+              "sha256": "8fcb573c845c7b21eaf9f575f96686df0e6b6044564e0c4b8ab5ad0cfe5b0400"
+            },
+            {
+              "name": "fiji-west.areas",
+              "size": 1760,
+              "sha256": "faf13e2a0caf3d618f7689d5cac6560b61137bb5cb7eb8dcdc5dd3a58dc72e08"
+            },
+            {
+              "name": "fiji-west.search",
+              "size": 476926,
+              "sha256": "9ea9533831176d33ef72652f5f73a042fd29f354a4d8689b9979778d0c91854e"
+            },
+            {
+              "name": "fiji-west.coverage.geojson",
+              "size": 621,
+              "sha256": "8d84287dcda0ea8b9f82d06949b83ab3d334fe2759c6f5855dd3ce0696e7e579"
+            }
+          ]
+        }
+      }
+    },
+    "french-polynesia": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:26:54Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "french-polynesia.1m.hxb",
+          "size": 3839065,
+          "sha256": "50e8ee2d6a7519529ef0f4b58e3e1e4602b8b9e0a49b9b8c9603b3693f79abd1",
+          "patches": []
+        },
+        "route": {
+          "name": "french-polynesia.route",
+          "size": 680168,
+          "sha256": "3bce2e1e85133c03acb00b34972120258102ddc056d9d7593c004c527d7f79e8"
+        },
+        "areas": {
+          "name": "french-polynesia.areas",
+          "size": 32447,
+          "sha256": "9fa97a78cd34795b6d621a26fb75153475377ea9ac25eca8a6597e6f048f249b"
+        },
+        "search": {
+          "name": "french-polynesia.search",
+          "size": 832579,
+          "sha256": "e6da19025dc3b629861ffc24a2f9718d56fa82b80efdf27d1ce3de8e691cbdfa"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/french-polynesia.manifest.json",
+      "bundle": {
+        "name": "french-polynesia.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/french-polynesia.tar.zst",
+        "size": 4702809,
+        "sha256": "b04cd909b24ef2cb2012eb7aa2fc057ea9e4a75621e5743edb9cb989b6f77dab",
+        "members": [
+          {
+            "name": "french-polynesia.1m.hxb",
+            "size": 3839065,
+            "sha256": "50e8ee2d6a7519529ef0f4b58e3e1e4602b8b9e0a49b9b8c9603b3693f79abd1"
+          },
+          {
+            "name": "french-polynesia.route",
+            "size": 680168,
+            "sha256": "3bce2e1e85133c03acb00b34972120258102ddc056d9d7593c004c527d7f79e8"
+          },
+          {
+            "name": "french-polynesia.areas",
+            "size": 32447,
+            "sha256": "9fa97a78cd34795b6d621a26fb75153475377ea9ac25eca8a6597e6f048f249b"
+          },
+          {
+            "name": "french-polynesia.search",
+            "size": 832579,
+            "sha256": "e6da19025dc3b629861ffc24a2f9718d56fa82b80efdf27d1ce3de8e691cbdfa"
+          },
+          {
+            "name": "french-polynesia.coverage.geojson",
+            "size": 712,
+            "sha256": "233f96f54c31ce948190e62735f1f3096a9b96388bffc67d1c9ed8206496c3d1"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/polynesie-latest.osm.pbf",
+        "sha256": "42baa6ac957eedbbb0578d736e72cde5b6b61d16d0087750a94c5f18c8e6e13b",
+        "size": 16958146,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "french-polynesia.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/french-polynesia.coverage.geojson",
+        "size": 712,
+        "sha256": "233f96f54c31ce948190e62735f1f3096a9b96388bffc67d1c9ed8206496c3d1",
+        "bbox": [
+          -158.5547,
+          -31.54105,
+          -132.5391,
+          -4.915789
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:26:54Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "d5c722d753ed3fa7",
+        "epoch_started": "2026-12-18T12:26:54Z",
+        "files": {
+          "hxb": {
+            "name": "french-polynesia.1m.hxb",
+            "size": 3839065,
+            "sha256": "50e8ee2d6a7519529ef0f4b58e3e1e4602b8b9e0a49b9b8c9603b3693f79abd1",
+            "patches": []
+          },
+          "route": {
+            "name": "french-polynesia.route",
+            "size": 680168,
+            "sha256": "3bce2e1e85133c03acb00b34972120258102ddc056d9d7593c004c527d7f79e8",
+            "patches": []
+          },
+          "areas": {
+            "name": "french-polynesia.areas",
+            "size": 32447,
+            "sha256": "9fa97a78cd34795b6d621a26fb75153475377ea9ac25eca8a6597e6f048f249b",
+            "patches": []
+          },
+          "search": {
+            "name": "french-polynesia.search",
+            "size": 832579,
+            "sha256": "e6da19025dc3b629861ffc24a2f9718d56fa82b80efdf27d1ce3de8e691cbdfa",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/french-polynesia/d5c722d753ed3fa7",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "french-polynesia.tar.zst",
+          "size": 4702809,
+          "sha256": "b04cd909b24ef2cb2012eb7aa2fc057ea9e4a75621e5743edb9cb989b6f77dab",
+          "members": [
+            {
+              "name": "french-polynesia.1m.hxb",
+              "size": 3839065,
+              "sha256": "50e8ee2d6a7519529ef0f4b58e3e1e4602b8b9e0a49b9b8c9603b3693f79abd1"
+            },
+            {
+              "name": "french-polynesia.route",
+              "size": 680168,
+              "sha256": "3bce2e1e85133c03acb00b34972120258102ddc056d9d7593c004c527d7f79e8"
+            },
+            {
+              "name": "french-polynesia.areas",
+              "size": 32447,
+              "sha256": "9fa97a78cd34795b6d621a26fb75153475377ea9ac25eca8a6597e6f048f249b"
+            },
+            {
+              "name": "french-polynesia.search",
+              "size": 832579,
+              "sha256": "e6da19025dc3b629861ffc24a2f9718d56fa82b80efdf27d1ce3de8e691cbdfa"
+            },
+            {
+              "name": "french-polynesia.coverage.geojson",
+              "size": 712,
+              "sha256": "233f96f54c31ce948190e62735f1f3096a9b96388bffc67d1c9ed8206496c3d1"
+            }
+          ]
+        }
+      }
+    },
+    "guam": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:30:02Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "guam.1m.hxb",
+          "size": 751566,
+          "sha256": "3d92c4d076f8c55d364e1260baea6cc2f2b0e30ef731474e7a7c6f121cc5ae41",
+          "patches": []
+        },
+        "route": {
+          "name": "guam.route",
+          "size": 302344,
+          "sha256": "65e38eb99c5dd514c988443497c0efe6d8ecf41e7b5098b4ca39f4b10e81d2d9"
+        },
+        "areas": {
+          "name": "guam.areas",
+          "size": 1387,
+          "sha256": "4b18ac199c1e9dbeff5107e97de9d3c777f5f6495af464cb431cbf36a8d08906"
+        },
+        "search": {
+          "name": "guam.search",
+          "size": 370638,
+          "sha256": "7a19a28f302d3fd5cf76a8d0df828a8256dcc55a600a7ab2ca55ab0b983dd61d"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/guam.manifest.json",
+      "bundle": {
+        "name": "guam.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/guam.tar.zst",
+        "size": 1165526,
+        "sha256": "f689b30908614c554fcb7441a766b35976881fdee0e3d26b507094ae59ac6bd7",
+        "members": [
+          {
+            "name": "guam.1m.hxb",
+            "size": 751566,
+            "sha256": "3d92c4d076f8c55d364e1260baea6cc2f2b0e30ef731474e7a7c6f121cc5ae41"
+          },
+          {
+            "name": "guam.route",
+            "size": 302344,
+            "sha256": "65e38eb99c5dd514c988443497c0efe6d8ecf41e7b5098b4ca39f4b10e81d2d9"
+          },
+          {
+            "name": "guam.areas",
+            "size": 1387,
+            "sha256": "4b18ac199c1e9dbeff5107e97de9d3c777f5f6495af464cb431cbf36a8d08906"
+          },
+          {
+            "name": "guam.search",
+            "size": 370638,
+            "sha256": "7a19a28f302d3fd5cf76a8d0df828a8256dcc55a600a7ab2ca55ab0b983dd61d"
+          },
+          {
+            "name": "guam.coverage.geojson",
+            "size": 549,
+            "sha256": "a647c1c12842c9cd74c21dd23ff46098da648c42709acb6384f2d31f55b050fa"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/guam-latest.osm.pbf",
+        "sha256": "2196320430777dffbf315031380a481c2765a572f79b35feed7cc9c2160ddc75",
+        "size": 2840700,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "guam.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/guam.coverage.geojson",
+        "size": 549,
+        "sha256": "a647c1c12842c9cd74c21dd23ff46098da648c42709acb6384f2d31f55b050fa",
+        "bbox": [
+          143.873791,
+          12.569402,
+          145.532727,
+          14.052756
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:30:02Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "a7bd2f999a74f5ff",
+        "epoch_started": "2026-12-18T12:30:02Z",
+        "files": {
+          "hxb": {
+            "name": "guam.1m.hxb",
+            "size": 751566,
+            "sha256": "3d92c4d076f8c55d364e1260baea6cc2f2b0e30ef731474e7a7c6f121cc5ae41",
+            "patches": []
+          },
+          "route": {
+            "name": "guam.route",
+            "size": 302344,
+            "sha256": "65e38eb99c5dd514c988443497c0efe6d8ecf41e7b5098b4ca39f4b10e81d2d9",
+            "patches": []
+          },
+          "areas": {
+            "name": "guam.areas",
+            "size": 1387,
+            "sha256": "4b18ac199c1e9dbeff5107e97de9d3c777f5f6495af464cb431cbf36a8d08906",
+            "patches": []
+          },
+          "search": {
+            "name": "guam.search",
+            "size": 370638,
+            "sha256": "7a19a28f302d3fd5cf76a8d0df828a8256dcc55a600a7ab2ca55ab0b983dd61d",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/guam/a7bd2f999a74f5ff",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "guam.tar.zst",
+          "size": 1165526,
+          "sha256": "f689b30908614c554fcb7441a766b35976881fdee0e3d26b507094ae59ac6bd7",
+          "members": [
+            {
+              "name": "guam.1m.hxb",
+              "size": 751566,
+              "sha256": "3d92c4d076f8c55d364e1260baea6cc2f2b0e30ef731474e7a7c6f121cc5ae41"
+            },
+            {
+              "name": "guam.route",
+              "size": 302344,
+              "sha256": "65e38eb99c5dd514c988443497c0efe6d8ecf41e7b5098b4ca39f4b10e81d2d9"
+            },
+            {
+              "name": "guam.areas",
+              "size": 1387,
+              "sha256": "4b18ac199c1e9dbeff5107e97de9d3c777f5f6495af464cb431cbf36a8d08906"
+            },
+            {
+              "name": "guam.search",
+              "size": 370638,
+              "sha256": "7a19a28f302d3fd5cf76a8d0df828a8256dcc55a600a7ab2ca55ab0b983dd61d"
+            },
+            {
+              "name": "guam.coverage.geojson",
+              "size": 549,
+              "sha256": "a647c1c12842c9cd74c21dd23ff46098da648c42709acb6384f2d31f55b050fa"
+            }
+          ]
+        }
+      }
+    },
+    "kiribati-east": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:31:15Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "kiribati-east.1m.hxb",
+          "size": 207477,
+          "sha256": "4026c3ce8353d31b8c83856e6b5350ff164bc1b69e4c22e0585a80752309e37e",
+          "patches": []
+        },
+        "route": {
+          "name": "kiribati-east.route",
+          "size": 21896,
+          "sha256": "1622be4b3231d5864b25ebfaad35688532f69e482c9411652cff4da373099903"
+        },
+        "areas": {
+          "name": "kiribati-east.areas",
+          "size": 483,
+          "sha256": "7f3019a9ae48b925b2a1af3a33e72cc1ed54558297e1106001a8f6d5ed1f73fe"
+        },
+        "search": {
+          "name": "kiribati-east.search",
+          "size": 14488,
+          "sha256": "eabf52b4554ae94383dd6bfb9e4a0f5a248364856180624966138523f3c5aff1"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/kiribati-east.manifest.json",
+      "bundle": {
+        "name": "kiribati-east.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/kiribati-east.tar.zst",
+        "size": 229637,
+        "sha256": "ed8a1c7200db1eb7fcaca1df0775803064cbc481880ed417992bb97359962fd6",
+        "members": [
+          {
+            "name": "kiribati-east.1m.hxb",
+            "size": 207477,
+            "sha256": "4026c3ce8353d31b8c83856e6b5350ff164bc1b69e4c22e0585a80752309e37e"
+          },
+          {
+            "name": "kiribati-east.route",
+            "size": 21896,
+            "sha256": "1622be4b3231d5864b25ebfaad35688532f69e482c9411652cff4da373099903"
+          },
+          {
+            "name": "kiribati-east.areas",
+            "size": 483,
+            "sha256": "7f3019a9ae48b925b2a1af3a33e72cc1ed54558297e1106001a8f6d5ed1f73fe"
+          },
+          {
+            "name": "kiribati-east.search",
+            "size": 14488,
+            "sha256": "eabf52b4554ae94383dd6bfb9e4a0f5a248364856180624966138523f3c5aff1"
+          },
+          {
+            "name": "kiribati-east.coverage.geojson",
+            "size": 724,
+            "sha256": "f7c8427aca0784fb839d308eba574624000ab7d4d7aea24d41cb4c7b5131c715"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/kiribati_east-latest.osm.pbf",
+        "sha256": "102ad5a088d9703a875f0d0d054ea6d02bb586a99c5be56d686b43d833eb4d7c",
+        "size": 794184,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "kiribati-east.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/kiribati-east.coverage.geojson",
+        "size": 724,
+        "sha256": "f7c8427aca0784fb839d308eba574624000ab7d4d7aea24d41cb4c7b5131c715",
+        "bbox": [
+          -180.0,
+          -13.509417,
+          -146.522614,
+          5.738736
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:31:15Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "f0069ebd6a143307",
+        "epoch_started": "2026-12-18T12:31:15Z",
+        "files": {
+          "hxb": {
+            "name": "kiribati-east.1m.hxb",
+            "size": 207477,
+            "sha256": "4026c3ce8353d31b8c83856e6b5350ff164bc1b69e4c22e0585a80752309e37e",
+            "patches": []
+          },
+          "route": {
+            "name": "kiribati-east.route",
+            "size": 21896,
+            "sha256": "1622be4b3231d5864b25ebfaad35688532f69e482c9411652cff4da373099903",
+            "patches": []
+          },
+          "areas": {
+            "name": "kiribati-east.areas",
+            "size": 483,
+            "sha256": "7f3019a9ae48b925b2a1af3a33e72cc1ed54558297e1106001a8f6d5ed1f73fe",
+            "patches": []
+          },
+          "search": {
+            "name": "kiribati-east.search",
+            "size": 14488,
+            "sha256": "eabf52b4554ae94383dd6bfb9e4a0f5a248364856180624966138523f3c5aff1",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/kiribati-east/f0069ebd6a143307",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "kiribati-east.tar.zst",
+          "size": 229637,
+          "sha256": "ed8a1c7200db1eb7fcaca1df0775803064cbc481880ed417992bb97359962fd6",
+          "members": [
+            {
+              "name": "kiribati-east.1m.hxb",
+              "size": 207477,
+              "sha256": "4026c3ce8353d31b8c83856e6b5350ff164bc1b69e4c22e0585a80752309e37e"
+            },
+            {
+              "name": "kiribati-east.route",
+              "size": 21896,
+              "sha256": "1622be4b3231d5864b25ebfaad35688532f69e482c9411652cff4da373099903"
+            },
+            {
+              "name": "kiribati-east.areas",
+              "size": 483,
+              "sha256": "7f3019a9ae48b925b2a1af3a33e72cc1ed54558297e1106001a8f6d5ed1f73fe"
+            },
+            {
+              "name": "kiribati-east.search",
+              "size": 14488,
+              "sha256": "eabf52b4554ae94383dd6bfb9e4a0f5a248364856180624966138523f3c5aff1"
+            },
+            {
+              "name": "kiribati-east.coverage.geojson",
+              "size": 724,
+              "sha256": "f7c8427aca0784fb839d308eba574624000ab7d4d7aea24d41cb4c7b5131c715"
+            }
+          ]
+        }
+      }
+    },
+    "kiribati-west": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:33:30Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "kiribati-west.1m.hxb",
+          "size": 457981,
+          "sha256": "3c58f92161d9d182379ce50a93aa84b4ffba905a9da23563d3c1762f1adf2ad1",
+          "patches": []
+        },
+        "route": {
+          "name": "kiribati-west.route",
+          "size": 30024,
+          "sha256": "9963262ff1486be16d6ef393cdc7436445e2eaa0520161b5c30b8bab2d753af1"
+        },
+        "areas": {
+          "name": "kiribati-west.areas",
+          "size": 1564,
+          "sha256": "f2e3ef345e1ae129fc61ec1a5524bb62d4416995c09e13dce2b5987172512777"
+        },
+        "search": {
+          "name": "kiribati-west.search",
+          "size": 68790,
+          "sha256": "ab9fc8d39c572426980ac0f71ba7bde5a66b4c87304a3bcc38737194b21bb128"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/kiribati-west.manifest.json",
+      "bundle": {
+        "name": "kiribati-west.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/kiribati-west.tar.zst",
+        "size": 514392,
+        "sha256": "86e59aa85b45422ca0137d177fadc57a732471d4b3cc2057bf2098099a2ca3b4",
+        "members": [
+          {
+            "name": "kiribati-west.1m.hxb",
+            "size": 457981,
+            "sha256": "3c58f92161d9d182379ce50a93aa84b4ffba905a9da23563d3c1762f1adf2ad1"
+          },
+          {
+            "name": "kiribati-west.route",
+            "size": 30024,
+            "sha256": "9963262ff1486be16d6ef393cdc7436445e2eaa0520161b5c30b8bab2d753af1"
+          },
+          {
+            "name": "kiribati-west.areas",
+            "size": 1564,
+            "sha256": "f2e3ef345e1ae129fc61ec1a5524bb62d4416995c09e13dce2b5987172512777"
+          },
+          {
+            "name": "kiribati-west.search",
+            "size": 68790,
+            "sha256": "ab9fc8d39c572426980ac0f71ba7bde5a66b4c87304a3bcc38737194b21bb128"
+          },
+          {
+            "name": "kiribati-west.coverage.geojson",
+            "size": 634,
+            "sha256": "bceed373a907164b1aa9bd0bee00209fe9f5eed353bfb91494f86d72a12ccb25"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/kiribati_west-latest.osm.pbf",
+        "sha256": "21cd00ac3d7805a87f191a87b641ea13c1c089c37a34880d1f9a4a5072c41d8f",
+        "size": 1912473,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "kiribati-west.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/kiribati-west.coverage.geojson",
+        "size": 634,
+        "sha256": "bceed373a907164b1aa9bd0bee00209fe9f5eed353bfb91494f86d72a12ccb25",
+        "bbox": [
+          168.375327,
+          -4.362238,
+          180.0,
+          4.527644
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:33:30Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "d769ac4ff03e43f7",
+        "epoch_started": "2026-12-18T12:33:30Z",
+        "files": {
+          "hxb": {
+            "name": "kiribati-west.1m.hxb",
+            "size": 457981,
+            "sha256": "3c58f92161d9d182379ce50a93aa84b4ffba905a9da23563d3c1762f1adf2ad1",
+            "patches": []
+          },
+          "route": {
+            "name": "kiribati-west.route",
+            "size": 30024,
+            "sha256": "9963262ff1486be16d6ef393cdc7436445e2eaa0520161b5c30b8bab2d753af1",
+            "patches": []
+          },
+          "areas": {
+            "name": "kiribati-west.areas",
+            "size": 1564,
+            "sha256": "f2e3ef345e1ae129fc61ec1a5524bb62d4416995c09e13dce2b5987172512777",
+            "patches": []
+          },
+          "search": {
+            "name": "kiribati-west.search",
+            "size": 68790,
+            "sha256": "ab9fc8d39c572426980ac0f71ba7bde5a66b4c87304a3bcc38737194b21bb128",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/kiribati-west/d769ac4ff03e43f7",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "kiribati-west.tar.zst",
+          "size": 514392,
+          "sha256": "86e59aa85b45422ca0137d177fadc57a732471d4b3cc2057bf2098099a2ca3b4",
+          "members": [
+            {
+              "name": "kiribati-west.1m.hxb",
+              "size": 457981,
+              "sha256": "3c58f92161d9d182379ce50a93aa84b4ffba905a9da23563d3c1762f1adf2ad1"
+            },
+            {
+              "name": "kiribati-west.route",
+              "size": 30024,
+              "sha256": "9963262ff1486be16d6ef393cdc7436445e2eaa0520161b5c30b8bab2d753af1"
+            },
+            {
+              "name": "kiribati-west.areas",
+              "size": 1564,
+              "sha256": "f2e3ef345e1ae129fc61ec1a5524bb62d4416995c09e13dce2b5987172512777"
+            },
+            {
+              "name": "kiribati-west.search",
+              "size": 68790,
+              "sha256": "ab9fc8d39c572426980ac0f71ba7bde5a66b4c87304a3bcc38737194b21bb128"
+            },
+            {
+              "name": "kiribati-west.coverage.geojson",
+              "size": 634,
+              "sha256": "bceed373a907164b1aa9bd0bee00209fe9f5eed353bfb91494f86d72a12ccb25"
+            }
+          ]
+        }
+      }
+    },
+    "marshall-islands": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:33:42Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "marshall-islands.1m.hxb",
+          "size": 809323,
+          "sha256": "3cb718cdba9c85b5e3f53adf9fb82a76152c3eaef290e782eb11bd502efb05f0",
+          "patches": []
+        },
+        "route": {
+          "name": "marshall-islands.route",
+          "size": 42760,
+          "sha256": "04e7fdb9e8926025a9b7dc9567ea3434f0482a297e03d945a588d9aa495f0bac"
+        },
+        "areas": {
+          "name": "marshall-islands.areas",
+          "size": 1881,
+          "sha256": "7276156a12ac478f8eeba8fdbc14248dc05cf7817402d87151a2622afccd10bf"
+        },
+        "search": {
+          "name": "marshall-islands.search",
+          "size": 117879,
+          "sha256": "4feaf3ba7ca56af4ec72eaf2743427e7ab523b82074ae1cde77ac0ca1a07778a"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/marshall-islands.manifest.json",
+      "bundle": {
+        "name": "marshall-islands.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/marshall-islands.tar.zst",
+        "size": 899995,
+        "sha256": "1f53c42b7b6aa578addff03906bd48a9cbf2b09a243365c467e45f26fe31aa4b",
+        "members": [
+          {
+            "name": "marshall-islands.1m.hxb",
+            "size": 809323,
+            "sha256": "3cb718cdba9c85b5e3f53adf9fb82a76152c3eaef290e782eb11bd502efb05f0"
+          },
+          {
+            "name": "marshall-islands.route",
+            "size": 42760,
+            "sha256": "04e7fdb9e8926025a9b7dc9567ea3434f0482a297e03d945a588d9aa495f0bac"
+          },
+          {
+            "name": "marshall-islands.areas",
+            "size": 1881,
+            "sha256": "7276156a12ac478f8eeba8fdbc14248dc05cf7817402d87151a2622afccd10bf"
+          },
+          {
+            "name": "marshall-islands.search",
+            "size": 117879,
+            "sha256": "4feaf3ba7ca56af4ec72eaf2743427e7ab523b82074ae1cde77ac0ca1a07778a"
+          },
+          {
+            "name": "marshall-islands.coverage.geojson",
+            "size": 633,
+            "sha256": "d07ef359b7da44a21945f1a7f6d7c6707472838b35ae574ef0eab77d14a50330"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/marshall_islands-latest.osm.pbf",
+        "sha256": "ebd2dfbaceed29f524d269c5ffffe8d3a671c6d1f30be5792ecb8dcf4901d6ad",
+        "size": 4240638,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "marshall-islands.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/marshall-islands.coverage.geojson",
+        "size": 633,
+        "sha256": "d07ef359b7da44a21945f1a7f6d7c6707472838b35ae574ef0eab77d14a50330",
+        "bbox": [
+          159.040545,
+          3.048029,
+          174.084353,
+          16.19871
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:33:42Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "a836e20253577c5f",
+        "epoch_started": "2026-12-18T12:33:42Z",
+        "files": {
+          "hxb": {
+            "name": "marshall-islands.1m.hxb",
+            "size": 809323,
+            "sha256": "3cb718cdba9c85b5e3f53adf9fb82a76152c3eaef290e782eb11bd502efb05f0",
+            "patches": []
+          },
+          "route": {
+            "name": "marshall-islands.route",
+            "size": 42760,
+            "sha256": "04e7fdb9e8926025a9b7dc9567ea3434f0482a297e03d945a588d9aa495f0bac",
+            "patches": []
+          },
+          "areas": {
+            "name": "marshall-islands.areas",
+            "size": 1881,
+            "sha256": "7276156a12ac478f8eeba8fdbc14248dc05cf7817402d87151a2622afccd10bf",
+            "patches": []
+          },
+          "search": {
+            "name": "marshall-islands.search",
+            "size": 117879,
+            "sha256": "4feaf3ba7ca56af4ec72eaf2743427e7ab523b82074ae1cde77ac0ca1a07778a",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/marshall-islands/a836e20253577c5f",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "marshall-islands.tar.zst",
+          "size": 899995,
+          "sha256": "1f53c42b7b6aa578addff03906bd48a9cbf2b09a243365c467e45f26fe31aa4b",
+          "members": [
+            {
+              "name": "marshall-islands.1m.hxb",
+              "size": 809323,
+              "sha256": "3cb718cdba9c85b5e3f53adf9fb82a76152c3eaef290e782eb11bd502efb05f0"
+            },
+            {
+              "name": "marshall-islands.route",
+              "size": 42760,
+              "sha256": "04e7fdb9e8926025a9b7dc9567ea3434f0482a297e03d945a588d9aa495f0bac"
+            },
+            {
+              "name": "marshall-islands.areas",
+              "size": 1881,
+              "sha256": "7276156a12ac478f8eeba8fdbc14248dc05cf7817402d87151a2622afccd10bf"
+            },
+            {
+              "name": "marshall-islands.search",
+              "size": 117879,
+              "sha256": "4feaf3ba7ca56af4ec72eaf2743427e7ab523b82074ae1cde77ac0ca1a07778a"
+            },
+            {
+              "name": "marshall-islands.coverage.geojson",
+              "size": 633,
+              "sha256": "d07ef359b7da44a21945f1a7f6d7c6707472838b35ae574ef0eab77d14a50330"
+            }
+          ]
+        }
+      }
+    },
+    "micronesia": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:36:36Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "micronesia.1m.hxb",
+          "size": 632032,
+          "sha256": "ecb67bb6d83dbecdce0fedae2693466518201f51df8790233b0dcb97ce7fbe7d",
+          "patches": []
+        },
+        "route": {
+          "name": "micronesia.route",
+          "size": 34440,
+          "sha256": "c4d51fe30d6b69198b04844e0ce2afb9ae0367b61b4d4213ce7c665749f22656"
+        },
+        "areas": {
+          "name": "micronesia.areas",
+          "size": 4376,
+          "sha256": "dcf018f4b93d601762897b15665bdc6c8e76ee256b9aa408995dda6fcfe1f2c6"
+        },
+        "search": {
+          "name": "micronesia.search",
+          "size": 144886,
+          "sha256": "48117774de86f7185f9e5bb38f51762e8230d77b185d3a80e14a1bf4acc2f70f"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/micronesia.manifest.json",
+      "bundle": {
+        "name": "micronesia.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/micronesia.tar.zst",
+        "size": 733223,
+        "sha256": "e6ce25fe83902a8b3b1a916aac4f83eba38a692c061a2ab61348b74f5f515e2a",
+        "members": [
+          {
+            "name": "micronesia.1m.hxb",
+            "size": 632032,
+            "sha256": "ecb67bb6d83dbecdce0fedae2693466518201f51df8790233b0dcb97ce7fbe7d"
+          },
+          {
+            "name": "micronesia.route",
+            "size": 34440,
+            "sha256": "c4d51fe30d6b69198b04844e0ce2afb9ae0367b61b4d4213ce7c665749f22656"
+          },
+          {
+            "name": "micronesia.areas",
+            "size": 4376,
+            "sha256": "dcf018f4b93d601762897b15665bdc6c8e76ee256b9aa408995dda6fcfe1f2c6"
+          },
+          {
+            "name": "micronesia.search",
+            "size": 144886,
+            "sha256": "48117774de86f7185f9e5bb38f51762e8230d77b185d3a80e14a1bf4acc2f70f"
+          },
+          {
+            "name": "micronesia.coverage.geojson",
+            "size": 667,
+            "sha256": "397f16c79d7bf8dec3fe8f02643076bd97ba7138afeee4be5db02cf7962c70f8"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/micronesia-latest.osm.pbf",
+        "sha256": "60c729f4091aafd233e6c1f8a2742ff5348ed97fe9752f9f8ed65552705e80dc",
+        "size": 2239703,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "micronesia.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/micronesia.coverage.geojson",
+        "size": 667,
+        "sha256": "397f16c79d7bf8dec3fe8f02643076bd97ba7138afeee4be5db02cf7962c70f8",
+        "bbox": [
+          136.52031,
+          -0.383174,
+          165.400684,
+          11.782629
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:36:36Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "ae721b9419fc898d",
+        "epoch_started": "2026-12-18T12:36:36Z",
+        "files": {
+          "hxb": {
+            "name": "micronesia.1m.hxb",
+            "size": 632032,
+            "sha256": "ecb67bb6d83dbecdce0fedae2693466518201f51df8790233b0dcb97ce7fbe7d",
+            "patches": []
+          },
+          "route": {
+            "name": "micronesia.route",
+            "size": 34440,
+            "sha256": "c4d51fe30d6b69198b04844e0ce2afb9ae0367b61b4d4213ce7c665749f22656",
+            "patches": []
+          },
+          "areas": {
+            "name": "micronesia.areas",
+            "size": 4376,
+            "sha256": "dcf018f4b93d601762897b15665bdc6c8e76ee256b9aa408995dda6fcfe1f2c6",
+            "patches": []
+          },
+          "search": {
+            "name": "micronesia.search",
+            "size": 144886,
+            "sha256": "48117774de86f7185f9e5bb38f51762e8230d77b185d3a80e14a1bf4acc2f70f",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/micronesia/ae721b9419fc898d",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "micronesia.tar.zst",
+          "size": 733223,
+          "sha256": "e6ce25fe83902a8b3b1a916aac4f83eba38a692c061a2ab61348b74f5f515e2a",
+          "members": [
+            {
+              "name": "micronesia.1m.hxb",
+              "size": 632032,
+              "sha256": "ecb67bb6d83dbecdce0fedae2693466518201f51df8790233b0dcb97ce7fbe7d"
+            },
+            {
+              "name": "micronesia.route",
+              "size": 34440,
+              "sha256": "c4d51fe30d6b69198b04844e0ce2afb9ae0367b61b4d4213ce7c665749f22656"
+            },
+            {
+              "name": "micronesia.areas",
+              "size": 4376,
+              "sha256": "dcf018f4b93d601762897b15665bdc6c8e76ee256b9aa408995dda6fcfe1f2c6"
+            },
+            {
+              "name": "micronesia.search",
+              "size": 144886,
+              "sha256": "48117774de86f7185f9e5bb38f51762e8230d77b185d3a80e14a1bf4acc2f70f"
+            },
+            {
+              "name": "micronesia.coverage.geojson",
+              "size": 667,
+              "sha256": "397f16c79d7bf8dec3fe8f02643076bd97ba7138afeee4be5db02cf7962c70f8"
+            }
+          ]
+        }
+      }
+    },
+    "nauru": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:36:16Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "nauru.1m.hxb",
+          "size": 106007,
+          "sha256": "28911a1d58531d2e5afe98d5582e9761dfe3c7e47d9d7796a6d0ce46c8e1c439",
+          "patches": []
+        },
+        "route": {
+          "name": "nauru.route",
+          "size": 12728,
+          "sha256": "fd4c35d622bb0c928b7d03d82b2f0f32df162b2f613d3df6712e4d61d5454576"
+        },
+        "areas": {
+          "name": "nauru.areas",
+          "size": 1299,
+          "sha256": "4003175ab80342b99217bd55bd387a1bbd6a52115cb23fc371c865341b6356d1"
+        },
+        "search": {
+          "name": "nauru.search",
+          "size": 24369,
+          "sha256": "602b4543450223043160f156c27db681d15fbd32002461057c06a88f46180504"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/nauru.manifest.json",
+      "bundle": {
+        "name": "nauru.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/nauru.tar.zst",
+        "size": 123820,
+        "sha256": "f394900753e3cf54ac62585f989cd2a6b6a49cc6983f8c52e1bdcc85a8e920fe",
+        "members": [
+          {
+            "name": "nauru.1m.hxb",
+            "size": 106007,
+            "sha256": "28911a1d58531d2e5afe98d5582e9761dfe3c7e47d9d7796a6d0ce46c8e1c439"
+          },
+          {
+            "name": "nauru.route",
+            "size": 12728,
+            "sha256": "fd4c35d622bb0c928b7d03d82b2f0f32df162b2f613d3df6712e4d61d5454576"
+          },
+          {
+            "name": "nauru.areas",
+            "size": 1299,
+            "sha256": "4003175ab80342b99217bd55bd387a1bbd6a52115cb23fc371c865341b6356d1"
+          },
+          {
+            "name": "nauru.search",
+            "size": 24369,
+            "sha256": "602b4543450223043160f156c27db681d15fbd32002461057c06a88f46180504"
+          },
+          {
+            "name": "nauru.coverage.geojson",
+            "size": 552,
+            "sha256": "435dfdd259ef7a37e34a99482a744503b18b1cfbcb8cedeac1263393685c745c"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/nauru-latest.osm.pbf",
+        "sha256": "e5cd8da730c9437a266f8d500f8dcc1cdc69f55d002c2fbfe161c9995d21a2b1",
+        "size": 292793,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "nauru.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/nauru.coverage.geojson",
+        "size": 552,
+        "sha256": "435dfdd259ef7a37e34a99482a744503b18b1cfbcb8cedeac1263393685c745c",
+        "bbox": [
+          166.553526,
+          -0.868162,
+          167.341424,
+          -0.150681
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:36:16Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "fffd8431eb0caea0",
+        "epoch_started": "2026-12-18T12:36:16Z",
+        "files": {
+          "hxb": {
+            "name": "nauru.1m.hxb",
+            "size": 106007,
+            "sha256": "28911a1d58531d2e5afe98d5582e9761dfe3c7e47d9d7796a6d0ce46c8e1c439",
+            "patches": []
+          },
+          "route": {
+            "name": "nauru.route",
+            "size": 12728,
+            "sha256": "fd4c35d622bb0c928b7d03d82b2f0f32df162b2f613d3df6712e4d61d5454576",
+            "patches": []
+          },
+          "areas": {
+            "name": "nauru.areas",
+            "size": 1299,
+            "sha256": "4003175ab80342b99217bd55bd387a1bbd6a52115cb23fc371c865341b6356d1",
+            "patches": []
+          },
+          "search": {
+            "name": "nauru.search",
+            "size": 24369,
+            "sha256": "602b4543450223043160f156c27db681d15fbd32002461057c06a88f46180504",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/nauru/fffd8431eb0caea0",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "nauru.tar.zst",
+          "size": 123820,
+          "sha256": "f394900753e3cf54ac62585f989cd2a6b6a49cc6983f8c52e1bdcc85a8e920fe",
+          "members": [
+            {
+              "name": "nauru.1m.hxb",
+              "size": 106007,
+              "sha256": "28911a1d58531d2e5afe98d5582e9761dfe3c7e47d9d7796a6d0ce46c8e1c439"
+            },
+            {
+              "name": "nauru.route",
+              "size": 12728,
+              "sha256": "fd4c35d622bb0c928b7d03d82b2f0f32df162b2f613d3df6712e4d61d5454576"
+            },
+            {
+              "name": "nauru.areas",
+              "size": 1299,
+              "sha256": "4003175ab80342b99217bd55bd387a1bbd6a52115cb23fc371c865341b6356d1"
+            },
+            {
+              "name": "nauru.search",
+              "size": 24369,
+              "sha256": "602b4543450223043160f156c27db681d15fbd32002461057c06a88f46180504"
+            },
+            {
+              "name": "nauru.coverage.geojson",
+              "size": 552,
+              "sha256": "435dfdd259ef7a37e34a99482a744503b18b1cfbcb8cedeac1263393685c745c"
+            }
+          ]
+        }
+      }
+    },
+    "new-caledonia": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:39:01Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "new-caledonia.1m.hxb",
+          "size": 3611802,
+          "sha256": "9581a4c3304dbc101ac5f9be8959efd7f30e4e93f6b2787175b15592c89ee440",
+          "patches": []
+        },
+        "route": {
+          "name": "new-caledonia.route",
+          "size": 1185032,
+          "sha256": "c6d7ed9765b42aef1d920799bf2fbe7fc53fe4ea211b7cfd2997e8d9eee2d7f2"
+        },
+        "areas": {
+          "name": "new-caledonia.areas",
+          "size": 6773,
+          "sha256": "b9847904c86f658057ea750c00982387bec533d69d606d1b6e9251932cd184ed"
+        },
+        "search": {
+          "name": "new-caledonia.search",
+          "size": 1098073,
+          "sha256": "abc3c975b848add7a7429c3d3d11948381918dbdf0708e4f4d4c7320f14b8bfe"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/new-caledonia.manifest.json",
+      "bundle": {
+        "name": "new-caledonia.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/new-caledonia.tar.zst",
+        "size": 5007200,
+        "sha256": "26385cf2c8f999da8c2d06a7b15a563cccba6355e6d0946dae6a22d2f5098bbe",
+        "members": [
+          {
+            "name": "new-caledonia.1m.hxb",
+            "size": 3611802,
+            "sha256": "9581a4c3304dbc101ac5f9be8959efd7f30e4e93f6b2787175b15592c89ee440"
+          },
+          {
+            "name": "new-caledonia.route",
+            "size": 1185032,
+            "sha256": "c6d7ed9765b42aef1d920799bf2fbe7fc53fe4ea211b7cfd2997e8d9eee2d7f2"
+          },
+          {
+            "name": "new-caledonia.areas",
+            "size": 6773,
+            "sha256": "b9847904c86f658057ea750c00982387bec533d69d606d1b6e9251932cd184ed"
+          },
+          {
+            "name": "new-caledonia.search",
+            "size": 1098073,
+            "sha256": "abc3c975b848add7a7429c3d3d11948381918dbdf0708e4f4d4c7320f14b8bfe"
+          },
+          {
+            "name": "new-caledonia.coverage.geojson",
+            "size": 515,
+            "sha256": "5d8298456a83b85d1e71d167086854604978baf3b9d350aa32348a01a86c4113"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/new_caledonia-latest.osm.pbf",
+        "sha256": "63146452b82efbad4a49d1178dd406ea505db3bf0cb1663fdd437e0710063c51",
+        "size": 15566461,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "new-caledonia.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/new-caledonia.coverage.geojson",
+        "size": 515,
+        "sha256": "5d8298456a83b85d1e71d167086854604978baf3b9d350aa32348a01a86c4113",
+        "bbox": [
+          157.9,
+          -25.0,
+          174.1,
+          -16.9
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:39:01Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "78535543e3490ca4",
+        "epoch_started": "2026-12-18T12:39:01Z",
+        "files": {
+          "hxb": {
+            "name": "new-caledonia.1m.hxb",
+            "size": 3611802,
+            "sha256": "9581a4c3304dbc101ac5f9be8959efd7f30e4e93f6b2787175b15592c89ee440",
+            "patches": []
+          },
+          "route": {
+            "name": "new-caledonia.route",
+            "size": 1185032,
+            "sha256": "c6d7ed9765b42aef1d920799bf2fbe7fc53fe4ea211b7cfd2997e8d9eee2d7f2",
+            "patches": []
+          },
+          "areas": {
+            "name": "new-caledonia.areas",
+            "size": 6773,
+            "sha256": "b9847904c86f658057ea750c00982387bec533d69d606d1b6e9251932cd184ed",
+            "patches": []
+          },
+          "search": {
+            "name": "new-caledonia.search",
+            "size": 1098073,
+            "sha256": "abc3c975b848add7a7429c3d3d11948381918dbdf0708e4f4d4c7320f14b8bfe",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/new-caledonia/78535543e3490ca4",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "new-caledonia.tar.zst",
+          "size": 5007200,
+          "sha256": "26385cf2c8f999da8c2d06a7b15a563cccba6355e6d0946dae6a22d2f5098bbe",
+          "members": [
+            {
+              "name": "new-caledonia.1m.hxb",
+              "size": 3611802,
+              "sha256": "9581a4c3304dbc101ac5f9be8959efd7f30e4e93f6b2787175b15592c89ee440"
+            },
+            {
+              "name": "new-caledonia.route",
+              "size": 1185032,
+              "sha256": "c6d7ed9765b42aef1d920799bf2fbe7fc53fe4ea211b7cfd2997e8d9eee2d7f2"
+            },
+            {
+              "name": "new-caledonia.areas",
+              "size": 6773,
+              "sha256": "b9847904c86f658057ea750c00982387bec533d69d606d1b6e9251932cd184ed"
+            },
+            {
+              "name": "new-caledonia.search",
+              "size": 1098073,
+              "sha256": "abc3c975b848add7a7429c3d3d11948381918dbdf0708e4f4d4c7320f14b8bfe"
+            },
+            {
+              "name": "new-caledonia.coverage.geojson",
+              "size": 515,
+              "sha256": "5d8298456a83b85d1e71d167086854604978baf3b9d350aa32348a01a86c4113"
+            }
+          ]
+        }
+      }
+    },
+    "new-zealand": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:13:29Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "new-zealand.1m.hxb",
+          "size": 113647607,
+          "sha256": "e8f5924af7ec7a05628ba787ed24903f07e84ace1381260a285011082c81aaa1",
+          "patches": []
+        },
+        "route": {
+          "name": "new-zealand.route",
+          "size": 27225640,
+          "sha256": "4a95d2e60c73d53520e464926ba4f1427a0ee1795b03e0b0a55ccd2174c71484"
+        },
+        "areas": {
+          "name": "new-zealand.areas",
+          "size": 27829,
+          "sha256": "7d8a8bfccc58947f878aa430c4634046ac3357598477fec0cae683bc96f765f1"
+        },
+        "search": {
+          "name": "new-zealand.search",
+          "size": 42046683,
+          "sha256": "494cf5b767038b3db56dccd7ed5a2428f58705ed74b143ff108ccef40f3009ca"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/new-zealand.manifest.json",
+      "bundle": {
+        "name": "new-zealand.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/new-zealand.tar.zst",
+        "size": 156927625,
+        "sha256": "1b9db124940f2b421186d58056b9db76736723280be799ad439b66b3bf5b2638",
+        "members": [
+          {
+            "name": "new-zealand.1m.hxb",
+            "size": 113647607,
+            "sha256": "e8f5924af7ec7a05628ba787ed24903f07e84ace1381260a285011082c81aaa1"
+          },
+          {
+            "name": "new-zealand.route",
+            "size": 27225640,
+            "sha256": "4a95d2e60c73d53520e464926ba4f1427a0ee1795b03e0b0a55ccd2174c71484"
+          },
+          {
+            "name": "new-zealand.areas",
+            "size": 27829,
+            "sha256": "7d8a8bfccc58947f878aa430c4634046ac3357598477fec0cae683bc96f765f1"
+          },
+          {
+            "name": "new-zealand.search",
+            "size": 42046683,
+            "sha256": "494cf5b767038b3db56dccd7ed5a2428f58705ed74b143ff108ccef40f3009ca"
+          },
+          {
+            "name": "new-zealand.coverage.geojson",
+            "size": 425,
+            "sha256": "f1afbb7a58e933965a803e29e39e074c100fdc14dd464d305e52e63fb6518960"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr-parent",
+        "url": "https://download.openstreetmap.fr/extracts/oceania-latest.osm.pbf",
+        "sha256": "a3e5fb5faab32b7133f009b3d4d8ca375e97afaf9fb5eeaa1c95b34970914b05",
+        "size": 436105550,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "new-zealand.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/new-zealand.coverage.geojson",
+        "size": 425,
+        "sha256": "f1afbb7a58e933965a803e29e39e074c100fdc14dd464d305e52e63fb6518960",
+        "bbox": [
+          165.8,
+          -47.8,
+          178.9,
+          -33.9
+        ],
+        "source": "openstreetmap.fr-parent"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:13:29Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "4e4a63715017f5ac",
+        "epoch_started": "2026-12-18T12:13:29Z",
+        "files": {
+          "hxb": {
+            "name": "new-zealand.1m.hxb",
+            "size": 113647607,
+            "sha256": "e8f5924af7ec7a05628ba787ed24903f07e84ace1381260a285011082c81aaa1",
+            "patches": []
+          },
+          "route": {
+            "name": "new-zealand.route",
+            "size": 27225640,
+            "sha256": "4a95d2e60c73d53520e464926ba4f1427a0ee1795b03e0b0a55ccd2174c71484",
+            "patches": []
+          },
+          "areas": {
+            "name": "new-zealand.areas",
+            "size": 27829,
+            "sha256": "7d8a8bfccc58947f878aa430c4634046ac3357598477fec0cae683bc96f765f1",
+            "patches": []
+          },
+          "search": {
+            "name": "new-zealand.search",
+            "size": 42046683,
+            "sha256": "494cf5b767038b3db56dccd7ed5a2428f58705ed74b143ff108ccef40f3009ca",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/new-zealand/4e4a63715017f5ac",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "new-zealand.tar.zst",
+          "size": 156927625,
+          "sha256": "1b9db124940f2b421186d58056b9db76736723280be799ad439b66b3bf5b2638",
+          "members": [
+            {
+              "name": "new-zealand.1m.hxb",
+              "size": 113647607,
+              "sha256": "e8f5924af7ec7a05628ba787ed24903f07e84ace1381260a285011082c81aaa1"
+            },
+            {
+              "name": "new-zealand.route",
+              "size": 27225640,
+              "sha256": "4a95d2e60c73d53520e464926ba4f1427a0ee1795b03e0b0a55ccd2174c71484"
+            },
+            {
+              "name": "new-zealand.areas",
+              "size": 27829,
+              "sha256": "7d8a8bfccc58947f878aa430c4634046ac3357598477fec0cae683bc96f765f1"
+            },
+            {
+              "name": "new-zealand.search",
+              "size": 42046683,
+              "sha256": "494cf5b767038b3db56dccd7ed5a2428f58705ed74b143ff108ccef40f3009ca"
+            },
+            {
+              "name": "new-zealand.coverage.geojson",
+              "size": 425,
+              "sha256": "f1afbb7a58e933965a803e29e39e074c100fdc14dd464d305e52e63fb6518960"
+            }
+          ]
+        }
+      }
+    },
+    "niue": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:40:25Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "niue.1m.hxb",
+          "size": 120050,
+          "sha256": "db6cf9280709bddca3d0ee26a45b43612dd0e25e17f61df0df806ace0b2f719a",
+          "patches": []
+        },
+        "route": {
+          "name": "niue.route",
+          "size": 11848,
+          "sha256": "2849ec8341bf081e78a04934cdd47738dde4aec61b928bc4b651b473437d0737"
+        },
+        "areas": {
+          "name": "niue.areas",
+          "size": 764,
+          "sha256": "4dba78449603d04cf8f3691ebb7a230ba6b79bf6e0ec4699bc71094389338de5"
+        },
+        "search": {
+          "name": "niue.search",
+          "size": 29056,
+          "sha256": "1e956ccf00233cd1a377b05e162c089fb707d46a2323c0603daca349cf49f21d"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/niue.manifest.json",
+      "bundle": {
+        "name": "niue.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/niue.tar.zst",
+        "size": 140512,
+        "sha256": "c92908cbc9567d739a7bea92aa4f645ca14a0d7855eaf1e02793554f880f5f3d",
+        "members": [
+          {
+            "name": "niue.1m.hxb",
+            "size": 120050,
+            "sha256": "db6cf9280709bddca3d0ee26a45b43612dd0e25e17f61df0df806ace0b2f719a"
+          },
+          {
+            "name": "niue.route",
+            "size": 11848,
+            "sha256": "2849ec8341bf081e78a04934cdd47738dde4aec61b928bc4b651b473437d0737"
+          },
+          {
+            "name": "niue.areas",
+            "size": 764,
+            "sha256": "4dba78449603d04cf8f3691ebb7a230ba6b79bf6e0ec4699bc71094389338de5"
+          },
+          {
+            "name": "niue.search",
+            "size": 29056,
+            "sha256": "1e956ccf00233cd1a377b05e162c089fb707d46a2323c0603daca349cf49f21d"
+          },
+          {
+            "name": "niue.coverage.geojson",
+            "size": 564,
+            "sha256": "ba5b9647c260928b370efc5bc6e2695b44ba2f06123e2671ed6f0030c2ba062a"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/niue-latest.osm.pbf",
+        "sha256": "9c1bda0eeba7d3b7bc3768800fe73515dbc7c13626a20b4e899c01e7065caf18",
+        "size": 449788,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "niue.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/niue.coverage.geojson",
+        "size": 564,
+        "sha256": "ba5b9647c260928b370efc5bc6e2695b44ba2f06123e2671ed6f0030c2ba062a",
+        "bbox": [
+          -171.013161,
+          -20.263758,
+          -168.436867,
+          -17.52517
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:40:25Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "0dcdd176b86354a8",
+        "epoch_started": "2026-12-18T12:40:25Z",
+        "files": {
+          "hxb": {
+            "name": "niue.1m.hxb",
+            "size": 120050,
+            "sha256": "db6cf9280709bddca3d0ee26a45b43612dd0e25e17f61df0df806ace0b2f719a",
+            "patches": []
+          },
+          "route": {
+            "name": "niue.route",
+            "size": 11848,
+            "sha256": "2849ec8341bf081e78a04934cdd47738dde4aec61b928bc4b651b473437d0737",
+            "patches": []
+          },
+          "areas": {
+            "name": "niue.areas",
+            "size": 764,
+            "sha256": "4dba78449603d04cf8f3691ebb7a230ba6b79bf6e0ec4699bc71094389338de5",
+            "patches": []
+          },
+          "search": {
+            "name": "niue.search",
+            "size": 29056,
+            "sha256": "1e956ccf00233cd1a377b05e162c089fb707d46a2323c0603daca349cf49f21d",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/niue/0dcdd176b86354a8",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "niue.tar.zst",
+          "size": 140512,
+          "sha256": "c92908cbc9567d739a7bea92aa4f645ca14a0d7855eaf1e02793554f880f5f3d",
+          "members": [
+            {
+              "name": "niue.1m.hxb",
+              "size": 120050,
+              "sha256": "db6cf9280709bddca3d0ee26a45b43612dd0e25e17f61df0df806ace0b2f719a"
+            },
+            {
+              "name": "niue.route",
+              "size": 11848,
+              "sha256": "2849ec8341bf081e78a04934cdd47738dde4aec61b928bc4b651b473437d0737"
+            },
+            {
+              "name": "niue.areas",
+              "size": 764,
+              "sha256": "4dba78449603d04cf8f3691ebb7a230ba6b79bf6e0ec4699bc71094389338de5"
+            },
+            {
+              "name": "niue.search",
+              "size": 29056,
+              "sha256": "1e956ccf00233cd1a377b05e162c089fb707d46a2323c0603daca349cf49f21d"
+            },
+            {
+              "name": "niue.coverage.geojson",
+              "size": 564,
+              "sha256": "ba5b9647c260928b370efc5bc6e2695b44ba2f06123e2671ed6f0030c2ba062a"
+            }
+          ]
+        }
+      }
+    },
+    "northern-mariana-islands": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:41:25Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "northern-mariana-islands.1m.hxb",
+          "size": 409261,
+          "sha256": "ab99b6396a426e0b94164afec2da8ad716a21e9ecc2ec0ba754c6eeaf0d22810",
+          "patches": []
+        },
+        "route": {
+          "name": "northern-mariana-islands.route",
+          "size": 84816,
+          "sha256": "6e4dbe3b53eb44a09d8c9aa4381b9b56897bd8b0a56515b5f25277a068248b48"
+        },
+        "areas": {
+          "name": "northern-mariana-islands.areas",
+          "size": 783,
+          "sha256": "66b67abf1bb773e00229f6fd940ec1f643f7a317b5be31fdd2ee6a95f107466b"
+        },
+        "search": {
+          "name": "northern-mariana-islands.search",
+          "size": 111967,
+          "sha256": "d16ca361054a7cfdffc2d8ab71415eb2656db49048bad945e75aba24da24d88b"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/northern-mariana-islands.manifest.json",
+      "bundle": {
+        "name": "northern-mariana-islands.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/northern-mariana-islands.tar.zst",
+        "size": 532055,
+        "sha256": "868f532923f81b56dc4521f297415548ee84fcb43ec61fe0fa05df6cea603b49",
+        "members": [
+          {
+            "name": "northern-mariana-islands.1m.hxb",
+            "size": 409261,
+            "sha256": "ab99b6396a426e0b94164afec2da8ad716a21e9ecc2ec0ba754c6eeaf0d22810"
+          },
+          {
+            "name": "northern-mariana-islands.route",
+            "size": 84816,
+            "sha256": "6e4dbe3b53eb44a09d8c9aa4381b9b56897bd8b0a56515b5f25277a068248b48"
+          },
+          {
+            "name": "northern-mariana-islands.areas",
+            "size": 783,
+            "sha256": "66b67abf1bb773e00229f6fd940ec1f643f7a317b5be31fdd2ee6a95f107466b"
+          },
+          {
+            "name": "northern-mariana-islands.search",
+            "size": 111967,
+            "sha256": "d16ca361054a7cfdffc2d8ab71415eb2656db49048bad945e75aba24da24d88b"
+          },
+          {
+            "name": "northern-mariana-islands.coverage.geojson",
+            "size": 610,
+            "sha256": "c306299a329c5d4c2838e196bbf7d34c61ea3333d4460116194c3fab86ef0bf2"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/northern_mariana_islands-latest.osm.pbf",
+        "sha256": "9e5955667da3591dfd7782e00751d7a013a7ab444af13bde593a27b13bd197c6",
+        "size": 1503066,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "northern-mariana-islands.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/northern-mariana-islands.coverage.geojson",
+        "size": 610,
+        "sha256": "c306299a329c5d4c2838e196bbf7d34c61ea3333d4460116194c3fab86ef0bf2",
+        "bbox": [
+          142.675247,
+          13.66097,
+          147.860793,
+          23.040849
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:41:25Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "d6ecab07e655ec88",
+        "epoch_started": "2026-12-18T12:41:25Z",
+        "files": {
+          "hxb": {
+            "name": "northern-mariana-islands.1m.hxb",
+            "size": 409261,
+            "sha256": "ab99b6396a426e0b94164afec2da8ad716a21e9ecc2ec0ba754c6eeaf0d22810",
+            "patches": []
+          },
+          "route": {
+            "name": "northern-mariana-islands.route",
+            "size": 84816,
+            "sha256": "6e4dbe3b53eb44a09d8c9aa4381b9b56897bd8b0a56515b5f25277a068248b48",
+            "patches": []
+          },
+          "areas": {
+            "name": "northern-mariana-islands.areas",
+            "size": 783,
+            "sha256": "66b67abf1bb773e00229f6fd940ec1f643f7a317b5be31fdd2ee6a95f107466b",
+            "patches": []
+          },
+          "search": {
+            "name": "northern-mariana-islands.search",
+            "size": 111967,
+            "sha256": "d16ca361054a7cfdffc2d8ab71415eb2656db49048bad945e75aba24da24d88b",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/northern-mariana-islands/d6ecab07e655ec88",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "northern-mariana-islands.tar.zst",
+          "size": 532055,
+          "sha256": "868f532923f81b56dc4521f297415548ee84fcb43ec61fe0fa05df6cea603b49",
+          "members": [
+            {
+              "name": "northern-mariana-islands.1m.hxb",
+              "size": 409261,
+              "sha256": "ab99b6396a426e0b94164afec2da8ad716a21e9ecc2ec0ba754c6eeaf0d22810"
+            },
+            {
+              "name": "northern-mariana-islands.route",
+              "size": 84816,
+              "sha256": "6e4dbe3b53eb44a09d8c9aa4381b9b56897bd8b0a56515b5f25277a068248b48"
+            },
+            {
+              "name": "northern-mariana-islands.areas",
+              "size": 783,
+              "sha256": "66b67abf1bb773e00229f6fd940ec1f643f7a317b5be31fdd2ee6a95f107466b"
+            },
+            {
+              "name": "northern-mariana-islands.search",
+              "size": 111967,
+              "sha256": "d16ca361054a7cfdffc2d8ab71415eb2656db49048bad945e75aba24da24d88b"
+            },
+            {
+              "name": "northern-mariana-islands.coverage.geojson",
+              "size": 610,
+              "sha256": "c306299a329c5d4c2838e196bbf7d34c61ea3333d4460116194c3fab86ef0bf2"
+            }
+          ]
+        }
+      }
+    },
+    "palau": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:43:44Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "palau.1m.hxb",
+          "size": 308353,
+          "sha256": "9d18a26fbb1d1650242a3459c797f9821cf295a7b83c45191e34921552db3397",
+          "patches": []
+        },
+        "route": {
+          "name": "palau.route",
+          "size": 22856,
+          "sha256": "24aa97d17c2453a9a58bfbfe2e9300ebce7413364241a9ec3341b5c1528fa861"
+        },
+        "areas": {
+          "name": "palau.areas",
+          "size": 1081,
+          "sha256": "77966586a086dccf210150f57c8bde0d6e1d72e9b839fe0388faf8e40c6a9fbf"
+        },
+        "search": {
+          "name": "palau.search",
+          "size": 75219,
+          "sha256": "cafc99baeed7b84c626d2ac3f612d7876543c9ffb5984d0f9a80cb1faed5c79b"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/palau.manifest.json",
+      "bundle": {
+        "name": "palau.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/palau.tar.zst",
+        "size": 364955,
+        "sha256": "22d68e2c02f0cf5b431bd18256812940676e94afcaa71b356d684fc22af7ffd7",
+        "members": [
+          {
+            "name": "palau.1m.hxb",
+            "size": 308353,
+            "sha256": "9d18a26fbb1d1650242a3459c797f9821cf295a7b83c45191e34921552db3397"
+          },
+          {
+            "name": "palau.route",
+            "size": 22856,
+            "sha256": "24aa97d17c2453a9a58bfbfe2e9300ebce7413364241a9ec3341b5c1528fa861"
+          },
+          {
+            "name": "palau.areas",
+            "size": 1081,
+            "sha256": "77966586a086dccf210150f57c8bde0d6e1d72e9b839fe0388faf8e40c6a9fbf"
+          },
+          {
+            "name": "palau.search",
+            "size": 75219,
+            "sha256": "cafc99baeed7b84c626d2ac3f612d7876543c9ffb5984d0f9a80cb1faed5c79b"
+          },
+          {
+            "name": "palau.coverage.geojson",
+            "size": 582,
+            "sha256": "e98c6bb09b48b8c1b628de55bbf8ca8e99d078beb1dde847372d2b0af861395b"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/palau-latest.osm.pbf",
+        "sha256": "586760eab855bf0fca632a4e6d1f4d52215f9ea3bf7944f234f5773e0b70f307",
+        "size": 913388,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "palau.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/palau.coverage.geojson",
+        "size": 582,
+        "sha256": "e98c6bb09b48b8c1b628de55bbf8ca8e99d078beb1dde847372d2b0af861395b",
+        "bbox": [
+          130.378104,
+          2.132448,
+          136.152797,
+          9.259181
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:43:44Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "5e0cee8439bf006c",
+        "epoch_started": "2026-12-18T12:43:44Z",
+        "files": {
+          "hxb": {
+            "name": "palau.1m.hxb",
+            "size": 308353,
+            "sha256": "9d18a26fbb1d1650242a3459c797f9821cf295a7b83c45191e34921552db3397",
+            "patches": []
+          },
+          "route": {
+            "name": "palau.route",
+            "size": 22856,
+            "sha256": "24aa97d17c2453a9a58bfbfe2e9300ebce7413364241a9ec3341b5c1528fa861",
+            "patches": []
+          },
+          "areas": {
+            "name": "palau.areas",
+            "size": 1081,
+            "sha256": "77966586a086dccf210150f57c8bde0d6e1d72e9b839fe0388faf8e40c6a9fbf",
+            "patches": []
+          },
+          "search": {
+            "name": "palau.search",
+            "size": 75219,
+            "sha256": "cafc99baeed7b84c626d2ac3f612d7876543c9ffb5984d0f9a80cb1faed5c79b",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/palau/5e0cee8439bf006c",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "palau.tar.zst",
+          "size": 364955,
+          "sha256": "22d68e2c02f0cf5b431bd18256812940676e94afcaa71b356d684fc22af7ffd7",
+          "members": [
+            {
+              "name": "palau.1m.hxb",
+              "size": 308353,
+              "sha256": "9d18a26fbb1d1650242a3459c797f9821cf295a7b83c45191e34921552db3397"
+            },
+            {
+              "name": "palau.route",
+              "size": 22856,
+              "sha256": "24aa97d17c2453a9a58bfbfe2e9300ebce7413364241a9ec3341b5c1528fa861"
+            },
+            {
+              "name": "palau.areas",
+              "size": 1081,
+              "sha256": "77966586a086dccf210150f57c8bde0d6e1d72e9b839fe0388faf8e40c6a9fbf"
+            },
+            {
+              "name": "palau.search",
+              "size": 75219,
+              "sha256": "cafc99baeed7b84c626d2ac3f612d7876543c9ffb5984d0f9a80cb1faed5c79b"
+            },
+            {
+              "name": "palau.coverage.geojson",
+              "size": 582,
+              "sha256": "e98c6bb09b48b8c1b628de55bbf8ca8e99d078beb1dde847372d2b0af861395b"
+            }
+          ]
+        }
+      }
+    },
+    "papua-new-guinea": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:44:14Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "papua-new-guinea.1m.hxb",
+          "size": 16062841,
+          "sha256": "e0f92b458bcd3171fb9dac1eaff6dff92d4af38913eff1c25adf24f8207bb980",
+          "patches": []
+        },
+        "route": {
+          "name": "papua-new-guinea.route",
+          "size": 2198480,
+          "sha256": "01cee062fc664ebcd2a89acb781a6a54ceaf4336f15131324cd98f6d132d8051"
+        },
+        "areas": {
+          "name": "papua-new-guinea.areas",
+          "size": 19064,
+          "sha256": "c25205a52f21df5d72dea2aab48c8e6d9fa77833c3d987e8f64274196a053e11"
+        },
+        "search": {
+          "name": "papua-new-guinea.search",
+          "size": 2422811,
+          "sha256": "aec3b2fe460a992e24fe5f96e087b22e277d5ec17ada9dc5294f17cdbeb37481"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/papua-new-guinea.manifest.json",
+      "bundle": {
+        "name": "papua-new-guinea.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/papua-new-guinea.tar.zst",
+        "size": 18716577,
+        "sha256": "f3c5372828e3d6aa65d3e0c096d304642ad5d66fa337f4e47ab466cd1e5588b5",
+        "members": [
+          {
+            "name": "papua-new-guinea.1m.hxb",
+            "size": 16062841,
+            "sha256": "e0f92b458bcd3171fb9dac1eaff6dff92d4af38913eff1c25adf24f8207bb980"
+          },
+          {
+            "name": "papua-new-guinea.route",
+            "size": 2198480,
+            "sha256": "01cee062fc664ebcd2a89acb781a6a54ceaf4336f15131324cd98f6d132d8051"
+          },
+          {
+            "name": "papua-new-guinea.areas",
+            "size": 19064,
+            "sha256": "c25205a52f21df5d72dea2aab48c8e6d9fa77833c3d987e8f64274196a053e11"
+          },
+          {
+            "name": "papua-new-guinea.search",
+            "size": 2422811,
+            "sha256": "aec3b2fe460a992e24fe5f96e087b22e277d5ec17ada9dc5294f17cdbeb37481"
+          },
+          {
+            "name": "papua-new-guinea.coverage.geojson",
+            "size": 6943,
+            "sha256": "ea42013f24c64fbe64b0099a8f51e4ec2990f52c027323889075b2b41e3d6036"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/papua_new_guinea-latest.osm.pbf",
+        "sha256": "bdb8e49f1948396fa037ba011db8a2a0614350d6ae6f72bc3f5f4ede9c135876",
+        "size": 59433592,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "papua-new-guinea.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/papua-new-guinea.coverage.geojson",
+        "size": 6943,
+        "sha256": "ea42013f24c64fbe64b0099a8f51e4ec2990f52c027323889075b2b41e3d6036",
+        "bbox": [
+          140.8,
+          -11.9,
+          159.73,
+          -0.52
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:44:14Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "6310f1d98a54d5bc",
+        "epoch_started": "2026-12-18T12:44:14Z",
+        "files": {
+          "hxb": {
+            "name": "papua-new-guinea.1m.hxb",
+            "size": 16062841,
+            "sha256": "e0f92b458bcd3171fb9dac1eaff6dff92d4af38913eff1c25adf24f8207bb980",
+            "patches": []
+          },
+          "route": {
+            "name": "papua-new-guinea.route",
+            "size": 2198480,
+            "sha256": "01cee062fc664ebcd2a89acb781a6a54ceaf4336f15131324cd98f6d132d8051",
+            "patches": []
+          },
+          "areas": {
+            "name": "papua-new-guinea.areas",
+            "size": 19064,
+            "sha256": "c25205a52f21df5d72dea2aab48c8e6d9fa77833c3d987e8f64274196a053e11",
+            "patches": []
+          },
+          "search": {
+            "name": "papua-new-guinea.search",
+            "size": 2422811,
+            "sha256": "aec3b2fe460a992e24fe5f96e087b22e277d5ec17ada9dc5294f17cdbeb37481",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/papua-new-guinea/6310f1d98a54d5bc",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "papua-new-guinea.tar.zst",
+          "size": 18716577,
+          "sha256": "f3c5372828e3d6aa65d3e0c096d304642ad5d66fa337f4e47ab466cd1e5588b5",
+          "members": [
+            {
+              "name": "papua-new-guinea.1m.hxb",
+              "size": 16062841,
+              "sha256": "e0f92b458bcd3171fb9dac1eaff6dff92d4af38913eff1c25adf24f8207bb980"
+            },
+            {
+              "name": "papua-new-guinea.route",
+              "size": 2198480,
+              "sha256": "01cee062fc664ebcd2a89acb781a6a54ceaf4336f15131324cd98f6d132d8051"
+            },
+            {
+              "name": "papua-new-guinea.areas",
+              "size": 19064,
+              "sha256": "c25205a52f21df5d72dea2aab48c8e6d9fa77833c3d987e8f64274196a053e11"
+            },
+            {
+              "name": "papua-new-guinea.search",
+              "size": 2422811,
+              "sha256": "aec3b2fe460a992e24fe5f96e087b22e277d5ec17ada9dc5294f17cdbeb37481"
+            },
+            {
+              "name": "papua-new-guinea.coverage.geojson",
+              "size": 6943,
+              "sha256": "ea42013f24c64fbe64b0099a8f51e4ec2990f52c027323889075b2b41e3d6036"
+            }
+          ]
+        }
+      }
+    },
+    "pitcairn": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:47:07Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "pitcairn.1m.hxb",
+          "size": 49639,
+          "sha256": "b016f806ab1d0607b6e6f4638a0aaf2ea9207db6a103fba533ad9582cf79dd70",
+          "patches": []
+        },
+        "route": {
+          "name": "pitcairn.route",
+          "size": 3592,
+          "sha256": "3db88ed69ed75e4dd6cc06ea9d4f6ac832390f067f75fb25d0fdb265a5781ac7"
+        },
+        "areas": {
+          "name": "pitcairn.areas",
+          "size": 189,
+          "sha256": "99e86a827a7797ca2a6ed9154f54301e457e554a5163e44eb83df927d082301b"
+        },
+        "search": {
+          "name": "pitcairn.search",
+          "size": 8440,
+          "sha256": "3e0b6ae3b743f3b8e75ba36ce6a3a4d44a506d6a1a7ef584e791220004c4c4ae"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/pitcairn.manifest.json",
+      "bundle": {
+        "name": "pitcairn.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/pitcairn.tar.zst",
+        "size": 53443,
+        "sha256": "b827f7348c96b31e2bafaed782ebba8ed1c0ac05d13f2fb64dc07a18816b9c3d",
+        "members": [
+          {
+            "name": "pitcairn.1m.hxb",
+            "size": 49639,
+            "sha256": "b016f806ab1d0607b6e6f4638a0aaf2ea9207db6a103fba533ad9582cf79dd70"
+          },
+          {
+            "name": "pitcairn.route",
+            "size": 3592,
+            "sha256": "3db88ed69ed75e4dd6cc06ea9d4f6ac832390f067f75fb25d0fdb265a5781ac7"
+          },
+          {
+            "name": "pitcairn.areas",
+            "size": 189,
+            "sha256": "99e86a827a7797ca2a6ed9154f54301e457e554a5163e44eb83df927d082301b"
+          },
+          {
+            "name": "pitcairn.search",
+            "size": 8440,
+            "sha256": "3e0b6ae3b743f3b8e75ba36ce6a3a4d44a506d6a1a7ef584e791220004c4c4ae"
+          },
+          {
+            "name": "pitcairn.coverage.geojson",
+            "size": 2124,
+            "sha256": "ada7ce5260ebceb141775f95d8139a0a6d1d50f4d82c00f8cd5fbf96247fbb06"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/pitcairn-latest.osm.pbf",
+        "sha256": "9f49d83fccdb53a7aff962ae8f9f52c0a6d9aae08a139a1f6f7cd70a1128f7e5",
+        "size": 122846,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "pitcairn.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/pitcairn.coverage.geojson",
+        "size": 2124,
+        "sha256": "ada7ce5260ebceb141775f95d8139a0a6d1d50f4d82c00f8cd5fbf96247fbb06",
+        "bbox": [
+          -130.995,
+          -25.3,
+          -124.53,
+          -23.685
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:47:07Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "5cdf93be9e1b8b23",
+        "epoch_started": "2026-12-18T12:47:07Z",
+        "files": {
+          "hxb": {
+            "name": "pitcairn.1m.hxb",
+            "size": 49639,
+            "sha256": "b016f806ab1d0607b6e6f4638a0aaf2ea9207db6a103fba533ad9582cf79dd70",
+            "patches": []
+          },
+          "route": {
+            "name": "pitcairn.route",
+            "size": 3592,
+            "sha256": "3db88ed69ed75e4dd6cc06ea9d4f6ac832390f067f75fb25d0fdb265a5781ac7",
+            "patches": []
+          },
+          "areas": {
+            "name": "pitcairn.areas",
+            "size": 189,
+            "sha256": "99e86a827a7797ca2a6ed9154f54301e457e554a5163e44eb83df927d082301b",
+            "patches": []
+          },
+          "search": {
+            "name": "pitcairn.search",
+            "size": 8440,
+            "sha256": "3e0b6ae3b743f3b8e75ba36ce6a3a4d44a506d6a1a7ef584e791220004c4c4ae",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/pitcairn/5cdf93be9e1b8b23",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "pitcairn.tar.zst",
+          "size": 53443,
+          "sha256": "b827f7348c96b31e2bafaed782ebba8ed1c0ac05d13f2fb64dc07a18816b9c3d",
+          "members": [
+            {
+              "name": "pitcairn.1m.hxb",
+              "size": 49639,
+              "sha256": "b016f806ab1d0607b6e6f4638a0aaf2ea9207db6a103fba533ad9582cf79dd70"
+            },
+            {
+              "name": "pitcairn.route",
+              "size": 3592,
+              "sha256": "3db88ed69ed75e4dd6cc06ea9d4f6ac832390f067f75fb25d0fdb265a5781ac7"
+            },
+            {
+              "name": "pitcairn.areas",
+              "size": 189,
+              "sha256": "99e86a827a7797ca2a6ed9154f54301e457e554a5163e44eb83df927d082301b"
+            },
+            {
+              "name": "pitcairn.search",
+              "size": 8440,
+              "sha256": "3e0b6ae3b743f3b8e75ba36ce6a3a4d44a506d6a1a7ef584e791220004c4c4ae"
+            },
+            {
+              "name": "pitcairn.coverage.geojson",
+              "size": 2124,
+              "sha256": "ada7ce5260ebceb141775f95d8139a0a6d1d50f4d82c00f8cd5fbf96247fbb06"
+            }
+          ]
+        }
+      }
+    },
+    "samoa": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:47:33Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "samoa.1m.hxb",
+          "size": 932759,
+          "sha256": "688d8f4683f868e2e4c0e79600df319891e10a0348a1c3ce40f67eeef6b06fd1",
+          "patches": []
+        },
+        "route": {
+          "name": "samoa.route",
+          "size": 156624,
+          "sha256": "6584dc663f6daa4f8771296f4d1066a2a00e64352c510046a3910df02b199626"
+        },
+        "areas": {
+          "name": "samoa.areas",
+          "size": 1111,
+          "sha256": "63415abb40e72ec3900be882d1db139128d3eacc8c76d575761e13a046f90960"
+        },
+        "search": {
+          "name": "samoa.search",
+          "size": 295467,
+          "sha256": "517eb5f7ffd70a6d2b5fa039ab0ce57ac36eabdb44267ece305f2e79497d01ad"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/samoa.manifest.json",
+      "bundle": {
+        "name": "samoa.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/samoa.tar.zst",
+        "size": 1201529,
+        "sha256": "5b4e4410bd3913a95e2de1ac4c33a413173f223fbf448709d91032b6459297f5",
+        "members": [
+          {
+            "name": "samoa.1m.hxb",
+            "size": 932759,
+            "sha256": "688d8f4683f868e2e4c0e79600df319891e10a0348a1c3ce40f67eeef6b06fd1"
+          },
+          {
+            "name": "samoa.route",
+            "size": 156624,
+            "sha256": "6584dc663f6daa4f8771296f4d1066a2a00e64352c510046a3910df02b199626"
+          },
+          {
+            "name": "samoa.areas",
+            "size": 1111,
+            "sha256": "63415abb40e72ec3900be882d1db139128d3eacc8c76d575761e13a046f90960"
+          },
+          {
+            "name": "samoa.search",
+            "size": 295467,
+            "sha256": "517eb5f7ffd70a6d2b5fa039ab0ce57ac36eabdb44267ece305f2e79497d01ad"
+          },
+          {
+            "name": "samoa.coverage.geojson",
+            "size": 567,
+            "sha256": "eebc97c640c3421e6aa6bd609ba20d7b5a6c6ff0d5123b1831480252b7e44b20"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/samoa-latest.osm.pbf",
+        "sha256": "bb4920a702454537b2682ae294895e0a96774ab4debfc0c7eed11ac3f26d617f",
+        "size": 3893754,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "samoa.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/samoa.coverage.geojson",
+        "size": 567,
+        "sha256": "eebc97c640c3421e6aa6bd609ba20d7b5a6c6ff0d5123b1831480252b7e44b20",
+        "bbox": [
+          -173.79184,
+          -14.577568,
+          -170.875422,
+          -12.680421
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:47:33Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "4de77144639fa4aa",
+        "epoch_started": "2026-12-18T12:47:33Z",
+        "files": {
+          "hxb": {
+            "name": "samoa.1m.hxb",
+            "size": 932759,
+            "sha256": "688d8f4683f868e2e4c0e79600df319891e10a0348a1c3ce40f67eeef6b06fd1",
+            "patches": []
+          },
+          "route": {
+            "name": "samoa.route",
+            "size": 156624,
+            "sha256": "6584dc663f6daa4f8771296f4d1066a2a00e64352c510046a3910df02b199626",
+            "patches": []
+          },
+          "areas": {
+            "name": "samoa.areas",
+            "size": 1111,
+            "sha256": "63415abb40e72ec3900be882d1db139128d3eacc8c76d575761e13a046f90960",
+            "patches": []
+          },
+          "search": {
+            "name": "samoa.search",
+            "size": 295467,
+            "sha256": "517eb5f7ffd70a6d2b5fa039ab0ce57ac36eabdb44267ece305f2e79497d01ad",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/samoa/4de77144639fa4aa",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "samoa.tar.zst",
+          "size": 1201529,
+          "sha256": "5b4e4410bd3913a95e2de1ac4c33a413173f223fbf448709d91032b6459297f5",
+          "members": [
+            {
+              "name": "samoa.1m.hxb",
+              "size": 932759,
+              "sha256": "688d8f4683f868e2e4c0e79600df319891e10a0348a1c3ce40f67eeef6b06fd1"
+            },
+            {
+              "name": "samoa.route",
+              "size": 156624,
+              "sha256": "6584dc663f6daa4f8771296f4d1066a2a00e64352c510046a3910df02b199626"
+            },
+            {
+              "name": "samoa.areas",
+              "size": 1111,
+              "sha256": "63415abb40e72ec3900be882d1db139128d3eacc8c76d575761e13a046f90960"
+            },
+            {
+              "name": "samoa.search",
+              "size": 295467,
+              "sha256": "517eb5f7ffd70a6d2b5fa039ab0ce57ac36eabdb44267ece305f2e79497d01ad"
+            },
+            {
+              "name": "samoa.coverage.geojson",
+              "size": 567,
+              "sha256": "eebc97c640c3421e6aa6bd609ba20d7b5a6c6ff0d5123b1831480252b7e44b20"
+            }
+          ]
+        }
+      }
+    },
+    "solomon-islands": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:49:40Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "solomon-islands.1m.hxb",
+          "size": 3576575,
+          "sha256": "2a2efb34453a7440c0cff9f70ec44348447e8d57d464f7bb4637be56fea1f9fb",
+          "patches": []
+        },
+        "route": {
+          "name": "solomon-islands.route",
+          "size": 239008,
+          "sha256": "bbfcd62babbce1360614dff8980d26436708490521f767dd72f45f7191c39e5c"
+        },
+        "areas": {
+          "name": "solomon-islands.areas",
+          "size": 10278,
+          "sha256": "91e1cc889c1f8df0268a72fadb6aefa3d34d6486b3218add409081ebf86b8e8a"
+        },
+        "search": {
+          "name": "solomon-islands.search",
+          "size": 194192,
+          "sha256": "bdb9781ec7b40e095c09b6586af2f79782ef62077029d3354c2580c8df3e788a"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/solomon-islands.manifest.json",
+      "bundle": {
+        "name": "solomon-islands.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/solomon-islands.tar.zst",
+        "size": 3863227,
+        "sha256": "84a99c3360847e638371ca82f147c3b00e2a8e65999a4b1578b151d726def220",
+        "members": [
+          {
+            "name": "solomon-islands.1m.hxb",
+            "size": 3576575,
+            "sha256": "2a2efb34453a7440c0cff9f70ec44348447e8d57d464f7bb4637be56fea1f9fb"
+          },
+          {
+            "name": "solomon-islands.route",
+            "size": 239008,
+            "sha256": "bbfcd62babbce1360614dff8980d26436708490521f767dd72f45f7191c39e5c"
+          },
+          {
+            "name": "solomon-islands.areas",
+            "size": 10278,
+            "sha256": "91e1cc889c1f8df0268a72fadb6aefa3d34d6486b3218add409081ebf86b8e8a"
+          },
+          {
+            "name": "solomon-islands.search",
+            "size": 194192,
+            "sha256": "bdb9781ec7b40e095c09b6586af2f79782ef62077029d3354c2580c8df3e788a"
+          },
+          {
+            "name": "solomon-islands.coverage.geojson",
+            "size": 845,
+            "sha256": "2f6a91459f593a80156726dcf03b66acd258dbf55bd4fe81100c6c4a20101043"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/solomon_islands-latest.osm.pbf",
+        "sha256": "91a018a3234cfd097933d1a9d213f56bc9759a44f1a22bce6bd619799e0f6b1e",
+        "size": 12754228,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "solomon-islands.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/solomon-islands.coverage.geojson",
+        "size": 845,
+        "sha256": "2f6a91459f593a80156726dcf03b66acd258dbf55bd4fe81100c6c4a20101043",
+        "bbox": [
+          154.937481,
+          -14.476643,
+          171.980321,
+          -4.656493
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:49:40Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "2b8040b6ff8c4391",
+        "epoch_started": "2026-12-18T12:49:40Z",
+        "files": {
+          "hxb": {
+            "name": "solomon-islands.1m.hxb",
+            "size": 3576575,
+            "sha256": "2a2efb34453a7440c0cff9f70ec44348447e8d57d464f7bb4637be56fea1f9fb",
+            "patches": []
+          },
+          "route": {
+            "name": "solomon-islands.route",
+            "size": 239008,
+            "sha256": "bbfcd62babbce1360614dff8980d26436708490521f767dd72f45f7191c39e5c",
+            "patches": []
+          },
+          "areas": {
+            "name": "solomon-islands.areas",
+            "size": 10278,
+            "sha256": "91e1cc889c1f8df0268a72fadb6aefa3d34d6486b3218add409081ebf86b8e8a",
+            "patches": []
+          },
+          "search": {
+            "name": "solomon-islands.search",
+            "size": 194192,
+            "sha256": "bdb9781ec7b40e095c09b6586af2f79782ef62077029d3354c2580c8df3e788a",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/solomon-islands/2b8040b6ff8c4391",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "solomon-islands.tar.zst",
+          "size": 3863227,
+          "sha256": "84a99c3360847e638371ca82f147c3b00e2a8e65999a4b1578b151d726def220",
+          "members": [
+            {
+              "name": "solomon-islands.1m.hxb",
+              "size": 3576575,
+              "sha256": "2a2efb34453a7440c0cff9f70ec44348447e8d57d464f7bb4637be56fea1f9fb"
+            },
+            {
+              "name": "solomon-islands.route",
+              "size": 239008,
+              "sha256": "bbfcd62babbce1360614dff8980d26436708490521f767dd72f45f7191c39e5c"
+            },
+            {
+              "name": "solomon-islands.areas",
+              "size": 10278,
+              "sha256": "91e1cc889c1f8df0268a72fadb6aefa3d34d6486b3218add409081ebf86b8e8a"
+            },
+            {
+              "name": "solomon-islands.search",
+              "size": 194192,
+              "sha256": "bdb9781ec7b40e095c09b6586af2f79782ef62077029d3354c2580c8df3e788a"
+            },
+            {
+              "name": "solomon-islands.coverage.geojson",
+              "size": 845,
+              "sha256": "2f6a91459f593a80156726dcf03b66acd258dbf55bd4fe81100c6c4a20101043"
+            }
+          ]
+        }
+      }
+    },
+    "tokelau": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:50:57Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "tokelau.1m.hxb",
+          "size": 61517,
+          "sha256": "6062e511d7a8ec0466d2828cc4b4f6bb2dbec9124bf59d7dc3c2f12d1c83d92d",
+          "patches": []
+        },
+        "route": {
+          "name": "tokelau.route",
+          "size": 3464,
+          "sha256": "68f3def2db0901323707c17e7695274aec6c4e4f029b0e3413c749ec7c305c7b"
+        },
+        "areas": {
+          "name": "tokelau.areas",
+          "size": 286,
+          "sha256": "e111b9f4971ae31f3bf892cc0e8bc0c51a285da7902ee4c4d846d7297ae35e4f"
+        },
+        "search": {
+          "name": "tokelau.search",
+          "size": 18704,
+          "sha256": "87c8d69dfe08892ae576b4c183827946c8b31ec73fb8f6b370415a572ef31be2"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/tokelau.manifest.json",
+      "bundle": {
+        "name": "tokelau.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/tokelau.tar.zst",
+        "size": 68936,
+        "sha256": "58f56dba29e2efaff6b864d1d583fd51a6b3d44d6cd3af44d8ae1887b5a5321b",
+        "members": [
+          {
+            "name": "tokelau.1m.hxb",
+            "size": 61517,
+            "sha256": "6062e511d7a8ec0466d2828cc4b4f6bb2dbec9124bf59d7dc3c2f12d1c83d92d"
+          },
+          {
+            "name": "tokelau.route",
+            "size": 3464,
+            "sha256": "68f3def2db0901323707c17e7695274aec6c4e4f029b0e3413c749ec7c305c7b"
+          },
+          {
+            "name": "tokelau.areas",
+            "size": 286,
+            "sha256": "e111b9f4971ae31f3bf892cc0e8bc0c51a285da7902ee4c4d846d7297ae35e4f"
+          },
+          {
+            "name": "tokelau.search",
+            "size": 18704,
+            "sha256": "87c8d69dfe08892ae576b4c183827946c8b31ec73fb8f6b370415a572ef31be2"
+          },
+          {
+            "name": "tokelau.coverage.geojson",
+            "size": 567,
+            "sha256": "035f025efdce0e9ef581580717ed03e791492cae29f86a165c98307086576798"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/tokelau-latest.osm.pbf",
+        "sha256": "356d2e57c3a6d9edf469c063228a18d19b8cc2fcb2cb2be2b05219bc4d2100c0",
+        "size": 152755,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "tokelau.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/tokelau.coverage.geojson",
+        "size": 567,
+        "sha256": "035f025efdce0e9ef581580717ed03e791492cae29f86a165c98307086576798",
+        "bbox": [
+          -174.109064,
+          -10.502408,
+          -169.934259,
+          -7.442556
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:50:57Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "8b03a54a7870168a",
+        "epoch_started": "2026-12-18T12:50:57Z",
+        "files": {
+          "hxb": {
+            "name": "tokelau.1m.hxb",
+            "size": 61517,
+            "sha256": "6062e511d7a8ec0466d2828cc4b4f6bb2dbec9124bf59d7dc3c2f12d1c83d92d",
+            "patches": []
+          },
+          "route": {
+            "name": "tokelau.route",
+            "size": 3464,
+            "sha256": "68f3def2db0901323707c17e7695274aec6c4e4f029b0e3413c749ec7c305c7b",
+            "patches": []
+          },
+          "areas": {
+            "name": "tokelau.areas",
+            "size": 286,
+            "sha256": "e111b9f4971ae31f3bf892cc0e8bc0c51a285da7902ee4c4d846d7297ae35e4f",
+            "patches": []
+          },
+          "search": {
+            "name": "tokelau.search",
+            "size": 18704,
+            "sha256": "87c8d69dfe08892ae576b4c183827946c8b31ec73fb8f6b370415a572ef31be2",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/tokelau/8b03a54a7870168a",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "tokelau.tar.zst",
+          "size": 68936,
+          "sha256": "58f56dba29e2efaff6b864d1d583fd51a6b3d44d6cd3af44d8ae1887b5a5321b",
+          "members": [
+            {
+              "name": "tokelau.1m.hxb",
+              "size": 61517,
+              "sha256": "6062e511d7a8ec0466d2828cc4b4f6bb2dbec9124bf59d7dc3c2f12d1c83d92d"
+            },
+            {
+              "name": "tokelau.route",
+              "size": 3464,
+              "sha256": "68f3def2db0901323707c17e7695274aec6c4e4f029b0e3413c749ec7c305c7b"
+            },
+            {
+              "name": "tokelau.areas",
+              "size": 286,
+              "sha256": "e111b9f4971ae31f3bf892cc0e8bc0c51a285da7902ee4c4d846d7297ae35e4f"
+            },
+            {
+              "name": "tokelau.search",
+              "size": 18704,
+              "sha256": "87c8d69dfe08892ae576b4c183827946c8b31ec73fb8f6b370415a572ef31be2"
+            },
+            {
+              "name": "tokelau.coverage.geojson",
+              "size": 567,
+              "sha256": "035f025efdce0e9ef581580717ed03e791492cae29f86a165c98307086576798"
+            }
+          ]
+        }
+      }
+    },
+    "tonga": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:53:15Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "tonga.1m.hxb",
+          "size": 982208,
+          "sha256": "cb374669165a65e84d99f12fbf0c5e39fe0ca24d03c811911bd8a14843a106ac",
+          "patches": []
+        },
+        "route": {
+          "name": "tonga.route",
+          "size": 152008,
+          "sha256": "673c53d3f6f8a22b966793a591025968cd1bb72303767fec5d31832222a71ac3"
+        },
+        "areas": {
+          "name": "tonga.areas",
+          "size": 3113,
+          "sha256": "53169e9af0305de0065e73b33df8cfec241d47288901a3b0f6f0cc59d7f0bb08"
+        },
+        "search": {
+          "name": "tonga.search",
+          "size": 134174,
+          "sha256": "acc04c517c26aa87277dc66d0ec9fdec6d56b79422d76ce9baa788d97470800d"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/tonga.manifest.json",
+      "bundle": {
+        "name": "tonga.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/tonga.tar.zst",
+        "size": 1165534,
+        "sha256": "2de12c4ba5f371f918047c672565d6ab2263f5d84ce66379be6b57776702cef5",
+        "members": [
+          {
+            "name": "tonga.1m.hxb",
+            "size": 982208,
+            "sha256": "cb374669165a65e84d99f12fbf0c5e39fe0ca24d03c811911bd8a14843a106ac"
+          },
+          {
+            "name": "tonga.route",
+            "size": 152008,
+            "sha256": "673c53d3f6f8a22b966793a591025968cd1bb72303767fec5d31832222a71ac3"
+          },
+          {
+            "name": "tonga.areas",
+            "size": 3113,
+            "sha256": "53169e9af0305de0065e73b33df8cfec241d47288901a3b0f6f0cc59d7f0bb08"
+          },
+          {
+            "name": "tonga.search",
+            "size": 134174,
+            "sha256": "acc04c517c26aa87277dc66d0ec9fdec6d56b79422d76ce9baa788d97470800d"
+          },
+          {
+            "name": "tonga.coverage.geojson",
+            "size": 667,
+            "sha256": "a8a1ff5ec8ad92e2105ae51f58ebd2b543c47d3e8009a0803c0f6adb1e59726d"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/tonga-latest.osm.pbf",
+        "sha256": "7c2cfa405232ecff3e62ef368d8f85e8f79da62bdd0eac6bd7ac9be04960a786",
+        "size": 4150863,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "tonga.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/tonga.coverage.geojson",
+        "size": 667,
+        "sha256": "a8a1ff5ec8ad92e2105ae51f58ebd2b543c47d3e8009a0803c0f6adb1e59726d",
+        "bbox": [
+          -179.894557,
+          -25.030782,
+          -170.879195,
+          -14.599962
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:53:15Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "9c70291736be7f3f",
+        "epoch_started": "2026-12-18T12:53:15Z",
+        "files": {
+          "hxb": {
+            "name": "tonga.1m.hxb",
+            "size": 982208,
+            "sha256": "cb374669165a65e84d99f12fbf0c5e39fe0ca24d03c811911bd8a14843a106ac",
+            "patches": []
+          },
+          "route": {
+            "name": "tonga.route",
+            "size": 152008,
+            "sha256": "673c53d3f6f8a22b966793a591025968cd1bb72303767fec5d31832222a71ac3",
+            "patches": []
+          },
+          "areas": {
+            "name": "tonga.areas",
+            "size": 3113,
+            "sha256": "53169e9af0305de0065e73b33df8cfec241d47288901a3b0f6f0cc59d7f0bb08",
+            "patches": []
+          },
+          "search": {
+            "name": "tonga.search",
+            "size": 134174,
+            "sha256": "acc04c517c26aa87277dc66d0ec9fdec6d56b79422d76ce9baa788d97470800d",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/tonga/9c70291736be7f3f",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "tonga.tar.zst",
+          "size": 1165534,
+          "sha256": "2de12c4ba5f371f918047c672565d6ab2263f5d84ce66379be6b57776702cef5",
+          "members": [
+            {
+              "name": "tonga.1m.hxb",
+              "size": 982208,
+              "sha256": "cb374669165a65e84d99f12fbf0c5e39fe0ca24d03c811911bd8a14843a106ac"
+            },
+            {
+              "name": "tonga.route",
+              "size": 152008,
+              "sha256": "673c53d3f6f8a22b966793a591025968cd1bb72303767fec5d31832222a71ac3"
+            },
+            {
+              "name": "tonga.areas",
+              "size": 3113,
+              "sha256": "53169e9af0305de0065e73b33df8cfec241d47288901a3b0f6f0cc59d7f0bb08"
+            },
+            {
+              "name": "tonga.search",
+              "size": 134174,
+              "sha256": "acc04c517c26aa87277dc66d0ec9fdec6d56b79422d76ce9baa788d97470800d"
+            },
+            {
+              "name": "tonga.coverage.geojson",
+              "size": 667,
+              "sha256": "a8a1ff5ec8ad92e2105ae51f58ebd2b543c47d3e8009a0803c0f6adb1e59726d"
+            }
+          ]
+        }
+      }
+    },
+    "tuvalu": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:53:42Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "tuvalu.1m.hxb",
+          "size": 130485,
+          "sha256": "f7ba67fce27a48cc29d0c08655d758af788604a28a4f916ce22a6a72a9d69bd6",
+          "patches": []
+        },
+        "route": {
+          "name": "tuvalu.route",
+          "size": 8328,
+          "sha256": "447a0b23ffc3fb5970895c62cc96fb6f9ae8b740b81a77f88c6581ba7a05e7c7"
+        },
+        "areas": {
+          "name": "tuvalu.areas",
+          "size": 538,
+          "sha256": "807989f9e818400dd0b01ed53eb52e7ff8baea32d7fa647453e50bd36775932c"
+        },
+        "search": {
+          "name": "tuvalu.search",
+          "size": 18848,
+          "sha256": "14e44eb424694f8cdba685feab68d6c8f15a6b3dd8f456a952d55c3a056c75c9"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/tuvalu.manifest.json",
+      "bundle": {
+        "name": "tuvalu.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/tuvalu.tar.zst",
+        "size": 142067,
+        "sha256": "78ecbb89f3598e96e297de028a5b484d28d3f311fe4179dbba62fff4fcc5f623",
+        "members": [
+          {
+            "name": "tuvalu.1m.hxb",
+            "size": 130485,
+            "sha256": "f7ba67fce27a48cc29d0c08655d758af788604a28a4f916ce22a6a72a9d69bd6"
+          },
+          {
+            "name": "tuvalu.route",
+            "size": 8328,
+            "sha256": "447a0b23ffc3fb5970895c62cc96fb6f9ae8b740b81a77f88c6581ba7a05e7c7"
+          },
+          {
+            "name": "tuvalu.areas",
+            "size": 538,
+            "sha256": "807989f9e818400dd0b01ed53eb52e7ff8baea32d7fa647453e50bd36775932c"
+          },
+          {
+            "name": "tuvalu.search",
+            "size": 18848,
+            "sha256": "14e44eb424694f8cdba685feab68d6c8f15a6b3dd8f456a952d55c3a056c75c9"
+          },
+          {
+            "name": "tuvalu.coverage.geojson",
+            "size": 682,
+            "sha256": "799bf0d4816e7f39a4b551dbd47753cad50f1e8c657d320e2745e039b753e1a0"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/tuvalu-latest.osm.pbf",
+        "sha256": "70d9ff3795daae5ba38717be93063c05049f2f38af4d7aa74c56241f34caf875",
+        "size": 422519,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "tuvalu.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/tuvalu.coverage.geojson",
+        "size": 682,
+        "sha256": "799bf0d4816e7f39a4b551dbd47753cad50f1e8c657d320e2745e039b753e1a0",
+        "bbox": [
+          -180.0,
+          -12.909,
+          180.0,
+          -4.248
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:53:42Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "c19b21f610455930",
+        "epoch_started": "2026-12-18T12:53:42Z",
+        "files": {
+          "hxb": {
+            "name": "tuvalu.1m.hxb",
+            "size": 130485,
+            "sha256": "f7ba67fce27a48cc29d0c08655d758af788604a28a4f916ce22a6a72a9d69bd6",
+            "patches": []
+          },
+          "route": {
+            "name": "tuvalu.route",
+            "size": 8328,
+            "sha256": "447a0b23ffc3fb5970895c62cc96fb6f9ae8b740b81a77f88c6581ba7a05e7c7",
+            "patches": []
+          },
+          "areas": {
+            "name": "tuvalu.areas",
+            "size": 538,
+            "sha256": "807989f9e818400dd0b01ed53eb52e7ff8baea32d7fa647453e50bd36775932c",
+            "patches": []
+          },
+          "search": {
+            "name": "tuvalu.search",
+            "size": 18848,
+            "sha256": "14e44eb424694f8cdba685feab68d6c8f15a6b3dd8f456a952d55c3a056c75c9",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/tuvalu/c19b21f610455930",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "tuvalu.tar.zst",
+          "size": 142067,
+          "sha256": "78ecbb89f3598e96e297de028a5b484d28d3f311fe4179dbba62fff4fcc5f623",
+          "members": [
+            {
+              "name": "tuvalu.1m.hxb",
+              "size": 130485,
+              "sha256": "f7ba67fce27a48cc29d0c08655d758af788604a28a4f916ce22a6a72a9d69bd6"
+            },
+            {
+              "name": "tuvalu.route",
+              "size": 8328,
+              "sha256": "447a0b23ffc3fb5970895c62cc96fb6f9ae8b740b81a77f88c6581ba7a05e7c7"
+            },
+            {
+              "name": "tuvalu.areas",
+              "size": 538,
+              "sha256": "807989f9e818400dd0b01ed53eb52e7ff8baea32d7fa647453e50bd36775932c"
+            },
+            {
+              "name": "tuvalu.search",
+              "size": 18848,
+              "sha256": "14e44eb424694f8cdba685feab68d6c8f15a6b3dd8f456a952d55c3a056c75c9"
+            },
+            {
+              "name": "tuvalu.coverage.geojson",
+              "size": 682,
+              "sha256": "799bf0d4816e7f39a4b551dbd47753cad50f1e8c657d320e2745e039b753e1a0"
+            }
+          ]
+        }
+      }
+    },
+    "vanuatu": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:56:06Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "vanuatu.1m.hxb",
+          "size": 1912557,
+          "sha256": "44f84e65114dfd36b862d3e42580f157cbd9099935dcacf7d13801639f51e885",
+          "patches": []
+        },
+        "route": {
+          "name": "vanuatu.route",
+          "size": 154616,
+          "sha256": "66f32c1439fe83969775395d2411b07f0e86e12bcc48a5a7fa3e07052e65a0c5"
+        },
+        "areas": {
+          "name": "vanuatu.areas",
+          "size": 576,
+          "sha256": "f398fee01b0bdb1d25263282da6e833c327d6353bd45735d7e0726509967c0b0"
+        },
+        "search": {
+          "name": "vanuatu.search",
+          "size": 216537,
+          "sha256": "53bee98fec9325eb0a6ec062f89f4cecb934a02d8597fa2da68872b903c8e396"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/vanuatu.manifest.json",
+      "bundle": {
+        "name": "vanuatu.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/vanuatu.tar.zst",
+        "size": 2142759,
+        "sha256": "32e7450df8476a33f9dd7a6b6d603b6b454d6a6f8e9fce880c1b61645ea465c7",
+        "members": [
+          {
+            "name": "vanuatu.1m.hxb",
+            "size": 1912557,
+            "sha256": "44f84e65114dfd36b862d3e42580f157cbd9099935dcacf7d13801639f51e885"
+          },
+          {
+            "name": "vanuatu.route",
+            "size": 154616,
+            "sha256": "66f32c1439fe83969775395d2411b07f0e86e12bcc48a5a7fa3e07052e65a0c5"
+          },
+          {
+            "name": "vanuatu.areas",
+            "size": 576,
+            "sha256": "f398fee01b0bdb1d25263282da6e833c327d6353bd45735d7e0726509967c0b0"
+          },
+          {
+            "name": "vanuatu.search",
+            "size": 216537,
+            "sha256": "53bee98fec9325eb0a6ec062f89f4cecb934a02d8597fa2da68872b903c8e396"
+          },
+          {
+            "name": "vanuatu.coverage.geojson",
+            "size": 588,
+            "sha256": "bdec4be2dce429c457a392b8d711981d77243811bd5948635932011b5d38a75c"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/vanuatu-latest.osm.pbf",
+        "sha256": "9af28e2893c6d2d7454b5a988ae10ac75b4a14aa9b2dae140b84fcbeb3955e43",
+        "size": 9173269,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "vanuatu.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/vanuatu.coverage.geojson",
+        "size": 588,
+        "sha256": "bdec4be2dce429c457a392b8d711981d77243811bd5948635932011b5d38a75c",
+        "bbox": [
+          165.066327,
+          -21.158383,
+          171.735954,
+          -12.335356
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:56:06Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "19b18bf855e1e147",
+        "epoch_started": "2026-12-18T12:56:06Z",
+        "files": {
+          "hxb": {
+            "name": "vanuatu.1m.hxb",
+            "size": 1912557,
+            "sha256": "44f84e65114dfd36b862d3e42580f157cbd9099935dcacf7d13801639f51e885",
+            "patches": []
+          },
+          "route": {
+            "name": "vanuatu.route",
+            "size": 154616,
+            "sha256": "66f32c1439fe83969775395d2411b07f0e86e12bcc48a5a7fa3e07052e65a0c5",
+            "patches": []
+          },
+          "areas": {
+            "name": "vanuatu.areas",
+            "size": 576,
+            "sha256": "f398fee01b0bdb1d25263282da6e833c327d6353bd45735d7e0726509967c0b0",
+            "patches": []
+          },
+          "search": {
+            "name": "vanuatu.search",
+            "size": 216537,
+            "sha256": "53bee98fec9325eb0a6ec062f89f4cecb934a02d8597fa2da68872b903c8e396",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/vanuatu/19b18bf855e1e147",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "vanuatu.tar.zst",
+          "size": 2142759,
+          "sha256": "32e7450df8476a33f9dd7a6b6d603b6b454d6a6f8e9fce880c1b61645ea465c7",
+          "members": [
+            {
+              "name": "vanuatu.1m.hxb",
+              "size": 1912557,
+              "sha256": "44f84e65114dfd36b862d3e42580f157cbd9099935dcacf7d13801639f51e885"
+            },
+            {
+              "name": "vanuatu.route",
+              "size": 154616,
+              "sha256": "66f32c1439fe83969775395d2411b07f0e86e12bcc48a5a7fa3e07052e65a0c5"
+            },
+            {
+              "name": "vanuatu.areas",
+              "size": 576,
+              "sha256": "f398fee01b0bdb1d25263282da6e833c327d6353bd45735d7e0726509967c0b0"
+            },
+            {
+              "name": "vanuatu.search",
+              "size": 216537,
+              "sha256": "53bee98fec9325eb0a6ec062f89f4cecb934a02d8597fa2da68872b903c8e396"
+            },
+            {
+              "name": "vanuatu.coverage.geojson",
+              "size": 588,
+              "sha256": "bdec4be2dce429c457a392b8d711981d77243811bd5948635932011b5d38a75c"
+            }
+          ]
+        }
+      }
+    },
+    "wallis-and-futuna": {
+      "release": "data-2026-12-18-r50292356070",
+      "timestamp": "2026-12-18T12:00:00Z",
+      "sequenceNumber": 125045,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "f9c429060180318682fa29c656782b8d54c3d68b",
+      "built": "2026-12-18T12:57:31Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "wallis-and-futuna.1m.hxb",
+          "size": 214544,
+          "sha256": "16cf6f253aedd694f156fed2f695522b96f9579c70b2baf443bea2cc6645e007",
+          "patches": []
+        },
+        "route": {
+          "name": "wallis-and-futuna.route",
+          "size": 14792,
+          "sha256": "849926f5511e5d6e47f2974ed1e37b34c05f98695791c67c6587dfc3cce38bf3"
+        },
+        "areas": {
+          "name": "wallis-and-futuna.areas",
+          "size": 275,
+          "sha256": "d73e16ce344fd194f09ff2b3c0a0167e498450bb421727e451a674976467e83c"
+        },
+        "search": {
+          "name": "wallis-and-futuna.search",
+          "size": 29168,
+          "sha256": "c44bd8ec8936f79a530b6dcdface33b700663266130fdef9151ba1d970c01200"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/wallis-and-futuna.manifest.json",
+      "bundle": {
+        "name": "wallis-and-futuna.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/wallis-and-futuna.tar.zst",
+        "size": 235217,
+        "sha256": "3650b4e7f3db14de6c37f43b24ba6d876ab91c89fc8334c7145e0cd24a6b5af0",
+        "members": [
+          {
+            "name": "wallis-and-futuna.1m.hxb",
+            "size": 214544,
+            "sha256": "16cf6f253aedd694f156fed2f695522b96f9579c70b2baf443bea2cc6645e007"
+          },
+          {
+            "name": "wallis-and-futuna.route",
+            "size": 14792,
+            "sha256": "849926f5511e5d6e47f2974ed1e37b34c05f98695791c67c6587dfc3cce38bf3"
+          },
+          {
+            "name": "wallis-and-futuna.areas",
+            "size": 275,
+            "sha256": "d73e16ce344fd194f09ff2b3c0a0167e498450bb421727e451a674976467e83c"
+          },
+          {
+            "name": "wallis-and-futuna.search",
+            "size": 29168,
+            "sha256": "c44bd8ec8936f79a530b6dcdface33b700663266130fdef9151ba1d970c01200"
+          },
+          {
+            "name": "wallis-and-futuna.coverage.geojson",
+            "size": 1409,
+            "sha256": "d94e963f9005d210d81b3c49504177cfadad73a9a507b6ac6db4d62742e67862"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-f9c4290",
+        "version": "0.1.0-f9c4290",
+        "commit": "f9c429060180318682fa29c656782b8d54c3d68b"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/oceania/wallis_et_futuna-latest.osm.pbf",
+        "sha256": "f2775869d0232131e89c456b3b781d429389e9e6617ff2088ed3d8b5fe6fbf22",
+        "size": 684771,
+        "timestamp": "2026-12-18T12:00:00Z"
+      },
+      "coverage": {
+        "name": "wallis-and-futuna.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-oceania/releases/download/data-2026-12-18-r50292356070/wallis-and-futuna.coverage.geojson",
+        "size": 1409,
+        "sha256": "d94e963f9005d210d81b3c49504177cfadad73a9a507b6ac6db4d62742e67862",
+        "bbox": [
+          -178.2,
+          -14.38,
+          -176.105,
+          -13.165
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261218T1200Z",
+        "release": "data-2026-12-18-r50292356070",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T12:57:31Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "5e47a42213f7a0e4",
+        "epoch_started": "2026-12-18T12:57:31Z",
+        "files": {
+          "hxb": {
+            "name": "wallis-and-futuna.1m.hxb",
+            "size": 214544,
+            "sha256": "16cf6f253aedd694f156fed2f695522b96f9579c70b2baf443bea2cc6645e007",
+            "patches": []
+          },
+          "route": {
+            "name": "wallis-and-futuna.route",
+            "size": 14792,
+            "sha256": "849926f5511e5d6e47f2974ed1e37b34c05f98695791c67c6587dfc3cce38bf3",
+            "patches": []
+          },
+          "areas": {
+            "name": "wallis-and-futuna.areas",
+            "size": 275,
+            "sha256": "d73e16ce344fd194f09ff2b3c0a0167e498450bb421727e451a674976467e83c",
+            "patches": []
+          },
+          "search": {
+            "name": "wallis-and-futuna.search",
+            "size": 29168,
+            "sha256": "c44bd8ec8936f79a530b6dcdface33b700663266130fdef9151ba1d970c01200",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/wallis-and-futuna/5e47a42213f7a0e4",
+          "days": [
+            "20261218"
+          ]
+        },
+        "bundle": {
+          "name": "wallis-and-futuna.tar.zst",
+          "size": 235217,
+          "sha256": "3650b4e7f3db14de6c37f43b24ba6d876ab91c89fc8334c7145e0cd24a6b5af0",
+          "members": [
+            {
+              "name": "wallis-and-futuna.1m.hxb",
+              "size": 214544,
+              "sha256": "16cf6f253aedd694f156fed2f695522b96f9579c70b2baf443bea2cc6645e007"
+            },
+            {
+              "name": "wallis-and-futuna.route",
+              "size": 14792,
+              "sha256": "849926f5511e5d6e47f2974ed1e37b34c05f98695791c67c6587dfc3cce38bf3"
+            },
+            {
+              "name": "wallis-and-futuna.areas",
+              "size": 275,
+              "sha256": "d73e16ce344fd194f09ff2b3c0a0167e498450bb421727e451a674976467e83c"
+            },
+            {
+              "name": "wallis-and-futuna.search",
+              "size": 29168,
+              "sha256": "c44bd8ec8936f79a530b6dcdface33b700663266130fdef9151ba1d970c01200"
+            },
+            {
+              "name": "wallis-and-futuna.coverage.geojson",
+              "size": 1409,
+              "sha256": "d94e963f9005d210d81b3c49504177cfadad73a9a507b6ac6db4d62742e67862"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "updated": "2026-12-18T12:59:07Z"
 }
