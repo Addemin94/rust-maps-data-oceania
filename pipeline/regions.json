@@ -61,6 +61,7 @@
       ],
       "enabled": true,
       "tolerance": 1,
+      "size_mb": 1000,
       "test_route": {
         "from": [
           -33.8688,
@@ -192,6 +193,7 @@
       ],
       "enabled": true,
       "tolerance": 1,
+      "size_mb": 450,
       "test_route": {
         "from": [
           -36.8485,
