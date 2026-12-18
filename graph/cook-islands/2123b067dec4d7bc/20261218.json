@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:18:23Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "cook-islands.1m.hxb",
+      "sha256": "d09ec4189772fa5f8b6103e67d2d7c2e014ad4d8ee7401873b407567a51923a2",
+      "size": 297851
+     },
+     {
+      "name": "cook-islands.route",
+      "sha256": "da33aad11e2c6f789f089b445e2526b1a010ea7749171103dc471f53ae932f1d",
+      "size": 29832
+     },
+     {
+      "name": "cook-islands.areas",
+      "sha256": "02dd6a9e3fa65db702accacb832a0c7485e0d0ed0087f3d05ab0840082f607a0",
+      "size": 985
+     },
+     {
+      "name": "cook-islands.search",
+      "sha256": "b03f4344faaf37f2a542f9c8a518df8f28fee5289002b2f37383c01056478fc3",
+      "size": 88918
+     },
+     {
+      "name": "cook-islands.coverage.geojson",
+      "sha256": "374d56128f5a516608837b34a5f7a0bc9e8dfd37124d0c165ecae5654c5ee0be",
+      "size": 673
+     }
+    ],
+    "name": "cook-islands.tar.zst",
+    "sha256": "2cd357d2a376bde08b62c875dcba0b89dd1e841cb90a055974731e1334d7af50",
+    "size": 364300
+   },
+   "epoch": "2123b067dec4d7bc",
+   "epoch_started": "2026-12-18T12:18:23Z",
+   "files": {
+    "areas": {
+     "name": "cook-islands.areas",
+     "sha256": "02dd6a9e3fa65db702accacb832a0c7485e0d0ed0087f3d05ab0840082f607a0",
+     "size": 985
+    },
+    "hxb": {
+     "name": "cook-islands.1m.hxb",
+     "sha256": "d09ec4189772fa5f8b6103e67d2d7c2e014ad4d8ee7401873b407567a51923a2",
+     "size": 297851
+    },
+    "route": {
+     "name": "cook-islands.route",
+     "sha256": "da33aad11e2c6f789f089b445e2526b1a010ea7749171103dc471f53ae932f1d",
+     "size": 29832
+    },
+    "search": {
+     "name": "cook-islands.search",
+     "sha256": "b03f4344faaf37f2a542f9c8a518df8f28fee5289002b2f37383c01056478fc3",
+     "size": 88918
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "cook-islands",
+   "release": "data-2026-12-18-r50292356070",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "2123b067dec4d7bc",
+ "region": "cook-islands",
+ "schema": 1
+}
