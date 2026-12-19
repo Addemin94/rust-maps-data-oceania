@@ -1,0 +1,127 @@
+{
+ "builds": [
+  {
+   "build": "20261219T2000Z",
+   "built": "2026-12-19T20:36:48Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "fiji-west.1m.hxb",
+      "sha256": "86c444c92ba3068fb3b4ce3b9a79beb21f16cc343cee6f19b0ed8f7336a57dfa",
+      "size": 3937698
+     },
+     {
+      "name": "fiji-west.route",
+      "sha256": "29ca96bd6ffa533d06dc376d3540d320a96269b96c7dbf9472b5e3c8dec921c7",
+      "size": 638296
+     },
+     {
+      "name": "fiji-west.areas",
+      "sha256": "08be347e60de43f36152c1461d60ea65d8a6ec5b19d05da3970e6d4477aebc9b",
+      "size": 1143
+     },
+     {
+      "name": "fiji-west.search",
+      "sha256": "0b975385b5d4a2db180426f42d1e09387e513fb9a9c252d27e28a3e43fa0855b",
+      "size": 477462
+     },
+     {
+      "name": "fiji-west.coverage.geojson",
+      "sha256": "c95a9426445afa0b0e05c5718bb2cd228e358af8f7ffcbbc976d901ffcb05047",
+      "size": 628
+     }
+    ],
+    "name": "fiji-west.tar.zst",
+    "sha256": "e1c410dea187865ef8e9d94ff7f92816633e767421d7c026b731cf07bb50538e",
+    "size": 4626394
+   },
+   "epoch": "ad7c7d53883f15a3",
+   "epoch_started": "2026-12-18T12:23:57Z",
+   "files": {
+    "areas": {
+     "name": "fiji-west.areas",
+     "sha256": "08be347e60de43f36152c1461d60ea65d8a6ec5b19d05da3970e6d4477aebc9b",
+     "size": 1143
+    },
+    "hxb": {
+     "name": "fiji-west.1m.hxb",
+     "sha256": "86c444c92ba3068fb3b4ce3b9a79beb21f16cc343cee6f19b0ed8f7336a57dfa",
+     "size": 3937698
+    },
+    "route": {
+     "name": "fiji-west.route",
+     "sha256": "29ca96bd6ffa533d06dc376d3540d320a96269b96c7dbf9472b5e3c8dec921c7",
+     "size": 638296
+    },
+    "search": {
+     "name": "fiji-west.search",
+     "sha256": "0b975385b5d4a2db180426f42d1e09387e513fb9a9c252d27e28a3e43fa0855b",
+     "size": 477462
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "6a5faa75934dbc53d5baac7c8f6fa5c8b02ca3e0d15d63cfb13060ddb302bd86",
+      "from": "20261218T1300Z",
+      "name": "fiji-west.areas.from-6a5faa75934d.patch",
+      "sha256": "bcfef93e349e1dfa796d89953040303488ff08085b2fe778f2e10b1cd861255f",
+      "size": 124
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "02b6bc1f6ca84cc17cbe3722755106a0f57a3174582091383b206fa30ada0f19",
+      "from": "20261218T1300Z",
+      "name": "fiji-west.1m.from-02b6bc1f6ca8.patch",
+      "sha256": "49c946e4e47cfa9515b0f9aa51eb086101644d1ffe260fa7772f728ecf70dd73",
+      "size": 41568
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "fac2d39a7685d5ab853470e59ebfc534cd8f93f12811ad918dccd696fc4486a3",
+      "from": "20261218T2100Z",
+      "name": "fiji-west.route.from-fac2d39a7685.patch",
+      "sha256": "87790640ca114e2a0852bbabe89e53f1322c9f566e3a8930a9c819bbee5651b0",
+      "size": 1960
+     },
+     {
+      "base_sha256": "321716a00e99a0c1e64ded39c0d245080027570b670100edc55f23e66a5c0e3b",
+      "from": "20261218T1300Z",
+      "name": "fiji-west.route.from-321716a00e99.patch",
+      "sha256": "616bc26db8f3e53f46db2be936b4181d8ce0461bfaa7e691928fcb960e4f6e8a",
+      "size": 1960
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "b37c846b8fc2ebd256c13ce4c3b4ebe17392be14cb6d4e66120b0990d88d43e4",
+      "from": "20261218T2100Z",
+      "name": "fiji-west.search.from-b37c846b8fc2.patch",
+      "sha256": "c710314e4d324c991d33d0a067e1392e6e973b5d838f90e07508a2140113e687",
+      "size": 606
+     },
+     {
+      "base_sha256": "1259ea2ac71230b0fbf82794b3937d1a6f91adffdbac006fb8968a020baea174",
+      "from": "20261218T1300Z",
+      "name": "fiji-west.search.from-1259ea2ac712.patch",
+      "sha256": "685b7811fd0e524a1129f1e98fd230769a2f81bc186e206f009a34d8b0da3148",
+      "size": 606
+     }
+    ]
+   },
+   "region": "fiji-west",
+   "release": "data-2026-12-19-r50536642844",
+   "sequenceNumber": 125077,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-19T20:00:00Z"
+  }
+ ],
+ "day": "20261219",
+ "epoch": "ad7c7d53883f15a3",
+ "region": "fiji-west",
+ "schema": 1
+}
