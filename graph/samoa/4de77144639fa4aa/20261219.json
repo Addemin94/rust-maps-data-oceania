@@ -1,0 +1,120 @@
+{
+ "builds": [
+  {
+   "build": "20261219T2000Z",
+   "built": "2026-12-19T20:40:15Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "samoa.1m.hxb",
+      "sha256": "c45a575cad4f1c4e361bb801b4596928ca9a69aa6fa9519e4bb6145814792f56",
+      "size": 932934
+     },
+     {
+      "name": "samoa.route",
+      "sha256": "2ee326a4b26f8b2903a96836014a5ef584aa1aed7f5e21068b2f29ed24a493ce",
+      "size": 156624
+     },
+     {
+      "name": "samoa.areas",
+      "sha256": "fdc2e35971db142a1ed09cbf9dad255045f4d4de2764f026940525941fec0e52",
+      "size": 1111
+     },
+     {
+      "name": "samoa.search",
+      "sha256": "567f8e89ea0593a998a448493ea6a639d2bd0184a93368cf3b7685549c7fd36e",
+      "size": 295467
+     },
+     {
+      "name": "samoa.coverage.geojson",
+      "sha256": "274d66eb3d04f1d4316d7d46316b93d62ffecfc293f0b0dcdd3209389db6a74c",
+      "size": 574
+     }
+    ],
+    "name": "samoa.tar.zst",
+    "sha256": "b3967ca96192cc488a08375c1cfe5f905ae7c605b99c9bdb53110aba5802ecc4",
+    "size": 1203536
+   },
+   "epoch": "4de77144639fa4aa",
+   "epoch_started": "2026-12-18T12:47:33Z",
+   "files": {
+    "areas": {
+     "name": "samoa.areas",
+     "sha256": "fdc2e35971db142a1ed09cbf9dad255045f4d4de2764f026940525941fec0e52",
+     "size": 1111
+    },
+    "hxb": {
+     "name": "samoa.1m.hxb",
+     "sha256": "c45a575cad4f1c4e361bb801b4596928ca9a69aa6fa9519e4bb6145814792f56",
+     "size": 932934
+    },
+    "route": {
+     "name": "samoa.route",
+     "sha256": "2ee326a4b26f8b2903a96836014a5ef584aa1aed7f5e21068b2f29ed24a493ce",
+     "size": 156624
+    },
+    "search": {
+     "name": "samoa.search",
+     "sha256": "567f8e89ea0593a998a448493ea6a639d2bd0184a93368cf3b7685549c7fd36e",
+     "size": 295467
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "050269e47d85ba23bb91919ca85bcf330ea055f427b10a6b534f278a4c1ab820",
+      "from": "20261218T1300Z",
+      "name": "samoa.areas.from-050269e47d85.patch",
+      "sha256": "1991ce02cc8550a88598d9d3242aa6734d2805d90f9393d84427988607f23daf",
+      "size": 121
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "b85ada867e541357b95fc7fa474db437b21336368caf697168bf40005148f925",
+      "from": "20261218T1300Z",
+      "name": "samoa.1m.from-b85ada867e54.patch",
+      "sha256": "df4f72a03dcaaaa4d469104aa14ce724340d6000afc68eb584d3e67cfcf3a648",
+      "size": 31911
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "3cc4e4a329e7e3aed225aeaaafe3a294f69c4afbfbabb83bee23e1c544e05611",
+      "from": "20261218T2100Z",
+      "name": "samoa.route.from-3cc4e4a329e7.patch",
+      "sha256": "4de17b4429143c7287427f3c7318017c58a274956110dde856f4504183b5a065",
+      "size": 1650
+     },
+     {
+      "base_sha256": "64bcc276255cbd7a09d4daecafa32e9bebd25cfc9f3761f3974ae562c48d58f9",
+      "from": "20261218T1300Z",
+      "name": "samoa.route.from-64bcc276255c.patch",
+      "sha256": "af6c15fd61023fe6aaaab64d40ab71d99b85d3b94f4e79297e380e6e16db97d4",
+      "size": 1650
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "112da379227d679637c7f4f9b64c4faa4d7b7f34358452ab6be1f07b624d58c6",
+      "from": "20261218T1300Z",
+      "name": "samoa.search.from-112da379227d.patch",
+      "sha256": "6fe153fbe8781bf9e379dd38052babe6a79e6628d95ceccab2557ca604bcb684",
+      "size": 591
+     }
+    ]
+   },
+   "region": "samoa",
+   "release": "data-2026-12-19-r50536642844",
+   "sequenceNumber": 125077,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-19T20:00:00Z"
+  }
+ ],
+ "day": "20261219",
+ "epoch": "4de77144639fa4aa",
+ "region": "samoa",
+ "schema": 1
+}
