@@ -1,0 +1,113 @@
+{
+ "builds": [
+  {
+   "build": "20261220T1900Z",
+   "built": "2026-12-20T19:30:33Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "kiribati-west.1m.hxb",
+      "sha256": "e9571473f9bfcf2ff2ac3b4c8dabf185a30c235f3e5cdebc28303187838d90cf",
+      "size": 458035
+     },
+     {
+      "name": "kiribati-west.route",
+      "sha256": "4b5fdb74351dff73e27bc0097e18d3346a19e58a842d280c1a944469cf8793f8",
+      "size": 30024
+     },
+     {
+      "name": "kiribati-west.areas",
+      "sha256": "1196fd71d38c416edd200f62ed7a8ab0b4c75b067552405209ca88fe525b7b05",
+      "size": 1564
+     },
+     {
+      "name": "kiribati-west.search",
+      "sha256": "86cfd273c63824f307325faeed692656223977464dc0179daf8439efebd4da46",
+      "size": 68935
+     },
+     {
+      "name": "kiribati-west.coverage.geojson",
+      "sha256": "75d1306641438cc973633931c5a778f428646784ab62577bff8ca7dc3e474230",
+      "size": 641
+     }
+    ],
+    "name": "kiribati-west.tar.zst",
+    "sha256": "ffa34c05adb686983e2f90592e21644356183fce64eff9e45af0b4fa20fb58e1",
+    "size": 514761
+   },
+   "epoch": "d769ac4ff03e43f7",
+   "epoch_started": "2026-12-18T12:33:30Z",
+   "files": {
+    "areas": {
+     "name": "kiribati-west.areas",
+     "sha256": "1196fd71d38c416edd200f62ed7a8ab0b4c75b067552405209ca88fe525b7b05",
+     "size": 1564
+    },
+    "hxb": {
+     "name": "kiribati-west.1m.hxb",
+     "sha256": "e9571473f9bfcf2ff2ac3b4c8dabf185a30c235f3e5cdebc28303187838d90cf",
+     "size": 458035
+    },
+    "route": {
+     "name": "kiribati-west.route",
+     "sha256": "4b5fdb74351dff73e27bc0097e18d3346a19e58a842d280c1a944469cf8793f8",
+     "size": 30024
+    },
+    "search": {
+     "name": "kiribati-west.search",
+     "sha256": "86cfd273c63824f307325faeed692656223977464dc0179daf8439efebd4da46",
+     "size": 68935
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "087e23f23b01f09f6ac7a1699a2eeb0ec35855286eee092bba4795b998181189",
+      "from": "20261219T2000Z",
+      "name": "kiribati-west.areas.from-087e23f23b01.patch",
+      "sha256": "5b3d1e28281bfdcffc37c8457096d19f75170875fddef81d1a6dbcd074b19837",
+      "size": 121
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "c782b1dd870552d4e2be92081e8ed5025c83715f679b6eeff643df1934d9679f",
+      "from": "20261219T2000Z",
+      "name": "kiribati-west.1m.from-c782b1dd8705.patch",
+      "sha256": "509637aac74b92b207225d7f1ca6afbc42189e4ac0fe782191c53bef3a87725f",
+      "size": 22776
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "3dcb8d3db339765c368e30fa731439c27da6566c4b87c67092829e7f2290b201",
+      "from": "20261219T2000Z",
+      "name": "kiribati-west.route.from-3dcb8d3db339.patch",
+      "sha256": "9c680ff666585adb3ef35b4dfa0ab6d9e162f32e8cba78f7e57fadf38e1ec308",
+      "size": 1460
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "167250a2bd7a650586b89e5661253df60158f95aa4af111c1183851f7c529893",
+      "from": "20261219T2000Z",
+      "name": "kiribati-west.search.from-167250a2bd7a.patch",
+      "sha256": "78d6655479749c241476fd8adb3d03c8b29560b26ca863efd7fa435d44f4e3da",
+      "size": 680
+     }
+    ]
+   },
+   "region": "kiribati-west",
+   "release": "data-2026-12-20-r50669074013",
+   "sequenceNumber": 125100,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-20T19:00:00Z"
+  }
+ ],
+ "day": "20261220",
+ "epoch": "d769ac4ff03e43f7",
+ "region": "kiribati-west",
+ "schema": 1
+}
