@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:12:31Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "guam.1m.hxb",
+      "sha256": "2eaf00ac8f5244b22ef7d9d5d5f191de6fdcf344afb418579feaae5c7a88c229",
+      "size": 751563
+     },
+     {
+      "name": "guam.route",
+      "sha256": "e06e7ce75009f0083952789ce4791264bee6dc88f80004963ee97f039800906a",
+      "size": 302344
+     },
+     {
+      "name": "guam.areas",
+      "sha256": "25f5b6e4298e2210787f9719352359f5515ca35ec9fd88230f638108f46d8a07",
+      "size": 1387
+     },
+     {
+      "name": "guam.search",
+      "sha256": "3cd1f47caf8cafc43d1131c5030e801b8931f5a37a5ae586cd000fce86132601",
+      "size": 370638
+     },
+     {
+      "name": "guam.coverage.geojson",
+      "sha256": "2aa591c5dc6077fe813b765fc0c29ad60b3e7b401c99617fda31a343d9db4154",
+      "size": 556
+     }
+    ],
+    "name": "guam.tar.zst",
+    "sha256": "7addd1dfdd3842cbec47e30f7cb7a4a784d1b16d1ac31e41044b884d8a4f4a3e",
+    "size": 1164901
+   },
+   "epoch": "a7bd2f999a74f5ff",
+   "epoch_started": "2026-12-18T12:30:02Z",
+   "files": {
+    "areas": {
+     "name": "guam.areas",
+     "sha256": "25f5b6e4298e2210787f9719352359f5515ca35ec9fd88230f638108f46d8a07",
+     "size": 1387
+    },
+    "hxb": {
+     "logical_sha256": "73e0f741c6ac4fb65909ba0ed675e6352163623bcd7b7d672e97add8e3e79465",
+     "name": "guam.1m.hxb",
+     "sha256": "2eaf00ac8f5244b22ef7d9d5d5f191de6fdcf344afb418579feaae5c7a88c229",
+     "size": 751563
+    },
+    "route": {
+     "name": "guam.route",
+     "sha256": "e06e7ce75009f0083952789ce4791264bee6dc88f80004963ee97f039800906a",
+     "size": 302344
+    },
+    "search": {
+     "name": "guam.search",
+     "sha256": "3cd1f47caf8cafc43d1131c5030e801b8931f5a37a5ae586cd000fce86132601",
+     "size": 370638
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "25f5b6e4298e2210787f9719352359f5515ca35ec9fd88230f638108f46d8a07",
+      "from": "20261220T1900Z",
+      "name": "guam.areas.from-25f5b6e4298e.patch",
+      "sha256": "5c9e9533296df6d6ee7e336f9979f272bdb3436b848a84a0a745c0ef535d057b",
+      "size": 107
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "2eaf00ac8f5244b22ef7d9d5d5f191de6fdcf344afb418579feaae5c7a88c229",
+      "from": "20261220T1900Z",
+      "name": "guam.1m.from-2eaf00ac8f52.patch",
+      "sha256": "9478a9c954abfec2d5c9e9a73b72f376d56eb0089ed52b226e485bb5fc80f1eb",
+      "size": 1002
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "71178a34908c15b20cfe5a21cffb3eb421b255e23377d363415d99c1b5fa0556",
+      "from": "20261220T1900Z",
+      "name": "guam.route.from-71178a34908c.patch",
+      "sha256": "f614361cc3a51e074dfe0c67df0a824b512ca92bbe7ea69eb1535b92a5b1cacc",
+      "size": 1672
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "3cd1f47caf8cafc43d1131c5030e801b8931f5a37a5ae586cd000fce86132601",
+      "from": "20261220T1900Z",
+      "name": "guam.search.from-3cd1f47caf8c.patch",
+      "sha256": "05d8b1d29b7cd17d0f58ac02622d7164876feca0ea7de40f0950fda458cf7a79",
+      "size": 600
+     }
+    ]
+   },
+   "region": "guam",
+   "release": "data-2026-12-21-r50876605970",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "a7bd2f999a74f5ff",
+ "region": "guam",
+ "schema": 1
+}
