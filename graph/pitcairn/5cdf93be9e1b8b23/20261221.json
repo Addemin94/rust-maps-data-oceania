@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:16:32Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "pitcairn.1m.hxb",
+      "sha256": "6f958c2e7b507a4d5cbc25243264ccad4eb6c2b83684a7a611db127bead7a3e8",
+      "size": 49841
+     },
+     {
+      "name": "pitcairn.route",
+      "sha256": "4c42b76072f4bfbacd0d6cd3416134fe61b36bf7d9c5f9120c3d05a9746568d3",
+      "size": 3592
+     },
+     {
+      "name": "pitcairn.areas",
+      "sha256": "ff9f6aec95b2e1efe9d576cb08e66d7159f38a7f49de70ccd2b85e2b228fbde9",
+      "size": 189
+     },
+     {
+      "name": "pitcairn.search",
+      "sha256": "6ce121f917ef844c5658120b34d73a2a5eb90062f12ff6a5ec8914f21059e13e",
+      "size": 8440
+     },
+     {
+      "name": "pitcairn.coverage.geojson",
+      "sha256": "e6788a37061c4527a2dbff712e1a9e015bec7732f2968d024e2df320a29c0441",
+      "size": 2131
+     }
+    ],
+    "name": "pitcairn.tar.zst",
+    "sha256": "2dfe9667c62485dbf703e23335aefce267d5fb0a265b2f1d4cff02aa51aed639",
+    "size": 54471
+   },
+   "epoch": "5cdf93be9e1b8b23",
+   "epoch_started": "2026-12-18T12:47:07Z",
+   "files": {
+    "areas": {
+     "name": "pitcairn.areas",
+     "sha256": "ff9f6aec95b2e1efe9d576cb08e66d7159f38a7f49de70ccd2b85e2b228fbde9",
+     "size": 189
+    },
+    "hxb": {
+     "logical_sha256": "b11bec7f49b5f71d9c4cb8389ac024cf527de3f4a28dd620b181763c15bc1f6b",
+     "name": "pitcairn.1m.hxb",
+     "sha256": "6f958c2e7b507a4d5cbc25243264ccad4eb6c2b83684a7a611db127bead7a3e8",
+     "size": 49841
+    },
+    "route": {
+     "name": "pitcairn.route",
+     "sha256": "4c42b76072f4bfbacd0d6cd3416134fe61b36bf7d9c5f9120c3d05a9746568d3",
+     "size": 3592
+    },
+    "search": {
+     "name": "pitcairn.search",
+     "sha256": "6ce121f917ef844c5658120b34d73a2a5eb90062f12ff6a5ec8914f21059e13e",
+     "size": 8440
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "ff9f6aec95b2e1efe9d576cb08e66d7159f38a7f49de70ccd2b85e2b228fbde9",
+      "from": "20261220T1900Z",
+      "name": "pitcairn.areas.from-ff9f6aec95b2.patch",
+      "sha256": "b4b05a7aeb46dee1c22c5d8c148d8698f6b087b815ec688770e0514e17b7c0a7",
+      "size": 106
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "6f958c2e7b507a4d5cbc25243264ccad4eb6c2b83684a7a611db127bead7a3e8",
+      "from": "20261220T1900Z",
+      "name": "pitcairn.1m.from-6f958c2e7b50.patch",
+      "sha256": "3000559d98fae0a109afad5db231bd211e91ed2c819cd50305e12e84b9220793",
+      "size": 1002
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "3061ea345c18489892b33d33f1ba699085082e6aa69c6a89d25aed38960b9212",
+      "from": "20261220T1900Z",
+      "name": "pitcairn.route.from-3061ea345c18.patch",
+      "sha256": "de320dc1b19f2cb7434a33b1db5ae33d7924fbd661d136ceb1b66297af3aae09",
+      "size": 1289
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "6ce121f917ef844c5658120b34d73a2a5eb90062f12ff6a5ec8914f21059e13e",
+      "from": "20261220T1900Z",
+      "name": "pitcairn.search.from-6ce121f917ef.patch",
+      "sha256": "6bd145e901775e2fccdf82dcf5e8f9259141920cb202ae3b510a3be55c184295",
+      "size": 579
+     }
+    ]
+   },
+   "region": "pitcairn",
+   "release": "data-2026-12-21-r50876605970",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "5cdf93be9e1b8b23",
+ "region": "pitcairn",
+ "schema": 1
+}
