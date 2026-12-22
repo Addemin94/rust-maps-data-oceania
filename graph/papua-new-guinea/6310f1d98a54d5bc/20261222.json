@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261222T2100Z",
+   "built": "2026-12-22T21:33:31Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "papua-new-guinea.1m.hxb",
+      "sha256": "c9d8b97b6f0712fc01f463585bc86b4b52e190e19187b5de0d8bdfd58a5769eb",
+      "size": 16064864
+     },
+     {
+      "name": "papua-new-guinea.route",
+      "sha256": "fc152a49c276a883d3862280a67b5b57d57564d95fb970bf088a177d4396b5aa",
+      "size": 2198480
+     },
+     {
+      "name": "papua-new-guinea.areas",
+      "sha256": "85865ec160d92d66b6f42f9a3ac93f8e534e20c71f767d57efe9ea315bba34ff",
+      "size": 19064
+     },
+     {
+      "name": "papua-new-guinea.search",
+      "sha256": "d27df331bf47f77bacb0239f12c20c5010b56f8e973573377de2fe3b9bbf6101",
+      "size": 2423746
+     },
+     {
+      "name": "papua-new-guinea.coverage.geojson",
+      "sha256": "70c6643a1b792247afd6e252783a30a89e69126266151dc8ece06c0620184a6e",
+      "size": 6950
+     }
+    ],
+    "name": "papua-new-guinea.tar.zst",
+    "sha256": "4b173084980f4e8735b26f1f51ff336cf7fa827686e0e2d3e34d268420ea9636",
+    "size": 18718429
+   },
+   "epoch": "6310f1d98a54d5bc",
+   "epoch_started": "2026-12-18T12:44:14Z",
+   "files": {
+    "areas": {
+     "name": "papua-new-guinea.areas",
+     "sha256": "85865ec160d92d66b6f42f9a3ac93f8e534e20c71f767d57efe9ea315bba34ff",
+     "size": 19064
+    },
+    "hxb": {
+     "logical_sha256": "abe483e89de2fe7248979956d56e914be3f1f9c0fc8f81414c2309153f9942ec",
+     "name": "papua-new-guinea.1m.hxb",
+     "sha256": "c9d8b97b6f0712fc01f463585bc86b4b52e190e19187b5de0d8bdfd58a5769eb",
+     "size": 16064864
+    },
+    "route": {
+     "name": "papua-new-guinea.route",
+     "sha256": "fc152a49c276a883d3862280a67b5b57d57564d95fb970bf088a177d4396b5aa",
+     "size": 2198480
+    },
+    "search": {
+     "name": "papua-new-guinea.search",
+     "sha256": "d27df331bf47f77bacb0239f12c20c5010b56f8e973573377de2fe3b9bbf6101",
+     "size": 2423746
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "005974f248c30d1237c26042776aa3d86bc2b90ab9f0519d23d7b91ece1ff860",
+      "from": "20261221T1900Z",
+      "name": "papua-new-guinea.areas.from-005974f248c3.patch",
+      "sha256": "8faa8117f60c95c9a058fb498834442a42521470d219563713e6b7c406ccc21b",
+      "size": 125
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "d757c67cab4da7673db551572303ee4f25a9b378860c9f468a44a19c8860d306",
+      "from": "20261221T1900Z",
+      "name": "papua-new-guinea.1m.from-d757c67cab4d.patch",
+      "sha256": "bfd35981b54b745b162c72f3369fa900acacedb979162247fac4930795e26a2e",
+      "size": 281394
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "fdd15fb5a32c088dd6c2abe394a1f2bc0d9cf1206dddc378a336c42db6e392e7",
+      "from": "20261221T1900Z",
+      "name": "papua-new-guinea.route.from-fdd15fb5a32c.patch",
+      "sha256": "817746b84924194bb2c9d823ffb1a191081944d4ba9544d295b7bf248dc792b5",
+      "size": 2614
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "5b260619136de69f55dccf9fec0b3000dfc4eb07a2f1fb52d62e6967e4f75864",
+      "from": "20261221T1900Z",
+      "name": "papua-new-guinea.search.from-5b260619136d.patch",
+      "sha256": "ade3518bcd33095c7bf08d4357612d12afe8f7eec25af8406539ce7893eadf36",
+      "size": 751
+     }
+    ]
+   },
+   "region": "papua-new-guinea",
+   "release": "data-2026-12-22-r51175124045",
+   "sequenceNumber": 125150,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T21:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "6310f1d98a54d5bc",
+ "region": "papua-new-guinea",
+ "schema": 1
+}
