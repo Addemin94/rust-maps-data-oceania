@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261222T2100Z",
+   "built": "2026-12-22T21:36:29Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "solomon-islands.1m.hxb",
+      "sha256": "984ae43bbce91bf43dc86838f482a9a80274b70b27d74798cf371070b813cbcc",
+      "size": 3606241
+     },
+     {
+      "name": "solomon-islands.route",
+      "sha256": "a97118894ccd5fcebbb69019bf90b97a9361dfbc02e66fd62ef75762fc47055d",
+      "size": 239008
+     },
+     {
+      "name": "solomon-islands.areas",
+      "sha256": "d009f0d045d212f2d65515ed654c0c8f9a64b042b5724743e5965af2472a6ea4",
+      "size": 10278
+     },
+     {
+      "name": "solomon-islands.search",
+      "sha256": "13281bce2f1186e20dcdb7d24113cfce024eafc4a246e6d8658c951ee63fd42f",
+      "size": 194200
+     },
+     {
+      "name": "solomon-islands.coverage.geojson",
+      "sha256": "388c0aa0d9b7c036da5a2b0a6ce752411751f28855d46a33575a66539b00ef7a",
+      "size": 852
+     }
+    ],
+    "name": "solomon-islands.tar.zst",
+    "sha256": "15113527892f0e8885950fdd0a61c6ef2c0197a9d3f4f3c0c744f07eb2a54607",
+    "size": 3890333
+   },
+   "epoch": "2b8040b6ff8c4391",
+   "epoch_started": "2026-12-18T12:49:40Z",
+   "files": {
+    "areas": {
+     "name": "solomon-islands.areas",
+     "sha256": "d009f0d045d212f2d65515ed654c0c8f9a64b042b5724743e5965af2472a6ea4",
+     "size": 10278
+    },
+    "hxb": {
+     "logical_sha256": "de894958b2f0304cbbecb4f917649d67a3b8f17e2ed5ae756efad8a4ec12ffef",
+     "name": "solomon-islands.1m.hxb",
+     "sha256": "984ae43bbce91bf43dc86838f482a9a80274b70b27d74798cf371070b813cbcc",
+     "size": 3606241
+    },
+    "route": {
+     "name": "solomon-islands.route",
+     "sha256": "a97118894ccd5fcebbb69019bf90b97a9361dfbc02e66fd62ef75762fc47055d",
+     "size": 239008
+    },
+    "search": {
+     "name": "solomon-islands.search",
+     "sha256": "13281bce2f1186e20dcdb7d24113cfce024eafc4a246e6d8658c951ee63fd42f",
+     "size": 194200
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "084538e5e60307365b333ed31d40acbaf2a29c151ab7ed013ef55252be25fd02",
+      "from": "20261221T1900Z",
+      "name": "solomon-islands.areas.from-084538e5e603.patch",
+      "sha256": "b095528af0ac94010f2866ec5b697f63c47cf56e7bac80bed2d31bd11523955a",
+      "size": 128
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "25a55fdf237f89573b22a158be6b31ea783e460227bfd857d3b67bd03680482a",
+      "from": "20261221T1900Z",
+      "name": "solomon-islands.1m.from-25a55fdf237f.patch",
+      "sha256": "b7319946de165853f2e17325c880e39794379763e42bfb7a285434b6e1d9d377",
+      "size": 112922
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "362edc0d51df9593708b46edf5a56f999a8b3e82842c93e59cac14e2a8c52698",
+      "from": "20261221T1900Z",
+      "name": "solomon-islands.route.from-362edc0d51df.patch",
+      "sha256": "5bf48342efefc8937dfe3a2bf830f931c8fed85f9fb93a3bebd53c23bb270ef3",
+      "size": 1672
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "4c7b8456243d0890b129c23c3426ac12ce9ed1694c77c7277cbf5ac3988cda08",
+      "from": "20261221T1900Z",
+      "name": "solomon-islands.search.from-4c7b8456243d.patch",
+      "sha256": "17d04e9d5b97f2f5e44b284c09660ca5eebe09776efd9bb47c61430111767ae0",
+      "size": 609
+     }
+    ]
+   },
+   "region": "solomon-islands",
+   "release": "data-2026-12-22-r51175124045",
+   "sequenceNumber": 125150,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T21:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "2b8040b6ff8c4391",
+ "region": "solomon-islands",
+ "schema": 1
+}
