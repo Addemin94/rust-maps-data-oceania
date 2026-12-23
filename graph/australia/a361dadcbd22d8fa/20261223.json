@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261223T2100Z",
+   "built": "2026-12-23T21:44:27Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "australia.1m.hxb",
+      "sha256": "66b408d56a7d65984f010aa18c67750902240b1b47668c18daeffb01cbdb92f1",
+      "size": 276127202
+     },
+     {
+      "name": "australia.route",
+      "sha256": "74895e309993aba04e46ecae4d4f8aa5e28871c26b806d3b8771860e3b536060",
+      "size": 133749344
+     },
+     {
+      "name": "australia.areas",
+      "sha256": "48f15e48dba8ff054a0f9132e520fc2b03494c2e7a23a9e730be2004806481a6",
+      "size": 1238473
+     },
+     {
+      "name": "australia.search",
+      "sha256": "e12f757aad34fbb92da97143ceff9d5a32fc06c50a755172f6d924f800af8efe",
+      "size": 116338066
+     },
+     {
+      "name": "australia.coverage.geojson",
+      "sha256": "255ce55b4aea0d9fb5a36f93d6f2a4e56d180c0ad80106fe18f2bb3dc6cc1811",
+      "size": 882
+     }
+    ],
+    "name": "australia.tar.zst",
+    "sha256": "69b655d851cdd07a1d8fedfc77cca861ce89831d81c1152c9c8e4f45d90a904d",
+    "size": 428740915
+   },
+   "epoch": "a361dadcbd22d8fa",
+   "epoch_started": "2026-12-18T12:25:11Z",
+   "files": {
+    "areas": {
+     "name": "australia.areas",
+     "sha256": "48f15e48dba8ff054a0f9132e520fc2b03494c2e7a23a9e730be2004806481a6",
+     "size": 1238473
+    },
+    "hxb": {
+     "logical_sha256": "bf558600d089bb67d8922da3a46aa2b7c2162b6fb53916dda055687e242b5685",
+     "name": "australia.1m.hxb",
+     "sha256": "66b408d56a7d65984f010aa18c67750902240b1b47668c18daeffb01cbdb92f1",
+     "size": 276127202
+    },
+    "route": {
+     "name": "australia.route",
+     "sha256": "74895e309993aba04e46ecae4d4f8aa5e28871c26b806d3b8771860e3b536060",
+     "size": 133749344
+    },
+    "search": {
+     "name": "australia.search",
+     "sha256": "e12f757aad34fbb92da97143ceff9d5a32fc06c50a755172f6d924f800af8efe",
+     "size": 116338066
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "5b4fe480377af10ca1df6c82736ff48779075fdb84d02c0c065dd11c5b031205",
+      "from": "20261222T2100Z",
+      "name": "australia.areas.from-5b4fe480377a.patch",
+      "sha256": "0e07701fe3241357d8bfe1935406f2310d59677781554552e094e717e412d69b",
+      "size": 26978
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "aeafcdb8a8a11e9c48e0a704c13bd8df327337026b27b15e56d55df706f52ea1",
+      "from": "20261222T2100Z",
+      "name": "australia.1m.from-aeafcdb8a8a1.patch",
+      "sha256": "d4a3b7c40b3b9f05ea8d025cbaabc1b9a36d9296ab5cebbb35e33bcf9d705387",
+      "size": 11197085
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "7d90f8249a419dc0afa2dcd95b44f31ece19d2e0122dd6a12964e19cdc101546",
+      "from": "20261222T2100Z",
+      "name": "australia.route.from-7d90f8249a41.patch",
+      "sha256": "01ac6d365ea38f49faabe8527f3575a1f97aa79d129eedb60b01dc161dc17cb2",
+      "size": 5790434
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "fdf9a9472e55156cd4d3a505c21080b7aaa04bfd5d006b52e8665310c0650179",
+      "from": "20261222T2100Z",
+      "name": "australia.search.from-fdf9a9472e55.patch",
+      "sha256": "f668c5d6bee03f46b828a5cfe0ef43dbaba12c7cdf78479c6cbe66a953def892",
+      "size": 30643
+     }
+    ]
+   },
+   "region": "australia",
+   "release": "data-2026-12-23-r51444025567",
+   "sequenceNumber": 125174,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-23T21:00:00Z"
+  }
+ ],
+ "day": "20261223",
+ "epoch": "a361dadcbd22d8fa",
+ "region": "australia",
+ "schema": 1
+}
