@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261223T2100Z",
+   "built": "2026-12-23T21:45:19Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "northern-mariana-islands.1m.hxb",
+      "sha256": "bce44e041f2973ac6dca9f719436a63c64318db07166e980c501b0892c189ca6",
+      "size": 409259
+     },
+     {
+      "name": "northern-mariana-islands.route",
+      "sha256": "120d05ee56f2cad95a4cffcfe5bdac9003b0cc422bff8dc6ae6234262ad1cd8a",
+      "size": 84816
+     },
+     {
+      "name": "northern-mariana-islands.areas",
+      "sha256": "7b00fb91689e3c6f224f1ddc4d29a78a4b94339ead4c7678caa5f46ca797ce3c",
+      "size": 783
+     },
+     {
+      "name": "northern-mariana-islands.search",
+      "sha256": "91bd218f22ff9eed60981a15d3c26e91455ce1df9f34652e929dfd7fd9644612",
+      "size": 112031
+     },
+     {
+      "name": "northern-mariana-islands.coverage.geojson",
+      "sha256": "3935d2bf146353dc907a1aed7aa111e960b1a433ab74ed0ddde3755544216556",
+      "size": 617
+     }
+    ],
+    "name": "northern-mariana-islands.tar.zst",
+    "sha256": "f52e21a1899ce1015f21dbed6d5d22e861c73e072daf0ebc00bb63d0fec9d704",
+    "size": 528860
+   },
+   "epoch": "d6ecab07e655ec88",
+   "epoch_started": "2026-12-18T12:41:25Z",
+   "files": {
+    "areas": {
+     "name": "northern-mariana-islands.areas",
+     "sha256": "7b00fb91689e3c6f224f1ddc4d29a78a4b94339ead4c7678caa5f46ca797ce3c",
+     "size": 783
+    },
+    "hxb": {
+     "logical_sha256": "e18edd2a2c3b160f80e45d2c4f6656233c75cf31fd8d6c99d4189f78cdcf18a4",
+     "name": "northern-mariana-islands.1m.hxb",
+     "sha256": "bce44e041f2973ac6dca9f719436a63c64318db07166e980c501b0892c189ca6",
+     "size": 409259
+    },
+    "route": {
+     "name": "northern-mariana-islands.route",
+     "sha256": "120d05ee56f2cad95a4cffcfe5bdac9003b0cc422bff8dc6ae6234262ad1cd8a",
+     "size": 84816
+    },
+    "search": {
+     "name": "northern-mariana-islands.search",
+     "sha256": "91bd218f22ff9eed60981a15d3c26e91455ce1df9f34652e929dfd7fd9644612",
+     "size": 112031
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "7b00fb91689e3c6f224f1ddc4d29a78a4b94339ead4c7678caa5f46ca797ce3c",
+      "from": "20261222T2100Z",
+      "name": "northern-mariana-islands.areas.from-7b00fb91689e.patch",
+      "sha256": "2225dee6b05e9009c45a969af149b27f9409e6f74717b9594c7515cc2f129878",
+      "size": 107
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "bce44e041f2973ac6dca9f719436a63c64318db07166e980c501b0892c189ca6",
+      "from": "20261222T2100Z",
+      "name": "northern-mariana-islands.1m.from-bce44e041f29.patch",
+      "sha256": "b7effb3561d6dbba2c53bf9da8478212c394c7e95b81a57205c7b01ecfc09ce8",
+      "size": 1002
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "b10360a42eda54efc337a478a12aeeb75c0855e5a0ca58217a095456f863fa1c",
+      "from": "20261222T2100Z",
+      "name": "northern-mariana-islands.route.from-b10360a42eda.patch",
+      "sha256": "e470c47cdc7b46cf2817144684a2179c1422f290bbea4e65f719fffc87133a4f",
+      "size": 1484
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "abe40a747614e9c32a9e6a0eafc9a1f9850195844fdeda8588a828cc1e9c72d6",
+      "from": "20261222T2100Z",
+      "name": "northern-mariana-islands.search.from-abe40a747614.patch",
+      "sha256": "58dadd10729d13860ac9766c58983d71730f11bc3cfeba7594663b1939f5f4fb",
+      "size": 588
+     }
+    ]
+   },
+   "region": "northern-mariana-islands",
+   "release": "data-2026-12-23-r51444025567",
+   "sequenceNumber": 125174,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-23T21:00:00Z"
+  }
+ ],
+ "day": "20261223",
+ "epoch": "d6ecab07e655ec88",
+ "region": "northern-mariana-islands",
+ "schema": 1
+}
