@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261223T2100Z",
+   "built": "2026-12-23T21:43:07Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "tonga.1m.hxb",
+      "sha256": "87457e5601f53ddbb8d776d08a5df45f96c6a1be0d4eedc0efe83ce69c5f5330",
+      "size": 982205
+     },
+     {
+      "name": "tonga.route",
+      "sha256": "f9604756bfe3af1ff3e2d5330b0e7155dcd3d0526555d32091b530f755260a86",
+      "size": 152008
+     },
+     {
+      "name": "tonga.areas",
+      "sha256": "bac156f4ed34242cefe6c9ad7e81e8dc11fe6dfbf2d9f4d2466297b15f703164",
+      "size": 3113
+     },
+     {
+      "name": "tonga.search",
+      "sha256": "66bb0937fcb3bfa3048bb6f16d7756e4652b84b4533a0a24b9b13505ae06a38b",
+      "size": 134294
+     },
+     {
+      "name": "tonga.coverage.geojson",
+      "sha256": "ec5b85618d1969f003ba2e4fb628fbf573b2bae4cb34addd5edac91581ba40bf",
+      "size": 674
+     }
+    ],
+    "name": "tonga.tar.zst",
+    "sha256": "41c7b65dd8c0116f03c5cc1dc87debf671fc8cd022482a92005f309154590b07",
+    "size": 1165232
+   },
+   "epoch": "9c70291736be7f3f",
+   "epoch_started": "2026-12-18T12:53:15Z",
+   "files": {
+    "areas": {
+     "name": "tonga.areas",
+     "sha256": "bac156f4ed34242cefe6c9ad7e81e8dc11fe6dfbf2d9f4d2466297b15f703164",
+     "size": 3113
+    },
+    "hxb": {
+     "logical_sha256": "98e1700c6142a61929c987683dcb63e5ab05a1742e1d995a15f0c3cde4906772",
+     "name": "tonga.1m.hxb",
+     "sha256": "87457e5601f53ddbb8d776d08a5df45f96c6a1be0d4eedc0efe83ce69c5f5330",
+     "size": 982205
+    },
+    "route": {
+     "name": "tonga.route",
+     "sha256": "f9604756bfe3af1ff3e2d5330b0e7155dcd3d0526555d32091b530f755260a86",
+     "size": 152008
+    },
+    "search": {
+     "name": "tonga.search",
+     "sha256": "66bb0937fcb3bfa3048bb6f16d7756e4652b84b4533a0a24b9b13505ae06a38b",
+     "size": 134294
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "bac156f4ed34242cefe6c9ad7e81e8dc11fe6dfbf2d9f4d2466297b15f703164",
+      "from": "20261222T2100Z",
+      "name": "tonga.areas.from-bac156f4ed34.patch",
+      "sha256": "c48881d929415aa465caa3784b10530cb931bb5752076a26cc490ef367f47f41",
+      "size": 107
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "87457e5601f53ddbb8d776d08a5df45f96c6a1be0d4eedc0efe83ce69c5f5330",
+      "from": "20261222T2100Z",
+      "name": "tonga.1m.from-87457e5601f5.patch",
+      "sha256": "4abdc30e195e23d879bb857941a2595d80e327b641d331f5d645f388d8fc5e21",
+      "size": 1002
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "ddd4e54afce07e4475174ef2b047d14803a91aff427f235df1b6461b30334a70",
+      "from": "20261222T2100Z",
+      "name": "tonga.route.from-ddd4e54afce0.patch",
+      "sha256": "f66c6e1f4380eb4f63a4177914d2c13324b42a994d496c2fd0be316c02813217",
+      "size": 1668
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "ab3ebb0a37177314f607fecaf20f6828b73ec42c1ef39030b6aa98a013b3d8f2",
+      "from": "20261222T2100Z",
+      "name": "tonga.search.from-ab3ebb0a3717.patch",
+      "sha256": "d5825708aab2713dff6af122a1d21e3ef9dc1eae15fe5cb82c643eb0ef4d1c44",
+      "size": 591
+     }
+    ]
+   },
+   "region": "tonga",
+   "release": "data-2026-12-23-r51444025567",
+   "sequenceNumber": 125174,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-23T21:00:00Z"
+  }
+ ],
+ "day": "20261223",
+ "epoch": "9c70291736be7f3f",
+ "region": "tonga",
+ "schema": 1
+}
