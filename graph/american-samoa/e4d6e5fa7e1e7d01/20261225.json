@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261225T2100Z",
+   "built": "2026-12-25T21:45:19Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "american-samoa.1m.hxb",
+      "sha256": "3db270813309adcdc31ecf1cb4d6a3330db19d2930c05030f4bf69b3e76a4cef",
+      "size": 377596
+     },
+     {
+      "name": "american-samoa.route",
+      "sha256": "5bc4a1353d02c1519a563636672d5e56ff1c6b44f7a5ebaa1a1592035b198766",
+      "size": 69064
+     },
+     {
+      "name": "american-samoa.areas",
+      "sha256": "f8d1e60ccbd15c44dc63c418fa9192530a41adc3a9b42a380ca7f24881b309e6",
+      "size": 5616
+     },
+     {
+      "name": "american-samoa.search",
+      "sha256": "984688c589dd8c09495fcdb41d4378e20e82e9e916fe258f2dac98e8094a744c",
+      "size": 62935
+     },
+     {
+      "name": "american-samoa.coverage.geojson",
+      "sha256": "94788e9b8dded0d25c4e88e77ee457404dc35b2da78d1f6f1b7f83ff9bff3415",
+      "size": 619
+     }
+    ],
+    "name": "american-samoa.tar.zst",
+    "sha256": "b027b91c18d72efef8e5dab7dac1f5db7d35974305ab9aedf3a011bb229f1a1b",
+    "size": 460922
+   },
+   "epoch": "e4d6e5fa7e1e7d01",
+   "epoch_started": "2026-12-18T12:14:57Z",
+   "files": {
+    "areas": {
+     "name": "american-samoa.areas",
+     "sha256": "f8d1e60ccbd15c44dc63c418fa9192530a41adc3a9b42a380ca7f24881b309e6",
+     "size": 5616
+    },
+    "hxb": {
+     "logical_sha256": "c68a541b0cfda2a6a19beb90793d288b23a073939ac778acd0514cdf3b9addb8",
+     "name": "american-samoa.1m.hxb",
+     "sha256": "3db270813309adcdc31ecf1cb4d6a3330db19d2930c05030f4bf69b3e76a4cef",
+     "size": 377596
+    },
+    "route": {
+     "name": "american-samoa.route",
+     "sha256": "5bc4a1353d02c1519a563636672d5e56ff1c6b44f7a5ebaa1a1592035b198766",
+     "size": 69064
+    },
+    "search": {
+     "name": "american-samoa.search",
+     "sha256": "984688c589dd8c09495fcdb41d4378e20e82e9e916fe258f2dac98e8094a744c",
+     "size": 62935
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "f8d1e60ccbd15c44dc63c418fa9192530a41adc3a9b42a380ca7f24881b309e6",
+      "from": "20261224T2100Z",
+      "name": "american-samoa.areas.from-f8d1e60ccbd1.patch",
+      "sha256": "e5acbbc100822360df8d9a80b0787ca59eb77436c892441de5010cd0a30a027a",
+      "size": 108
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "3db270813309adcdc31ecf1cb4d6a3330db19d2930c05030f4bf69b3e76a4cef",
+      "from": "20261224T2100Z",
+      "name": "american-samoa.1m.from-3db270813309.patch",
+      "sha256": "3fd5fa0e18ada29408e20077d780a895ceb533ca5603d479fac7b6f4d02e49cb",
+      "size": 1002
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "780d043c2f8281dc2db91f6d5e032a96310aaba909f875975a70680871a7b13f",
+      "from": "20261224T2100Z",
+      "name": "american-samoa.route.from-780d043c2f82.patch",
+      "sha256": "788dbbfc0c09bb90d636cf38f3506c99b7e13ff8bbfc5a4976c781354a34b2cf",
+      "size": 1504
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "984688c589dd8c09495fcdb41d4378e20e82e9e916fe258f2dac98e8094a744c",
+      "from": "20261224T2100Z",
+      "name": "american-samoa.search.from-984688c589dd.patch",
+      "sha256": "d43ffb53b0a4963e5fc2751517ffd86fd1eb4e1b9f47264b6433942a5a57011f",
+      "size": 587
+     }
+    ]
+   },
+   "region": "american-samoa",
+   "release": "data-2026-12-25-r51851847461",
+   "sequenceNumber": 125222,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-25T21:00:00Z"
+  }
+ ],
+ "day": "20261225",
+ "epoch": "e4d6e5fa7e1e7d01",
+ "region": "american-samoa",
+ "schema": 1
+}
