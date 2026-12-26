@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261226T1900Z",
+   "built": "2026-12-26T19:49:32Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "vanuatu.1m.hxb",
+      "sha256": "17c5fa0dd2d253057ea12d6364f61e9a0a5bc8ea558956ce074c539efc157e0c",
+      "size": 1913015
+     },
+     {
+      "name": "vanuatu.route",
+      "sha256": "13e5c52e37a7baad52731a6d2ffef020ee54ab63056bb8312d9849f1b953d3e9",
+      "size": 153976
+     },
+     {
+      "name": "vanuatu.areas",
+      "sha256": "a16e18db0ae8cbf860e50114bfd28a17f6a5c0bd3a37ad560727b3201a13ac72",
+      "size": 576
+     },
+     {
+      "name": "vanuatu.search",
+      "sha256": "e0bc7b5ffadc440dc8a1cbe269e35e1714f272fe9c17d4235d9f23f61b7ee67a",
+      "size": 216641
+     },
+     {
+      "name": "vanuatu.coverage.geojson",
+      "sha256": "531c7a289d59ff9f02833430efa1f21f05fd5b0900ebd4001b9a5b1f08321c00",
+      "size": 595
+     }
+    ],
+    "name": "vanuatu.tar.zst",
+    "sha256": "2ebfe0cc7d685cd6b284cfb8392a7d73f4b2808b73ff93b5ab97f1e4d8599b5f",
+    "size": 2141502
+   },
+   "epoch": "19b18bf855e1e147",
+   "epoch_started": "2026-12-18T12:56:06Z",
+   "files": {
+    "areas": {
+     "name": "vanuatu.areas",
+     "sha256": "a16e18db0ae8cbf860e50114bfd28a17f6a5c0bd3a37ad560727b3201a13ac72",
+     "size": 576
+    },
+    "hxb": {
+     "logical_sha256": "de970375b6e62576c0d12bf63f3fabb4eeb7a2fc8cb0b407a12375784f98828f",
+     "name": "vanuatu.1m.hxb",
+     "sha256": "17c5fa0dd2d253057ea12d6364f61e9a0a5bc8ea558956ce074c539efc157e0c",
+     "size": 1913015
+    },
+    "route": {
+     "name": "vanuatu.route",
+     "sha256": "13e5c52e37a7baad52731a6d2ffef020ee54ab63056bb8312d9849f1b953d3e9",
+     "size": 153976
+    },
+    "search": {
+     "name": "vanuatu.search",
+     "sha256": "e0bc7b5ffadc440dc8a1cbe269e35e1714f272fe9c17d4235d9f23f61b7ee67a",
+     "size": 216641
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "67cfe4d1760ed16591ffa5748a8e315cd6cc5fdead6a45b89e2f0a44d4f7b4e2",
+      "from": "20261225T2100Z",
+      "name": "vanuatu.areas.from-67cfe4d1760e.patch",
+      "sha256": "26a6eeb4c8b079c0981b5d431f0dad208b1676d0334d93c477c87fb7a319aa19",
+      "size": 124
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "c22e106e2bd93d70c9522727ce3859cf7aaad91ea5ac81d8f0979a9edd2af628",
+      "from": "20261225T2100Z",
+      "name": "vanuatu.1m.from-c22e106e2bd9.patch",
+      "sha256": "f530d2f80245e6c497a87625e7a1f7e61129e55af3d3fd0d265c65ee576ddea7",
+      "size": 67188
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "30cbcffea5c7a42e9e810278d3c2ff4e055b0181c6bd2982480f4d23c8a8a805",
+      "from": "20261225T2100Z",
+      "name": "vanuatu.route.from-30cbcffea5c7.patch",
+      "sha256": "276b37ef22023216b4dda593a4fa62dfbda3d568225a52174c9f1fe73951a23d",
+      "size": 4052
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "f798c4585d253a06568a2c133eaf26583ef6318d00029fdb358f2bbad44cdc48",
+      "from": "20261225T2100Z",
+      "name": "vanuatu.search.from-f798c4585d25.patch",
+      "sha256": "27963f3191f4070ee267bbd2c9c9105167ff1ca621311c376f45dd3921a322d2",
+      "size": 607
+     }
+    ]
+   },
+   "region": "vanuatu",
+   "release": "data-2026-12-26-r51999184528",
+   "sequenceNumber": 125244,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-26T19:00:00Z"
+  }
+ ],
+ "day": "20261226",
+ "epoch": "19b18bf855e1e147",
+ "region": "vanuatu",
+ "schema": 1
+}
