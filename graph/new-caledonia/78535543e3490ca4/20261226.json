@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261226T1900Z",
+   "built": "2026-12-26T19:48:43Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "new-caledonia.1m.hxb",
+      "sha256": "74f48881cfe1a627208634a53071d0488e4ae6aa9c836be1004dd8f96b06d72b",
+      "size": 3617031
+     },
+     {
+      "name": "new-caledonia.route",
+      "sha256": "e5cb979f2fbc19cb1584a5c4225906c9905a4513b6d3900045e458ef33cab931",
+      "size": 1185736
+     },
+     {
+      "name": "new-caledonia.areas",
+      "sha256": "b6246754a31ba4bab0dc441f67b74d63ed0054d11872c06d919f99d3260b83b9",
+      "size": 6773
+     },
+     {
+      "name": "new-caledonia.search",
+      "sha256": "5b5cca57ebaf99a2184ac5706b2cd70642defacd76894ccbb603b6d7841c9287",
+      "size": 1098098
+     },
+     {
+      "name": "new-caledonia.coverage.geojson",
+      "sha256": "df7f5cb08d37b426e0468fd292e98fef5bc2cde17eea5e404f02412497ad885e",
+      "size": 522
+     }
+    ],
+    "name": "new-caledonia.tar.zst",
+    "sha256": "d4e61be57ffa114efb8cea09df1979553b8dfb79d1c239789b2248c05ab54a97",
+    "size": 5017706
+   },
+   "epoch": "78535543e3490ca4",
+   "epoch_started": "2026-12-18T12:39:01Z",
+   "files": {
+    "areas": {
+     "name": "new-caledonia.areas",
+     "sha256": "b6246754a31ba4bab0dc441f67b74d63ed0054d11872c06d919f99d3260b83b9",
+     "size": 6773
+    },
+    "hxb": {
+     "logical_sha256": "f60f0f476072da9dd9cb4ad9474f21ce5ff2c350db748f9ff814df9cd0b0d552",
+     "name": "new-caledonia.1m.hxb",
+     "sha256": "74f48881cfe1a627208634a53071d0488e4ae6aa9c836be1004dd8f96b06d72b",
+     "size": 3617031
+    },
+    "route": {
+     "name": "new-caledonia.route",
+     "sha256": "e5cb979f2fbc19cb1584a5c4225906c9905a4513b6d3900045e458ef33cab931",
+     "size": 1185736
+    },
+    "search": {
+     "name": "new-caledonia.search",
+     "sha256": "5b5cca57ebaf99a2184ac5706b2cd70642defacd76894ccbb603b6d7841c9287",
+     "size": 1098098
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "3fef25d02b3447fc370053de2be7cbe79ddee230e93f94e292d93a851fb89dce",
+      "from": "20261225T2100Z",
+      "name": "new-caledonia.areas.from-3fef25d02b34.patch",
+      "sha256": "7a2b1f6c41be7b1440a473542129a6b7f5946aee71263bbf09ece308b3bfb4be",
+      "size": 124
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "c0042adcfd6d50d9dac530634d9a7f39d8a81c0fb7ce5cbb49fb9b37bd7febd6",
+      "from": "20261225T2100Z",
+      "name": "new-caledonia.1m.from-c0042adcfd6d.patch",
+      "sha256": "be47aa9669ed9aa9d27f1ff1bd714db28fca5766011bfc629637204b4efd8ec9",
+      "size": 96626
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "2eb56c5a420daba2dc4bfa9c9567194167d4faadecb8fb5f20bd8e4ed7e487ff",
+      "from": "20261225T2100Z",
+      "name": "new-caledonia.route.from-2eb56c5a420d.patch",
+      "sha256": "b75d0e9dda096afe5f1cb2faef1dd43d8751437e016945d7ba662dea628523d3",
+      "size": 4042
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "2bf4718799dc1a391df076ed53cd3cae8dcc562cdcc648afb0b0ea6d9c05e604",
+      "from": "20261225T2100Z",
+      "name": "new-caledonia.search.from-2bf4718799dc.patch",
+      "sha256": "12f9a085b4472d01a0ac4cc349682e93d6a4084de108d0108318e711c4afd9d3",
+      "size": 642
+     }
+    ]
+   },
+   "region": "new-caledonia",
+   "release": "data-2026-12-26-r51999184528",
+   "sequenceNumber": 125244,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-26T19:00:00Z"
+  }
+ ],
+ "day": "20261226",
+ "epoch": "78535543e3490ca4",
+ "region": "new-caledonia",
+ "schema": 1
+}
