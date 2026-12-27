@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261227T2100Z",
+   "built": "2026-12-27T21:07:54Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "fiji-west.1m.hxb",
+      "sha256": "e9307c00a94a6e49378b01eb4230c78eb02e2de38fad7d5966de79c2ce264529",
+      "size": 3938995
+     },
+     {
+      "name": "fiji-west.route",
+      "sha256": "5e0a3e336b0bc3551a907d8fcf0be42a8d45906ef094c6490432cae490363331",
+      "size": 639640
+     },
+     {
+      "name": "fiji-west.areas",
+      "sha256": "21b1d893a42cbb303817c76ab7ad4e307fa3d21febca720996fd0cf32ebc4014",
+      "size": 1143
+     },
+     {
+      "name": "fiji-west.search",
+      "sha256": "8b4120ad8cbe85eb3d15bbcc9b7d570cebc05043a40a593fbe5486d765882a42",
+      "size": 477510
+     },
+     {
+      "name": "fiji-west.coverage.geojson",
+      "sha256": "c95a9426445afa0b0e05c5718bb2cd228e358af8f7ffcbbc976d901ffcb05047",
+      "size": 628
+     }
+    ],
+    "name": "fiji-west.tar.zst",
+    "sha256": "c9e7a2dfc5926970eade53820811f1b4d0d6a56802c0c97b3e82bb1c910d01cd",
+    "size": 4629213
+   },
+   "epoch": "ad7c7d53883f15a3",
+   "epoch_started": "2026-12-18T12:23:57Z",
+   "files": {
+    "areas": {
+     "name": "fiji-west.areas",
+     "sha256": "21b1d893a42cbb303817c76ab7ad4e307fa3d21febca720996fd0cf32ebc4014",
+     "size": 1143
+    },
+    "hxb": {
+     "logical_sha256": "660e21122506262591e12a44c6dbfbac59211b03bab2732bcecee91fef5a699e",
+     "name": "fiji-west.1m.hxb",
+     "sha256": "e9307c00a94a6e49378b01eb4230c78eb02e2de38fad7d5966de79c2ce264529",
+     "size": 3938995
+    },
+    "route": {
+     "name": "fiji-west.route",
+     "sha256": "5e0a3e336b0bc3551a907d8fcf0be42a8d45906ef094c6490432cae490363331",
+     "size": 639640
+    },
+    "search": {
+     "name": "fiji-west.search",
+     "sha256": "8b4120ad8cbe85eb3d15bbcc9b7d570cebc05043a40a593fbe5486d765882a42",
+     "size": 477510
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "21b1d893a42cbb303817c76ab7ad4e307fa3d21febca720996fd0cf32ebc4014",
+      "from": "20261226T1900Z",
+      "name": "fiji-west.areas.from-21b1d893a42c.patch",
+      "sha256": "95b819b64a0af6a1557715ac81d685bfcbd150b75545ed77edc77349b9f7d33f",
+      "size": 107
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "e9307c00a94a6e49378b01eb4230c78eb02e2de38fad7d5966de79c2ce264529",
+      "from": "20261226T1900Z",
+      "name": "fiji-west.1m.from-e9307c00a94a.patch",
+      "sha256": "813f09e0e89e39ff02db7daae0e4cb7171505371e413ce786c39f98e179e379b",
+      "size": 1106
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "40d9b39e748a1a7e810d7b7ca9046e530068b4cfc336dada52481e04da141997",
+      "from": "20261226T1900Z",
+      "name": "fiji-west.route.from-40d9b39e748a.patch",
+      "sha256": "cbec0fc961d4f2da041876c47ec0928ec1f11ce0f437cd426a4561c9d7b8714b",
+      "size": 1711
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "8b4120ad8cbe85eb3d15bbcc9b7d570cebc05043a40a593fbe5486d765882a42",
+      "from": "20261226T1900Z",
+      "name": "fiji-west.search.from-8b4120ad8cbe.patch",
+      "sha256": "5b27450b91430c1c77afb0e0523c3669f96b55b80922f0973212787c3a3dca50",
+      "size": 600
+     }
+    ]
+   },
+   "region": "fiji-west",
+   "release": "data-2026-12-27-r52171491905",
+   "sequenceNumber": 125270,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-27T21:00:00Z"
+  }
+ ],
+ "day": "20261227",
+ "epoch": "ad7c7d53883f15a3",
+ "region": "fiji-west",
+ "schema": 1
+}
