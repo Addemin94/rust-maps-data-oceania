@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261228T1900Z",
+   "built": "2026-12-28T19:32:50Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "marshall-islands.1m.hxb",
+      "sha256": "3b29e9ef2fe4715460eb7a6c6498d0fb5738ab6a53b54322fccf56c4652984d9",
+      "size": 848478
+     },
+     {
+      "name": "marshall-islands.route",
+      "sha256": "a4290f21f6fcf2d0702dd4a63d6beff572d2449a06c0e4af817a68c0014e6f9f",
+      "size": 42760
+     },
+     {
+      "name": "marshall-islands.areas",
+      "sha256": "6b57b3e42e695d4585beeaec12c6678013318a955e44ecb63104b9de3509c21f",
+      "size": 1881
+     },
+     {
+      "name": "marshall-islands.search",
+      "sha256": "475cdd66b5db14b3d9756b649d9c93276cca57af58f863032dd78051e2d7a720",
+      "size": 117927
+     },
+     {
+      "name": "marshall-islands.coverage.geojson",
+      "sha256": "5bcad60614d47282e237a37926df376027cb52d823a6c0f3dd4feaaf715e6a73",
+      "size": 640
+     }
+    ],
+    "name": "marshall-islands.tar.zst",
+    "sha256": "1078f6b216a2f4c434e69fb0776ef68be59537ae66568fa5cdd51ed8968027a5",
+    "size": 938470
+   },
+   "epoch": "a836e20253577c5f",
+   "epoch_started": "2026-12-18T12:33:42Z",
+   "files": {
+    "areas": {
+     "name": "marshall-islands.areas",
+     "sha256": "6b57b3e42e695d4585beeaec12c6678013318a955e44ecb63104b9de3509c21f",
+     "size": 1881
+    },
+    "hxb": {
+     "logical_sha256": "8e2ab7dc12e7930d7bcb12476fe2c6132f0538b7e2e031e3792004d618f0c951",
+     "name": "marshall-islands.1m.hxb",
+     "sha256": "3b29e9ef2fe4715460eb7a6c6498d0fb5738ab6a53b54322fccf56c4652984d9",
+     "size": 848478
+    },
+    "route": {
+     "name": "marshall-islands.route",
+     "sha256": "a4290f21f6fcf2d0702dd4a63d6beff572d2449a06c0e4af817a68c0014e6f9f",
+     "size": 42760
+    },
+    "search": {
+     "name": "marshall-islands.search",
+     "sha256": "475cdd66b5db14b3d9756b649d9c93276cca57af58f863032dd78051e2d7a720",
+     "size": 117927
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "c57e142eece0293b88bb5ce4cc9e6702a634293b2cf9c165b1a768599976972b",
+      "from": "20261227T2100Z",
+      "name": "marshall-islands.areas.from-c57e142eece0.patch",
+      "sha256": "68c61b16e71253d9ed4abc40c7a6784b22a5dfd0373a482cc3e6b80165d4dff2",
+      "size": 110
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "e194b771ac94082d26af65b2bfa95d53e5a9be72e019709c0931657e724523a3",
+      "from": "20261227T2100Z",
+      "name": "marshall-islands.1m.from-e194b771ac94.patch",
+      "sha256": "4920d8ec0eeb0dce56b7f9b7c772cdf15afeb8a731ae85aa31940170495f1fd1",
+      "size": 4504
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "4a3e8c484e7096ea1c80feacc4d1e48f9fbe57f5bd7d814675123104fbcfe11c",
+      "from": "20261227T2100Z",
+      "name": "marshall-islands.route.from-4a3e8c484e70.patch",
+      "sha256": "ff389982feb14c197185aecfef188514695f7c156602c0f0a78fc22706ba25ff",
+      "size": 1467
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "694efca4b04edccc9809eb7cc12a11949ee3f803244292bb6ff53d7d093eb0bd",
+      "from": "20261227T2100Z",
+      "name": "marshall-islands.search.from-694efca4b04e.patch",
+      "sha256": "6e0ec631bfd2f7a43a57669e682daf731031af6c63fc574ea7c8d0fb88336a11",
+      "size": 591
+     }
+    ]
+   },
+   "region": "marshall-islands",
+   "release": "data-2026-12-28-r52368743379",
+   "sequenceNumber": 125292,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-28T19:00:00Z"
+  }
+ ],
+ "day": "20261228",
+ "epoch": "a836e20253577c5f",
+ "region": "marshall-islands",
+ "schema": 1
+}
