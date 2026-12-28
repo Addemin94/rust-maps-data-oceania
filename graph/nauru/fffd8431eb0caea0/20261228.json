@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261228T1900Z",
+   "built": "2026-12-28T19:37:17Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "nauru.1m.hxb",
+      "sha256": "d579c027234aa53b950aac3b7e92ce7d0c2d91ecf44d228e946daf30b2b31874",
+      "size": 106448
+     },
+     {
+      "name": "nauru.route",
+      "sha256": "8d8eb33777256364fb61c7523fe3545b13defd90046cac3509bfcdef399a9d51",
+      "size": 12728
+     },
+     {
+      "name": "nauru.areas",
+      "sha256": "602a0396438ff46588d32e766cadb71ac62b58e1206df83eaa68fa49a5f173dd",
+      "size": 1299
+     },
+     {
+      "name": "nauru.search",
+      "sha256": "b61ceda0f10ec24d813bd9bc8d878fa662092124f202aa3ed0f27e95ea54c6c3",
+      "size": 24369
+     },
+     {
+      "name": "nauru.coverage.geojson",
+      "sha256": "9a485542ca7b41c37ccf66f7ee9b7643bacc780ecae60b120a799fdb7a6df65f",
+      "size": 559
+     }
+    ],
+    "name": "nauru.tar.zst",
+    "sha256": "9762d31ae1bd4cbbd7016cb05310d22df7f96bcf2826ac29c4b4774078d0238e",
+    "size": 122540
+   },
+   "epoch": "fffd8431eb0caea0",
+   "epoch_started": "2026-12-18T12:36:16Z",
+   "files": {
+    "areas": {
+     "name": "nauru.areas",
+     "sha256": "602a0396438ff46588d32e766cadb71ac62b58e1206df83eaa68fa49a5f173dd",
+     "size": 1299
+    },
+    "hxb": {
+     "logical_sha256": "c063c8dc0b75d5c361b88fc727eb228027da924a7cf4c8db5c35b5f81f47047b",
+     "name": "nauru.1m.hxb",
+     "sha256": "d579c027234aa53b950aac3b7e92ce7d0c2d91ecf44d228e946daf30b2b31874",
+     "size": 106448
+    },
+    "route": {
+     "name": "nauru.route",
+     "sha256": "8d8eb33777256364fb61c7523fe3545b13defd90046cac3509bfcdef399a9d51",
+     "size": 12728
+    },
+    "search": {
+     "name": "nauru.search",
+     "sha256": "b61ceda0f10ec24d813bd9bc8d878fa662092124f202aa3ed0f27e95ea54c6c3",
+     "size": 24369
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "f90bced3e062bfb36bf0b32c56f38c0da19e4e227b0f5c4d1564e11e7d2a3e6e",
+      "from": "20261227T2100Z",
+      "name": "nauru.areas.from-f90bced3e062.patch",
+      "sha256": "e3d56a1951cc84ce45d52495e7a61e48f267770343dec8b57cf8150757528829",
+      "size": 117
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "4710ceef8749be16e5373dcd8d2d6ac88c8aa808b72c6081a67d1f72e8d5e796",
+      "from": "20261227T2100Z",
+      "name": "nauru.1m.from-4710ceef8749.patch",
+      "sha256": "0ff9230c8a355ae6093ae15b38551932ceea5abf3c3ae47765f425cde6c58c47",
+      "size": 4434
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "060b1444e536b25a8b32d09829c6b1c64c488763b8be3ad23c049519d222234c",
+      "from": "20261227T2100Z",
+      "name": "nauru.route.from-060b1444e536.patch",
+      "sha256": "62da0b62436e888458b63ef0c51280e22dc1384470eb6704570d33ce3bed1a9e",
+      "size": 1277
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "33b8f4871ec2785affdfc4f802116a578b16dd3a4603a23b0f18979780108beb",
+      "from": "20261227T2100Z",
+      "name": "nauru.search.from-33b8f4871ec2.patch",
+      "sha256": "c6697ac0377a5f329dc7c606769f228d917593e5655174cd6770c6c426fc4591",
+      "size": 580
+     }
+    ]
+   },
+   "region": "nauru",
+   "release": "data-2026-12-28-r52368743379",
+   "sequenceNumber": 125292,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-28T19:00:00Z"
+  }
+ ],
+ "day": "20261228",
+ "epoch": "fffd8431eb0caea0",
+ "region": "nauru",
+ "schema": 1
+}
