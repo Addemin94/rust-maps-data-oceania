@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T1800Z",
+   "built": "2026-12-29T18:11:10Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "new-zealand.1m.hxb",
+      "sha256": "8d73071b7ef69301e4c3433159cd2ab7528b3a9b007e98f2d1e623f570aa59cc",
+      "size": 114185435
+     },
+     {
+      "name": "new-zealand.route",
+      "sha256": "bc6c63194f6e5d482c40f30e7a4ca78e86d753d9cfb743f9593e9e5fccc09e7b",
+      "size": 27347184
+     },
+     {
+      "name": "new-zealand.areas",
+      "sha256": "406fc1f2af7ce50d22f8b9fda9e7ac840ad5d14e6e9fa541fdec1c9a3d288c82",
+      "size": 27837
+     },
+     {
+      "name": "new-zealand.search",
+      "sha256": "93ccd8c9d5dbc0f8fa63758c94a66216335620c93867fa9602173f4313a899ba",
+      "size": 42086447
+     },
+     {
+      "name": "new-zealand.coverage.geojson",
+      "sha256": "f1afbb7a58e933965a803e29e39e074c100fdc14dd464d305e52e63fb6518960",
+      "size": 425
+     }
+    ],
+    "name": "new-zealand.tar.zst",
+    "sha256": "c0ee9473e913401ffc64e40767e4d5a190b34680828dbc335f1544c711eb3d7b",
+    "size": 157572087
+   },
+   "epoch": "4e4a63715017f5ac",
+   "epoch_started": "2026-12-18T12:13:29Z",
+   "files": {
+    "areas": {
+     "name": "new-zealand.areas",
+     "sha256": "406fc1f2af7ce50d22f8b9fda9e7ac840ad5d14e6e9fa541fdec1c9a3d288c82",
+     "size": 27837
+    },
+    "hxb": {
+     "logical_sha256": "934dcf57f132ab2931a2d1ee6c56248968833492111e11622428adccd5798731",
+     "name": "new-zealand.1m.hxb",
+     "sha256": "8d73071b7ef69301e4c3433159cd2ab7528b3a9b007e98f2d1e623f570aa59cc",
+     "size": 114185435
+    },
+    "route": {
+     "name": "new-zealand.route",
+     "sha256": "bc6c63194f6e5d482c40f30e7a4ca78e86d753d9cfb743f9593e9e5fccc09e7b",
+     "size": 27347184
+    },
+    "search": {
+     "name": "new-zealand.search",
+     "sha256": "93ccd8c9d5dbc0f8fa63758c94a66216335620c93867fa9602173f4313a899ba",
+     "size": 42086447
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "c0059a5dda9cb8a639d8e956ae80888e1f5db58cda58c900f36c31306ee3dabb",
+      "from": "20261228T1900Z",
+      "name": "new-zealand.areas.from-c0059a5dda9c.patch",
+      "sha256": "e544e8a2ad847b1ce497303555f6d50408efbfdfab40fcd7f701a5e40008555e",
+      "size": 159
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "0b1e3b069420d3153c8ed1f9a6b0da2496d5e9ff826b5fb5605bfa6ac5df6404",
+      "from": "20261228T1900Z",
+      "name": "new-zealand.1m.from-0b1e3b069420.patch",
+      "sha256": "147ae2b3fd70227a9d3453a5c3a6fc27bb93a80474d5a83fc63ada5af338e420",
+      "size": 3147119
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "70217ff11ba81e2e384a94568bf876a4055a457c40bde5556ac2fc35b1bcaeaa",
+      "from": "20261228T1900Z",
+      "name": "new-zealand.route.from-70217ff11ba8.patch",
+      "sha256": "46758161d05fe93e2c705102682b4c9502c3151b90d0adb2f4436697e1b7a87a",
+      "size": 83425
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "e20b2b497630d9106b52602c95fe786d340021511816649dc26d84e5efed3c09",
+      "from": "20261228T1900Z",
+      "name": "new-zealand.search.from-e20b2b497630.patch",
+      "sha256": "c0231566ae294928f607cc53d226610c78877b28a91c8e0c4c7f7ffcdace389a",
+      "size": 5165
+     }
+    ]
+   },
+   "region": "new-zealand",
+   "release": "data-2026-12-29-r52582068923",
+   "sequenceNumber": 125315,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T18:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "4e4a63715017f5ac",
+ "region": "new-zealand",
+ "schema": 1
+}
