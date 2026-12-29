@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T1800Z",
+   "built": "2026-12-29T18:14:57Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "micronesia.1m.hxb",
+      "sha256": "388491737b59ae3a5b55c8e029f9c84c4abc5d81839cd1732a848fb8849fd332",
+      "size": 635695
+     },
+     {
+      "name": "micronesia.route",
+      "sha256": "d518f41b6af8d9ddef0b92a1be2a8a739ef23c94ab2c0636d67537ee96906b68",
+      "size": 34440
+     },
+     {
+      "name": "micronesia.areas",
+      "sha256": "89ac2f0504297159cd536dabb25fe320622ecd3ae4f364bac165b11e41db1894",
+      "size": 4379
+     },
+     {
+      "name": "micronesia.search",
+      "sha256": "2c1afd75f976b09c9b4faeab06a5d461fcb57b8cbc94ffd68b8bfe8481e1af48",
+      "size": 145774
+     },
+     {
+      "name": "micronesia.coverage.geojson",
+      "sha256": "82e69651c56b679473d698b2abe1ef0fd04ffaa8e86ddcc1a87290d0372bf154",
+      "size": 674
+     }
+    ],
+    "name": "micronesia.tar.zst",
+    "sha256": "a3b888fcee4e145dee9737a8a13fdcfe46050d208763fba114c099055bbe5beb",
+    "size": 734882
+   },
+   "epoch": "ae721b9419fc898d",
+   "epoch_started": "2026-12-18T12:36:36Z",
+   "files": {
+    "areas": {
+     "name": "micronesia.areas",
+     "sha256": "89ac2f0504297159cd536dabb25fe320622ecd3ae4f364bac165b11e41db1894",
+     "size": 4379
+    },
+    "hxb": {
+     "logical_sha256": "13878b5ce279424ed2532fdd5eed7130b4b742a77b5e46acf8e793b18b4cd941",
+     "name": "micronesia.1m.hxb",
+     "sha256": "388491737b59ae3a5b55c8e029f9c84c4abc5d81839cd1732a848fb8849fd332",
+     "size": 635695
+    },
+    "route": {
+     "name": "micronesia.route",
+     "sha256": "d518f41b6af8d9ddef0b92a1be2a8a739ef23c94ab2c0636d67537ee96906b68",
+     "size": 34440
+    },
+    "search": {
+     "name": "micronesia.search",
+     "sha256": "2c1afd75f976b09c9b4faeab06a5d461fcb57b8cbc94ffd68b8bfe8481e1af48",
+     "size": 145774
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "a346491656c2b448a952bcf6439a1717a9c99a75d11beedd5c15f53dbace83db",
+      "from": "20261228T1900Z",
+      "name": "micronesia.areas.from-a346491656c2.patch",
+      "sha256": "3880226d5e02afe5edfc17a1235861faeeba2e6d4714a20a797aa3052177efa5",
+      "size": 188
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "413564521963b0d7ec82c56c40054d2ea8a3496d3149e36e3d64493800642dec",
+      "from": "20261228T1900Z",
+      "name": "micronesia.1m.from-413564521963.patch",
+      "sha256": "0b051cc3c40f6629939abeb76ddd961dfb123984f114163cae9cd56d145479cb",
+      "size": 103181
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "cd206e8059bb2dfe4b80aaca85c6e73cb54c34fa01657ba3e551e6b009cfbd09",
+      "from": "20261228T1900Z",
+      "name": "micronesia.route.from-cd206e8059bb.patch",
+      "sha256": "3b2284aec71ae7d2e73581893882e4b4e2ae8fb289773fdc4f677f9756e404e8",
+      "size": 1453
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "35c975dafff321a5bb14a6cc7a3fa0514373bd3641ae30e7da56d0fe74ab5fce",
+      "from": "20261228T1900Z",
+      "name": "micronesia.search.from-35c975dafff3.patch",
+      "sha256": "8ba8b2c57463baaf0f0eb7fb541fefabc9e035a728dcf0527f77cd06a8166754",
+      "size": 1051
+     }
+    ]
+   },
+   "region": "micronesia",
+   "release": "data-2026-12-29-r52582068923",
+   "sequenceNumber": 125315,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T18:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "ae721b9419fc898d",
+ "region": "micronesia",
+ "schema": 1
+}
