@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261230T1900Z",
+   "built": "2026-12-30T19:48:19Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "niue.1m.hxb",
+      "sha256": "6da4b0cb2df9c511616f84fc7b63abf2080a368308c3c5bd70b98f84bc961297",
+      "size": 120154
+     },
+     {
+      "name": "niue.route",
+      "sha256": "9ad72e68a3d1b59ab09d6f32f484f4d750d1616729c94250c796b9e5ec3c74a2",
+      "size": 11848
+     },
+     {
+      "name": "niue.areas",
+      "sha256": "21916b6a3283bdb9e3738b1c32b91bf44fe7d71e7290fcfdeb4a3fcdbe010227",
+      "size": 764
+     },
+     {
+      "name": "niue.search",
+      "sha256": "2dec65afdaaa26f1f1ba49b14456d9ed4872115a4b1bbf6f9cd5dba1ef37d03f",
+      "size": 29192
+     },
+     {
+      "name": "niue.coverage.geojson",
+      "sha256": "1c3285b664893df693077d5ba38d138b7042f8028f427e7195034e1b133a21c0",
+      "size": 571
+     }
+    ],
+    "name": "niue.tar.zst",
+    "sha256": "92ddb26bf58dc6265e2d5754d8cc49e880be2a51e9377118c14206fae70d6496",
+    "size": 140563
+   },
+   "epoch": "0dcdd176b86354a8",
+   "epoch_started": "2026-12-18T12:40:25Z",
+   "files": {
+    "areas": {
+     "name": "niue.areas",
+     "sha256": "21916b6a3283bdb9e3738b1c32b91bf44fe7d71e7290fcfdeb4a3fcdbe010227",
+     "size": 764
+    },
+    "hxb": {
+     "logical_sha256": "08fd4aa45da651c6c6218ee84d966b7640d1f57155b07a8d49344a057a4ed771",
+     "name": "niue.1m.hxb",
+     "sha256": "6da4b0cb2df9c511616f84fc7b63abf2080a368308c3c5bd70b98f84bc961297",
+     "size": 120154
+    },
+    "route": {
+     "name": "niue.route",
+     "sha256": "9ad72e68a3d1b59ab09d6f32f484f4d750d1616729c94250c796b9e5ec3c74a2",
+     "size": 11848
+    },
+    "search": {
+     "name": "niue.search",
+     "sha256": "2dec65afdaaa26f1f1ba49b14456d9ed4872115a4b1bbf6f9cd5dba1ef37d03f",
+     "size": 29192
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "21916b6a3283bdb9e3738b1c32b91bf44fe7d71e7290fcfdeb4a3fcdbe010227",
+      "from": "20261229T1800Z",
+      "name": "niue.areas.from-21916b6a3283.patch",
+      "sha256": "3d12fcab0f360e66adbf075a6616642d84b0d98317975b330aa834aadfed3e48",
+      "size": 107
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "6da4b0cb2df9c511616f84fc7b63abf2080a368308c3c5bd70b98f84bc961297",
+      "from": "20261229T1800Z",
+      "name": "niue.1m.from-6da4b0cb2df9.patch",
+      "sha256": "d7c071542581dbb6956ebf82cfd60672939ce42d7261c6d33bc26386b5604f7b",
+      "size": 1002
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "a4d45d98aed6108d6fe5b8698b8093eec3527d3c9dda231ae8287a0ebe94ac7d",
+      "from": "20261229T1800Z",
+      "name": "niue.route.from-a4d45d98aed6.patch",
+      "sha256": "a882470d011d2ac8a9bf474fd4cc73bc8a0e3ee9cf577a80f4a4497145afa583",
+      "size": 1428
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "2dec65afdaaa26f1f1ba49b14456d9ed4872115a4b1bbf6f9cd5dba1ef37d03f",
+      "from": "20261229T1800Z",
+      "name": "niue.search.from-2dec65afdaaa.patch",
+      "sha256": "899a4fd0842e6f436bccd5e59bc03790cf630f1aedb0753fcdb1aebc0a39bb83",
+      "size": 584
+     }
+    ]
+   },
+   "region": "niue",
+   "release": "data-2026-12-30-r52825363178",
+   "sequenceNumber": 125340,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-30T19:00:00Z"
+  }
+ ],
+ "day": "20261230",
+ "epoch": "0dcdd176b86354a8",
+ "region": "niue",
+ "schema": 1
+}
