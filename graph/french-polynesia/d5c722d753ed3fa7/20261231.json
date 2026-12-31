@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261231T2100Z",
+   "built": "2026-12-31T21:56:58Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "french-polynesia.1m.hxb",
+      "sha256": "7dcfa19e1996a26a7dc739c1b2810a1554e232a37ae326ecf624874347c7eabf",
+      "size": 3848235
+     },
+     {
+      "name": "french-polynesia.route",
+      "sha256": "02f39043ecfda983e4969aa110a063f81cd920548f716bdbe49e282989ad3717",
+      "size": 685736
+     },
+     {
+      "name": "french-polynesia.areas",
+      "sha256": "97d3bcdcf671b0caa90aa597965e9b03368a15013be7b2448713f0cacb351e71",
+      "size": 32447
+     },
+     {
+      "name": "french-polynesia.search",
+      "sha256": "cf98327e319b918144961d862da470c34566478fb0d202f64d5068b73b628020",
+      "size": 832749
+     },
+     {
+      "name": "french-polynesia.coverage.geojson",
+      "sha256": "75f9e5cb15413a82d2c94a4e4ebdaee347f3bc5b0394a0002d365bf6f648b5c4",
+      "size": 719
+     }
+    ],
+    "name": "french-polynesia.tar.zst",
+    "sha256": "19f7b63d0402d5d6e54a518df4bede8893c1d4a7c7d77edbe69924d3a6741eb3",
+    "size": 4716669
+   },
+   "epoch": "d5c722d753ed3fa7",
+   "epoch_started": "2026-12-18T12:26:54Z",
+   "files": {
+    "areas": {
+     "name": "french-polynesia.areas",
+     "sha256": "97d3bcdcf671b0caa90aa597965e9b03368a15013be7b2448713f0cacb351e71",
+     "size": 32447
+    },
+    "hxb": {
+     "logical_sha256": "ba78c26046c4456fa85a1e9d602c9599d3cace93208b520a9ab365c7c442ef32",
+     "name": "french-polynesia.1m.hxb",
+     "sha256": "7dcfa19e1996a26a7dc739c1b2810a1554e232a37ae326ecf624874347c7eabf",
+     "size": 3848235
+    },
+    "route": {
+     "name": "french-polynesia.route",
+     "sha256": "02f39043ecfda983e4969aa110a063f81cd920548f716bdbe49e282989ad3717",
+     "size": 685736
+    },
+    "search": {
+     "name": "french-polynesia.search",
+     "sha256": "cf98327e319b918144961d862da470c34566478fb0d202f64d5068b73b628020",
+     "size": 832749
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "0608c30fff89853bea06b21a3bed46265f9f36ef928b16f41a6d108d13e643c9",
+      "from": "20261230T1900Z",
+      "name": "french-polynesia.areas.from-0608c30fff89.patch",
+      "sha256": "5924caf5027d6497c6428fce9a03a5984a94d01265027139641cb8603e801211",
+      "size": 122
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "910f24a647fe14464c23a9d189d141038ac3d82d97e14fce4d08ee9985a70096",
+      "from": "20261230T1900Z",
+      "name": "french-polynesia.1m.from-910f24a647fe.patch",
+      "sha256": "91287a581dd2b69fb0278ba77aa910dc1584d7800d2a8859e57f5bc972ce05ce",
+      "size": 50473
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "07be3c99f81fe154f0589f3b91277477f36517f254dd8d1e2a6ca266baeed9d1",
+      "from": "20261230T1900Z",
+      "name": "french-polynesia.route.from-07be3c99f81f.patch",
+      "sha256": "632daa24d25345ac6c421d9e4dcc54645905bed7943cf210c547fb46b4317692",
+      "size": 1725
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "7221c195c1776442b470ba6d9e94f009987ca3820a592641deb8e1c79bb6a3a1",
+      "from": "20261230T1900Z",
+      "name": "french-polynesia.search.from-7221c195c177.patch",
+      "sha256": "cc1783a7bd8456e59b681fb67bb379a270c58990ccbcf38a5c3551e508533f39",
+      "size": 601
+     }
+    ]
+   },
+   "region": "french-polynesia",
+   "release": "data-2026-12-31-r53044340689",
+   "sequenceNumber": 125366,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-31T21:00:00Z"
+  }
+ ],
+ "day": "20261231",
+ "epoch": "d5c722d753ed3fa7",
+ "region": "french-polynesia",
+ "schema": 1
+}
