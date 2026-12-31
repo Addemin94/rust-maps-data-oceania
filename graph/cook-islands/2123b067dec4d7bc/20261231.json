@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261231T2100Z",
+   "built": "2026-12-31T22:01:54Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "cook-islands.1m.hxb",
+      "sha256": "f17536c51c56d723a3947efa4f3ed6388def8367eaf01780bc5152b26337fad9",
+      "size": 299382
+     },
+     {
+      "name": "cook-islands.route",
+      "sha256": "3bd1e9beeda97d0cb538cf93acc26d67c457c47009bec4004e304be05ef8d972",
+      "size": 29832
+     },
+     {
+      "name": "cook-islands.areas",
+      "sha256": "9bda3216602cb5911707e519879c3b28d6a70f39925203f75aeaa475bd57d564",
+      "size": 985
+     },
+     {
+      "name": "cook-islands.search",
+      "sha256": "12931e98d7a8cba510b3c107cd783fcc2eda336a1f4f5587002d7bfc65106580",
+      "size": 89006
+     },
+     {
+      "name": "cook-islands.coverage.geojson",
+      "sha256": "e397ab8698c72f817274501befd6705202db3e9995962774c032d3f1ab0408b5",
+      "size": 680
+     }
+    ],
+    "name": "cook-islands.tar.zst",
+    "sha256": "181c8782c95b0ca6c4c008a446443d4dcea7f7188ea39183ef4ba3372021533a",
+    "size": 366849
+   },
+   "epoch": "2123b067dec4d7bc",
+   "epoch_started": "2026-12-18T12:18:23Z",
+   "files": {
+    "areas": {
+     "name": "cook-islands.areas",
+     "sha256": "9bda3216602cb5911707e519879c3b28d6a70f39925203f75aeaa475bd57d564",
+     "size": 985
+    },
+    "hxb": {
+     "logical_sha256": "77a43d780c398a909ceaed68e52b0fc8c0d68353ac980c37a86e4771acbe7494",
+     "name": "cook-islands.1m.hxb",
+     "sha256": "f17536c51c56d723a3947efa4f3ed6388def8367eaf01780bc5152b26337fad9",
+     "size": 299382
+    },
+    "route": {
+     "name": "cook-islands.route",
+     "sha256": "3bd1e9beeda97d0cb538cf93acc26d67c457c47009bec4004e304be05ef8d972",
+     "size": 29832
+    },
+    "search": {
+     "name": "cook-islands.search",
+     "sha256": "12931e98d7a8cba510b3c107cd783fcc2eda336a1f4f5587002d7bfc65106580",
+     "size": 89006
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "9bda3216602cb5911707e519879c3b28d6a70f39925203f75aeaa475bd57d564",
+      "from": "20261230T1900Z",
+      "name": "cook-islands.areas.from-9bda3216602c.patch",
+      "sha256": "ce6f46f83bee527ff737fea9c4ad171472ac3361c80973bd6b8c2eeb8c878f59",
+      "size": 107
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "f17536c51c56d723a3947efa4f3ed6388def8367eaf01780bc5152b26337fad9",
+      "from": "20261230T1900Z",
+      "name": "cook-islands.1m.from-f17536c51c56.patch",
+      "sha256": "8a65bff04c5c3dfa0fb2c309ae3d31bdf2179a743cabaa82fc51145a7c67c693",
+      "size": 1002
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "2c845feafb5650c5caba346aa000a9af01d371cbacb6f2b8ec2258d2aee554aa",
+      "from": "20261230T1900Z",
+      "name": "cook-islands.route.from-2c845feafb56.patch",
+      "sha256": "a7d381836b7cecb69bb73c63f7fe9289698ef132a3868946983b68fede0807d0",
+      "size": 1452
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "12931e98d7a8cba510b3c107cd783fcc2eda336a1f4f5587002d7bfc65106580",
+      "from": "20261230T1900Z",
+      "name": "cook-islands.search.from-12931e98d7a8.patch",
+      "sha256": "edce7c8b6f3e6f3d251763557b6594ae765672bd034f1f11c62d7c9309f82453",
+      "size": 586
+     }
+    ]
+   },
+   "region": "cook-islands",
+   "release": "data-2026-12-31-r53044340689",
+   "sequenceNumber": 125366,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-31T21:00:00Z"
+  }
+ ],
+ "day": "20261231",
+ "epoch": "2123b067dec4d7bc",
+ "region": "cook-islands",
+ "schema": 1
+}
