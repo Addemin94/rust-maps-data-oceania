@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261231T2100Z",
+   "built": "2026-12-31T22:02:45Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "palau.1m.hxb",
+      "sha256": "66a31f1dc702a5aaf2c2b29603ffee173454596b0250ece5f5c580ad696314ae",
+      "size": 308851
+     },
+     {
+      "name": "palau.route",
+      "sha256": "27b69f7209b07dcb9d68738fa7bc94a8cca654c15c6ab67cdf8ad99a62e60e7f",
+      "size": 22856
+     },
+     {
+      "name": "palau.areas",
+      "sha256": "11f249dc4b17bcdac8d81f24d88ceb6d70edb0dd06990e0a782af63e5849b3b1",
+      "size": 1081
+     },
+     {
+      "name": "palau.search",
+      "sha256": "b19d6401821c2abacb024232c5fb60f5e182130c7254ad4eca5900cc35b9a6ef",
+      "size": 75219
+     },
+     {
+      "name": "palau.coverage.geojson",
+      "sha256": "ef7eb1ba8cfa37f0e14b3b02520441e796a4f1f645de54a3d5b871c738e95ab0",
+      "size": 589
+     }
+    ],
+    "name": "palau.tar.zst",
+    "sha256": "920fa4fb616708638711759d72a1143da99a2a4256d066baf0499be3b3ec902d",
+    "size": 362658
+   },
+   "epoch": "5e0cee8439bf006c",
+   "epoch_started": "2026-12-18T12:43:44Z",
+   "files": {
+    "areas": {
+     "name": "palau.areas",
+     "sha256": "11f249dc4b17bcdac8d81f24d88ceb6d70edb0dd06990e0a782af63e5849b3b1",
+     "size": 1081
+    },
+    "hxb": {
+     "logical_sha256": "fb00ef6200742c36dbb0d8ce69380f575cd643a0f0dbe43379f3cc1142b48b5f",
+     "name": "palau.1m.hxb",
+     "sha256": "66a31f1dc702a5aaf2c2b29603ffee173454596b0250ece5f5c580ad696314ae",
+     "size": 308851
+    },
+    "route": {
+     "name": "palau.route",
+     "sha256": "27b69f7209b07dcb9d68738fa7bc94a8cca654c15c6ab67cdf8ad99a62e60e7f",
+     "size": 22856
+    },
+    "search": {
+     "name": "palau.search",
+     "sha256": "b19d6401821c2abacb024232c5fb60f5e182130c7254ad4eca5900cc35b9a6ef",
+     "size": 75219
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "b5d52c184724344836696ee51ab54f6a1cebb573f0bbc100e96457b7fbbedd74",
+      "from": "20261230T1900Z",
+      "name": "palau.areas.from-b5d52c184724.patch",
+      "sha256": "587d4c6365d5daf99502e47b49ef2e6479403f6c40fa04c757e9661124d041a4",
+      "size": 120
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "376f9a67762618fdac812b8536f92a3a132b8c6a017eaf0afb7a09b1c1eff595",
+      "from": "20261230T1900Z",
+      "name": "palau.1m.from-376f9a677626.patch",
+      "sha256": "ebbf90e4c24b27b5a8843dcb6da0e30e1fdbac9ccbc9f4fbc76ce06b4e455033",
+      "size": 52214
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "c342fc2bc829d003a0825dc58b846988fd65132d5e973e4f0c2f08dfe93af2e0",
+      "from": "20261230T1900Z",
+      "name": "palau.route.from-c342fc2bc829.patch",
+      "sha256": "1629511140cb6f3668e7cb61916b03edfae7474102f98d803845d0292bb571b2",
+      "size": 1462
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "6eba2c18ab6194edf585b34797376f7fc8451779e62ca3675ed68e0d42b002e8",
+      "from": "20261230T1900Z",
+      "name": "palau.search.from-6eba2c18ab61.patch",
+      "sha256": "04c827949f9fa5870882329681c87ec9c0f736af24771517ae66de7174faf156",
+      "size": 589
+     }
+    ]
+   },
+   "region": "palau",
+   "release": "data-2026-12-31-r53044340689",
+   "sequenceNumber": 125366,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-31T21:00:00Z"
+  }
+ ],
+ "day": "20261231",
+ "epoch": "5e0cee8439bf006c",
+ "region": "palau",
+ "schema": 1
+}
